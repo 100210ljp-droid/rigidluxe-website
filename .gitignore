@@ -19,3 +19,6 @@ Thumbs.db
 # Local env / secrets
 .env
 .env.*
+
+# Workspace agent memory
+.workbuddy-ai/
