@@ -677,9 +677,9 @@ MATERIAL_IMAGES = {
     "materials-and-finishes.html": "assets/images/materials-finishes.webp",
     "paper-and-board.html": "assets/images/factory-die-cutting.webp",
     "wrap-papers.html": "assets/images/factory-printing-press.webp",
-    "surface-finishes.html": "assets/images/factory-foil-stamping.webp",
-    "inserts.html": "assets/images/product-insert-fit.webp",
-    "hot-foil-stamping.html": "assets/images/factory-foil-stamping.webp",
+    "surface-finishes.html": "assets/images/finish-surface-finishes.webp",
+    "inserts.html": "assets/images/finish-insert-fit.webp",
+    "hot-foil-stamping.html": "assets/images/finish-hot-foil-stamping.webp",
     "embossing-debossing.html": "assets/images/finish-emboss-deboss.webp",
     "matte-gloss-lamination.html": "assets/images/finish-lamination.webp",
     "spot-uv-and-varnish.html": "assets/images/finish-spot-uv.webp",
@@ -692,7 +692,7 @@ def materials_hub_html():
         cards.append(f'<article class="card"><div class="svg-thumb"><img src="{img}" alt="{html.escape(item["title"], quote=True)} reference" loading="lazy"></div><div class="card-body"><span class="card-index">MATERIAL &amp; FINISH</span><h3>{html.escape(item["title"])}</h3><p>{html.escape(item["tagline"])}</p><a class="link" href="{item["slug"]}">View planning guide</a></div></article>')
     body = f'''{page_hero("Materials hub", "Materials & Finishes", "Choose the board, wrap, print, surface finish and insert as one system. Compatibility should be confirmed on a physical sample before production.", "Materials")}
     <section class="section white"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Board, wrap, finish & insert</p><h2>Every material choice connects to the others.</h2></div><p>See the typical board, print, foil, lamination and insert options used in rigid box production. Confirm the exact combination on a sample.</p></div><div class="card-grid">{''.join(cards)}</div></div></section>
-    <section class="section"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Material gallery</p><h2>Reference images for board, print and finish.</h2></div><p>These images show the typical materials and equipment involved. Real color, texture and performance are confirmed with a sample.</p></div><div class="gallery-grid compact">{''.join(f'<figure class="gallery-tile small"><img src="{s}" alt="{html.escape(a, quote=True)}" loading="lazy"><figcaption>{html.escape(a)}</figcaption></figure>' for s, a in [("assets/images/finish-emboss-deboss.webp","Embossed and debossed paper finish"),("assets/images/finish-lamination.webp","Matte, gloss and soft-touch lamination"),("assets/images/finish-spot-uv.webp","Spot UV and varnish highlights"),("assets/images/factory-foil-stamping.webp","Hot foil stamping"),("assets/images/factory-die-cutting.webp","Die-cutting greyboard"),("assets/images/product-insert-fit.webp","Custom insert fit")])}</div></div></section>
+    <section class="section"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Material gallery</p><h2>Reference images for board, print and finish.</h2></div><p>These images show the typical materials and equipment involved. Real color, texture and performance are confirmed with a sample.</p></div><div class="gallery-grid compact">{''.join(f'<figure class="gallery-tile small"><img src="{s}" alt="{html.escape(a, quote=True)}" loading="lazy"><figcaption>{html.escape(a)}</figcaption></figure>' for s, a in [("assets/images/finish-surface-finishes.webp","Surface finish sample board"),("assets/images/finish-hot-foil-stamping.webp","Hot foil stamping on a rigid box"),("assets/images/finish-emboss-deboss.webp","Embossed and debossed paper finish"),("assets/images/finish-lamination.webp","Matte, gloss and soft-touch lamination"),("assets/images/finish-spot-uv.webp","Spot UV and varnish highlights"),("assets/images/finish-insert-fit.webp","Custom insert fit")])}</div></div></section>
     {cta_band("Need a material recommendation?", "Send the box style, size, artwork and finish direction. We can suggest a compatible sample brief.")}'''
     return page_shell(f"Rigid Box Materials & Finishes | {COMPANY}", f"Plan rigid box board, wrap papers, inserts, foil, emboss, lamination and UV with {COMPANY}. Custom premium rigid packaging, MOQ from {MOQ}.", "materials-and-finishes.html", body)
 
@@ -766,9 +766,12 @@ def gallery_hub_html():
         ("assets/images/product-hinged-lid.webp", "Hinged-lid rigid box"),
         ("assets/images/product-insert-fit.webp", "Rigid box with custom insert fit"),
         ("assets/images/materials-finishes.webp", "Paper, board and foil finish samples"),
+        ("assets/images/finish-surface-finishes.webp", "Surface finish sample board"),
+        ("assets/images/finish-hot-foil-stamping.webp", "Hot foil stamping on a rigid box"),
         ("assets/images/finish-emboss-deboss.webp", "Embossed and debossed paper finish"),
         ("assets/images/finish-lamination.webp", "Matte, gloss and soft-touch lamination"),
         ("assets/images/finish-spot-uv.webp", "Spot UV and varnish highlights"),
+        ("assets/images/finish-insert-fit.webp", "Custom insert fit"),
         ("assets/images/factory-production.webp", "Rigid box production line"),
         ("assets/images/factory-floor.webp", "Factory floor and rigid board stock"),
         ("assets/images/factory-printing-press.webp", "Offset printing press"),
