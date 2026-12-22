@@ -273,7 +273,6 @@ quote_html = f'''<!doctype html>
       <div class="content-grid">
         <div>
           <form class="rfq-form" id="rfq-form" data-rfq-form novalidate enctype="multipart/form-data">
-            <div class="notice-box" style="margin-bottom:22px">This form is connected to Brevo in the production deployment. In this preview, submitted data is shown on screen only and no email is sent.</div>
             <div class="form-row">
               <label for="name">Your name *</label>
               <input type="text" id="name" name="name" required placeholder="John Smith">

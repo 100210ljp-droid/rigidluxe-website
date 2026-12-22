@@ -3,39 +3,30 @@
 ## Project structure
 
 ```
-site/
-  index.html                # Homepage
-  quote.html                # RFQ form
-  robots.txt                # Disallow all until launch
-  sitemap.xml               # XML sitemap
-  assets/
-    css/site.css            # Shared design system
-    js/site.js              # Menu, form, tracking events
-    images/                 # Hero, QR codes, concept images
-  functions/api/quote.js    # Cloudflare Pages Function (Brevo)
+rigidluxe-website/                     # GitHub repo root
+  functions/api/quote.js               # Cloudflare Pages Function (Brevo)
+  Rigid-Box-Project/09-Development/site/
+    index.html                         # Homepage
+    quote.html                         # RFQ form
+    robots.txt                         # Disallow all until launch
+    sitemap.xml                        # XML sitemap
+    assets/
+      css/site.css                     # Shared design system
+      js/site.js                       # Menu, form, tracking events
+      images/                          # Hero, QR codes, concept images
 ```
 
-## 1. GitHub repository setup
-
-1. Create a new public or private repository on GitHub (e.g. `rigid-box-website`).
-2. Push the `site/` folder to the repository root:
-   ```bash
-   cd site
-   git init
-   git remote add origin https://github.com/YOUR_USERNAME/rigid-box-website.git
-   git add .
-   git commit -m "Initial site build"
-   git push -u origin main
-   ```
+> Cloudflare Pages reads `/functions` from the **repository root**, not from the static output folder. The static build output directory is `Rigid-Box-Project/09-Development/site`.
 
 ## 2. Cloudflare Pages deployment
 
 1. Log in to Cloudflare dashboard → **Pages**.
 2. Click **Create a project** → **Connect to Git**.
-3. Select the GitHub repository and branch `main`.
+3. Select the GitHub repository `rigidluxe-website` and branch `main`.
 4. Build settings:
-   - **Build command:** leave empty (static site, no build step).
-   - **Build output directory:** `/` (root of the repo).
+   - **Framework preset:** None
+   - **Build command:** leave empty (static site, no build step)
+   - **Build output directory:** `Rigid-Box-Project/09-Development/site`
 5. Click **Save and Deploy**.
 6. After deployment, Cloudflare gives you a `*.pages.dev` preview URL and lets you add a custom domain.
 
