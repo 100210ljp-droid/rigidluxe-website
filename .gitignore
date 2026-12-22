@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# QA artifacts / screenshots
+Rigid-Box-Project/09-Development/qa/screenshots/
+Rigid-Box-Project/09-Development/qa/qa-report.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Local env / secrets
+.env
+.env.*

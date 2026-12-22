@@ -1,0 +1,186 @@
+[
+  {
+    "ID": "WITS-AU",
+    "Title": "Australia 2024 HS 4819.50 imports",
+    "Link": "https://wits.worldbank.org/trade/comtrade/en/country/AUS/year/2024/tradeflow/Imports/partner/ALL/product/481950",
+    "Certainty": "D1 / 直接打开",
+    "Publisher": "WITS/UN Comtrade",
+    "Allowance": "2024；明示 HS 1988/92 H0。仅按澳大利亚进口记录；$21,208.37K、4,537,050 kg；中国 $16,062.89K、3,477,540 kg。其它>$0.3M来源：法国2,130.75、马来西亚471.93、美国432.48、印尼407.17（均为千美元）。不能等同硬盒细分或最终买方国籍。"
+  },
+  {
+    "ID": "EU-PPWR",
+    "Title": "Packaging waste: EU rules and targets",
+    "Link": "https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en",
+    "Certainty": "D1 / 直接打开",
+    "Publisher": "European Commission",
+    "Allowance": "页面列 Regulation (EU) 2025/40；效力起点 2025-02-11，适用日 2026-08-12。覆盖所有材质包装；背景纸与纸板占2024包装废弃物40.8%、181 kg/人。规则、包装类型与角色按原文查，不把废弃物比例作硬盒市场规模。"
+  },
+  {
+    "ID": "UK-EPR",
+    "Title": "Extended producer responsibility for packaging: who is affected",
+    "Link": "https://www.gov.uk/guidance/extended-producer-responsibility-for-packaging-who-is-affected-and-what-to-do",
+    "Certainty": "D1 / 直接打开",
+    "Publisher": "UK Government",
+    "Allowance": "说明制造/进口包装、自有品牌填充、填装、供应未填装包装、租赁/管理市场等角色；有 UK establishment 认定及threshold区间。2025口径 >25t且全球turnover>£1m为主门槛；未确认的年度及阈值须复核，非每个中国厂/小单自动义务。"
+  },
+  {
+    "ID": "UK-FEES",
+    "Title": "Extended producer responsibility for packaging announcements",
+    "Link": "https://www.gov.uk/government/news/extended-producer-responsibility-for-packaging-announcements",
+    "Certainty": "D1 / 直接打开",
+    "Publisher": "GOV.UK",
+    "Allowance": "2025-06-27公告、2025-08-12更新；2026–27至2028–29 RAM 调整费率方向 Green降Red升；列举的1.2x/1.6x/2.0x不可当成所有产品自动费率。"
+  },
+  {
+    "ID": "UK-PACKUK",
+    "Title": "EPR for packaging: modulated disposal fees",
+    "Link": "https://www.gov.uk/government/publications/extended-producer-responsibility-for-packaging-modulated-disposal-fees",
+    "Certainty": "D2 / 检索命中、未直读正文",
+    "Publisher": "UK Government",
+    "Allowance": "为重大合规措施补核入口；不引用其未核费率，不代替具体材料、辖区、年度与成本审阅。"
+  },
+  {
+    "ID": "CID-2024",
+    "Title": "World HS 481950 BACI 2024 indicators",
+    "Link": "https://world.customsnepal.com/hs/code/481950",
+    "Certainty": "D2 / 二手检索摘要，未直读",
+    "Publisher": "CustomsNepal",
+    "Allowance": "第三方摘要显示2024世界出口$3.2B、中国$871M/27.4%、德国$676M/21.2%、美国进口$369M/11.6%。属481950宽口径，不按硬盒销售额直接相加或排名。"
+  },
+  {
+    "ID": "US-HS",
+    "Title": "Other paper packing containers: USA imports 481950",
+    "Link": "https://gtaic.ai/market-reports/other-paper-packing-containers-usa-imports-481950-2026-11",
+    "Certainty": "D2 / 二手检索摘要，未直读",
+    "Publisher": "GTAIC",
+    "Allowance": "摘要滚动2025-09至2026-08总$337.67M、中国$115.30M约34.15%、越南18.7%、加拿大13.8%；只作关注与核原表，未验证统计方法/去除转运。"
+  },
+  {
+    "ID": "UAE-HS",
+    "Title": "UAE other paper packing containers market analysis",
+    "Link": "https://gtaic.ai/market-reports/uae-other-paper-packing-containers-market-analysis-481950-2026-12",
+    "Certainty": "D2 / 二手检索摘要，未直读",
+    "Publisher": "GTAIC",
+    "Allowance": "摘要May2025–Apr2026$110.48M、中国$84.95M约76.89%；可能低估，滚动区间与其他国家不同，不能将百分比与绝对额直接拼成一致比较。"
+  },
+  {
+    "ID": "JP-HS",
+    "Title": "Japan HS481950 import review (secondary)",
+    "Link": "https://kouro.info/en/hs-codes/481950",
+    "Certainty": "D2 / 二手检索摘要，未直读",
+    "Publisher": "Kouro",
+    "Allowance": "摘要期间中国约50.6%、韩国25.1%、马来西亚13.0%；原始年/月、原金额、HS口径尚未核。只提示来源结构，不足以断定直达日本需求。"
+  },
+  {
+    "ID": "EU-HS",
+    "Title": "EU27 imports of HS 4819.50 from non-EU (secondary summary)",
+    "Link": "https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table",
+    "Certainty": "D2 / 仅检索摘要提及 Comext；报告链接为查证入口，非原结论证据页",
+    "Publisher": "Eurostat Comext（来源定位中），",
+    "Allowance": "摘要2025非EU进口€240.0M、中国占该消费口径63.7%。统计地点可能为进口国而非最终消费，未核商品明细/方法；不能表述为欧盟含内部贸易/终端礼盒份额。"
+  },
+  {
+    "ID": "PP-AR",
+    "Title": "Project 01: regulated product and regional compliance scoping",
+    "Link": "",
+    "Certainty": "D3 / 仅待核查项，不是已确认法律",
+    "Publisher": "研究假设与核查清单",
+    "Allowance": "日本、巴西、印度、阿联酋、澳大利亚等进口标识/包装生产者责任/危险品或食品接触、化妆品接触和区域关税未完成核验。缺项用于安排核查，不代替正式法律或进口要求。"
+  },
+  {
+    "ID": "AF-HS",
+    "Title": "Kenya, Egypt, Nigeria 481950 indicators (secondary)",
+    "Link": "https://wits.worldbank.org/",
+    "Certainty": "D2 / 摘要，未直读单国年份表",
+    "Publisher": "WITS摘要",
+    "Allowance": "摘要肯尼亚2023$535K中国65.7%；埃及2024$397K中国21.4%；尼日利亚$4.51M中国2.1%、西班牙97.7%。基期/产品口径未核，不支持高额目标订单或高工艺比例判断。"
+  },
+  {
+    "ID": "CN-GB",
+    "Title": "GB 23350 reference / official page did not return body",
+    "Link": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=30366DF41D69DA50E3EEABC0CE18A241",
+    "Certainty": "D3 / 打开返回空；非最终条文证据",
+    "Publisher": "SAMR开放国标入口",
+    "Allowance": "产品资料中MIIT某次征求意见稿不等于最终法规；对中国本土标准的范围与出口适用条件未核，不能将国内食品/化妆品限制定为海外产品适用规范。"
+  },
+  {
+    "ID": "AU-PACK",
+    "Title": "APCO package design resources",
+    "Link": "https://www.apco.org.au/resources/package-design-guidelines",
+    "Certainty": "D3 / 返回空；未确认正文",
+    "Publisher": "APCO入口",
+    "Allowance": "仍需核对澳大利亚2025或最新 National Packaging Targets、纤维包装可回收设计指南及实际可执行要求；不能假定没有要求。"
+  },
+  {
+    "ID": "KW-TOOL",
+    "Title": "Keyword volume data definitions",
+    "Link": "https://keywordtool.io/search-volume/google",
+    "Certainty": "D2 / 搜索摘要，特性入口",
+    "Publisher": "Keyword Tool官方摘要",
+    "Allowance": "摘要提及 Ads API 与不同数据估算方式；未执行登录查询，不能作为本项目任何数值。下一阶段须记录工具、数据库、日期、语言、位置、币种。"
+  },
+  {
+    "ID": "SM-FREE",
+    "Title": "Semrush keyword database / free-account limits",
+    "Link": "https://www.semrush.com/kb/262-keyword-magic-tool",
+    "Certainty": "D2 / 搜索摘要，特性入口",
+    "Publisher": "Semrush KB",
+    "Allowance": "摘要有数据库/选择地区/按月平均量；不把第三方包装文章数据作实时本项目结果。"
+  },
+  {
+    "ID": "SM-BLOG",
+    "Title": "Semrush free account features",
+    "Link": "https://www.semrush.com/blog/what-can-i-do-with-a-free-account-from-semrush/",
+    "Certainty": "D2 / 搜索摘要，特性入口",
+    "Publisher": "Semrush Blog",
+    "Allowance": "免费范围与导出限制随产品更新以实时为准；替代数据源不是搜索量或KD可靠证据。"
+  },
+  {
+    "ID": "GTRENDS",
+    "Title": "Google Trends API documentation",
+    "Link": "https://developers.google.com/search/blog/2025/07/trends-api",
+    "Certainty": "D2 / 搜索摘要，特性入口",
+    "Publisher": "Google Search Central",
+    "Allowance": "相对搜索趋势，可按地区读取，不能替代绝对月搜索量或代表采购概率。"
+  },
+  {
+    "ID": "GTAIC-POW",
+    "Title": "Forecast-based sample explained",
+    "Link": "https://gtaic.ai/",
+    "Certainty": "D2 / 二手检索摘要，属性说明入口",
+    "Publisher": "GTAIC",
+    "Allowance": "二手摘要给美国关税例37.5%（4819.50.40），未核原海关税表/归类/双边加征和时效，不用于财务测算。"
+  },
+  {
+    "ID": "GOV-LEG",
+    "Title": "Guidance for businesses on EPR/regulatory differences (regional scoping)",
+    "Link": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs",
+    "Certainty": "D2 / 官方目录入口，分国条款未核",
+    "Publisher": "DEFRA目录",
+    "Allowance": "英国官方入口，不证明其他国家规则；每个目标国家需法律/材料/角色细分。"
+  },
+  {
+    "ID": "PRO-PPWR",
+    "Title": "PPWR empty space rule secondary commentary",
+    "Link": "https://ppwrconsulting.com/blog/ppwr-empty-space-rule/",
+    "Certainty": "D2 / 商业/专业二手解读",
+    "Publisher": "PPWR Consulting",
+    "Allowance": "摘要区分 general minimisation、sales packaging methods 与 grouped/transport/e-commerce 空隙率上限2030年50%的适用范围；只作核查线索，不把一般礼盒自动套用50%或40%。"
+  },
+  {
+    "ID": "PRIMARY-HOLD",
+    "Title": "Regulatory research log",
+    "Link": "",
+    "Certainty": "D3 / 未获可靠正文",
+    "Publisher": "研究缺口",
+    "Allowance": "日本、巴西、印度、阿联酋、澳大利亚等进口标识/包装责任/危险品或食品接触、化妆品接触和区域关税未完成核验。此处保留检查计划，不代替法律意见。"
+  },
+  {
+    "ID": "OWN-GATE",
+    "Title": "Project-specific manufacturing and commercial evidence",
+    "Link": "",
+    "Certainty": "D4 / 项目未提供、未核验",
+    "Publisher": "用户研究约束",
+    "Allowance": "一切公司法定名称、厂区、生产工序/设备、月/日产能、MOQ、真实样盒、交期、证照范围、客户与出口国家数均未获得项目工厂证据；不得把竞品宣称或业务目标写作本司事实。"
+  }
+]

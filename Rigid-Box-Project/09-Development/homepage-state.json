@@ -1,0 +1,24 @@
+{
+  "homepage": "E:\\2026-12-19-06-53-52\\Rigid-Box-Project\\09-Development\\site\\index.html",
+  "required_sections": [
+    "hero",
+    "value",
+    "products",
+    "solutions",
+    "materials",
+    "capabilities",
+    "process",
+    "quality",
+    "industries",
+    "why",
+    "faq",
+    "quote-cta"
+  ],
+  "cta_labels": [
+    "Request a Quote",
+    "Get a Free Consultation",
+    "Request a Sample",
+    "WhatsApp Contact"
+  ],
+  "hero_asset": "E:\\2026-12-19-06-53-52\\Rigid-Box-Project\\09-Development\\site\\assets\\images\\hero-rigid-box-collection-concept.webp"
+}

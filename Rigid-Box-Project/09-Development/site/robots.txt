@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /
+
+# This site is a planning/staging build. Change to "Disallow:" after factory review and before public launch.
+# Sitemap: https://example.com/sitemap.xml
