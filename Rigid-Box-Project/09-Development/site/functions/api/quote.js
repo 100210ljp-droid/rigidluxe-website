@@ -59,8 +59,8 @@ export async function onRequestPost(context) {
     `;
 
     const payload = {
-      sender: { email: senderEmail, name: 'Rigid Box RFQ' },
-      to: [{ email: 'bpf2000@foxmail.com', name: 'Pakoro Sales' }],
+      sender: { email: senderEmail, name: 'RigidLuxe RFQ' },
+      to: [{ email: env.QUOTE_TO_EMAIL || 'bpf2000@foxmail.com', name: 'RigidLuxe Sales' }],
       replyTo: { email, name },
       subject: `RFQ from ${name} — ${quantity} ${boxStyle || 'rigid boxes'}`,
       htmlContent

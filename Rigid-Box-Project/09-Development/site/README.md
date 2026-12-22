@@ -46,6 +46,7 @@ site/
    - `BREVO_API_KEY` = your Brevo API key
    - `BREVO_SENDER_EMAIL` = a verified sender address (e.g. `noreply@yourdomain.com`)
    - `ALLOW_ORIGIN` = your live domain or `*` for testing
+   - `QUOTE_TO_EMAIL` = optional override for the inbox address (defaults to `bpf2000@foxmail.com`)
 3. Redeploy the project so the function reads the new variables.
 
 ## 4. Form behavior
