@@ -85,14 +85,14 @@ end_scripts = '<script src="assets/js/site.js" defer></script>'
 
 # Real product photography / rendered structure thumbnails (WebP)
 PRODUCT_IMAGES = {
-    "magnetic": ("assets/images/product-magnetic-closure.webp", "Silver luxury gift boxes stacked with gold ribbon"),
-    "two-piece": ("assets/images/product-two-piece.webp", "Pink rigid two-piece box with separate lid and gold foil branding"),
-    "drawer": ("assets/images/product-drawer.webp", "Black rigid drawer boxes stacked showing sliding tray opening"),
-    "book-style": ("assets/images/product-book-style.webp", "Black gift box wrapped with black ribbon on neutral background"),
-    "collapsible": ("assets/images/product-collapsible.webp", "Stack of black rigid boxes in different sizes on white background"),
-    "shoulder-neck": ("assets/images/product-shoulder-neck.webp", "Black rigid boxes stacked to show lid and base fit"),
-    "hinged-lid": ("assets/images/product-hinged-lid.webp", "Black gift boxes with black ribbon detail on light background"),
-    "inserts": ("assets/images/product-insert-fit.webp", "Jewelry earrings displayed on white rigid jewelry boxes"),
+    "magnetic": ("assets/images/product-magnetic-closure.webp", "Premium ivory rigid box with hidden magnetic closure and champagne gold trim"),
+    "two-piece": ("assets/images/product-two-piece.webp", "Premium navy two-piece rigid box with separate lid and base"),
+    "drawer": ("assets/images/product-drawer.webp", "Premium black drawer rigid box with ribbon pull and velvet insert"),
+    "book-style": ("assets/images/product-book-style.webp", "Premium ivory book-style rigid box opened like a book with visible spine"),
+    "collapsible": ("assets/images/product-collapsible.webp", "Premium black collapsible rigid box shown assembled and flat-packed"),
+    "shoulder-neck": ("assets/images/product-shoulder-neck.webp", "Premium ivory shoulder-neck rigid box with stepped lid reveal"),
+    "hinged-lid": ("assets/images/product-hinged-lid.webp", "Premium navy hinged-lid rigid box with connected cover and gold lining"),
+    "inserts": ("assets/images/product-insert-fit.webp", "Premium rigid box with custom black velvet insert fit"),
 }
 
 FACTORY_GALLERY = [
@@ -201,7 +201,7 @@ index_html = f'''<!doctype html>
     <div class="wrap">
       <div class="section-head"><div><p class="eyebrow">Materials &amp; finishes</p><h2>Choose the surface and structure together.</h2></div><p>Board, wrap paper, print, foil, emboss, lamination and touch need a compatible production sequence. Confirm with the factory before finalizing.</p></div>
       <div class="material-strip">
-        <div class="material-swatch"><div class="sample" style="background-image:url('assets/images/materials-finishes.webp')"><span>Board &amp; wrap</span></div><div class="detail"><h3>Board &amp; wrap</h3><p>Grade, thickness, fold performance and wrap compatibility need confirmation.</p></div></div>
+        <div class="material-swatch"><div class="sample" style="background-image:url('assets/images/materials-finishes-overview.webp')"><span>Board &amp; wrap</span></div><div class="detail"><h3>Board &amp; wrap</h3><p>Grade, thickness, fold performance and wrap compatibility need confirmation.</p></div></div>
         <div class="material-swatch"><div class="sample" style="background-image:url('assets/images/factory-foil-stamping.webp')"><span>Foil, emboss &amp; UV</span></div><div class="detail"><h3>Surface effects</h3><p>Compare effect, tooling, handling and proofing requirements before choosing.</p></div></div>
         <div class="material-swatch"><div class="sample" style="background-image:url('assets/images/product-insert-fit.webp')"><span>Paper &amp; foam inserts</span></div><div class="detail"><h3>Product fit</h3><p>Protection is a design and test question; density, fit and removal need a sample.</p></div></div>
       </div>
@@ -609,7 +609,8 @@ def materials_page_html(item):
         else:
             title, copy = s
             sections.append(f'<article class="material-card"><h3>{html.escape(title)}</h3><p>{html.escape(copy)}</p></article>')
-    body = f'''{page_grid_hero(item["eyebrow"], item["title"], item["tagline"], "Materials", "assets/images/materials-finishes.webp", f"Paper, board and surface finish samples for {item["title"]}")}
+    hero_img = MATERIAL_IMAGES.get(item["slug"], "assets/images/materials-finishes-overview.webp")
+    body = f'''{page_grid_hero(item["eyebrow"], item["title"], item["tagline"], "Materials", hero_img, f"Premium material reference for {item['title']}")}
     <section class="section white"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Material planning</p><h2>Start with the product. Then match the materials.</h2></div><p>{html.escape(item["intro"])}</p></div><div class="material-card-grid">{''.join(sections)}</div></div></section>
     <section class="section"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Compatibility check</p><h2>What to ask before approving a finish.</h2></div><p>These are factory review questions. They protect the sample and production approval process.</p></div><div class="qc-grid"><div class="qc-item"><h3>Board and size</h3><p> Confirm board grade and wall build for the box size, product weight and stacking requirement.</p></div><div class="qc-item"><h3>Wrap and fold</h3><p>Check how the wrap paper creases and wraps at corners. Paper direction and surface texture matter.</p></div><div class="qc-item"><h3>Finish sequence</h3><p>Foil, emboss, UV, varnish and lamination need a compatible order and a proof before production.</p></div></div></div></section>
     <section class="section white"><div class="wrap"><div class="section-head"><div><p class="eyebrow">FAQ</p><h2>Material and finish questions.</h2></div><p>Ask the factory to confirm the selected materials and finish combination for your exact box.</p></div>{faq_html(item["faq"])}</div></section>
@@ -674,9 +675,9 @@ def product_hub_html():
 
 
 MATERIAL_IMAGES = {
-    "materials-and-finishes.html": "assets/images/materials-finishes.webp",
-    "paper-and-board.html": "assets/images/factory-die-cutting.webp",
-    "wrap-papers.html": "assets/images/factory-printing-press.webp",
+    "materials-and-finishes.html": "assets/images/materials-finishes-overview.webp",
+    "paper-and-board.html": "assets/images/paperboard-board-samples.webp",
+    "wrap-papers.html": "assets/images/wrap-papers-samples.webp",
     "surface-finishes.html": "assets/images/finish-surface-finishes.webp",
     "inserts.html": "assets/images/finish-insert-fit.webp",
     "hot-foil-stamping.html": "assets/images/finish-hot-foil-stamping.webp",
