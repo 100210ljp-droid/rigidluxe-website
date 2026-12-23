@@ -111,6 +111,7 @@ FACTORY_GALLERY = [
 
 BLOG_IMAGES = {
     "top-10-shoe-box-manufacturers.html": "assets/images/article-shoe-box-two-piece.webp",
+    "top-10-dry-fruit-box-manufacturers.html": "assets/images/article-dry-fruit-window-box.webp",
     "what-are-rigid-boxes.html": "assets/images/product-two-piece.webp",
     "rigid-box-dfm-rfq.html": "assets/images/factory-design-studio.webp",
     "sampling-and-production-approval.html": "assets/images/factory-quality-control.webp",
@@ -1058,6 +1059,358 @@ def shoe_box_manufacturers_article_html():
     )
 
 
+def dry_fruit_box_manufacturers_article_html():
+    """Top 10 Dry Fruit Box Manufacturers buyer shortlist article (long-form landing page)."""
+    ai_note = "AI-generated illustrative rendering, not a customer project. Actual board, wrap, colour and finish are confirmed on a physical sample."
+
+    def ai_img(src, alt, caption):
+        return (f'<figure class="article-figure"><img src="{src}" alt="{html.escape(alt, quote=True)}" '
+                f'width="1200" height="800" loading="lazy">'
+                f'<figcaption>{html.escape(caption)} <span class="ai-flag">AI-generated illustration</span></figcaption></figure>')
+
+    def vendor(rank, name, url, domain_label, region, facts, why, best_for, verify):
+        fact_items = ''.join(f'<li>{f}</li>' for f in facts)
+        return f'''<article class="vendor-card" id="vendor-{rank}">
+  <div class="vendor-rank"><span>0{rank}</span></div>
+  <div class="vendor-body">
+    <div class="vendor-head"><h3>{html.escape(name)}</h3><a class="vendor-site" href="{url}" target="_blank" rel="noopener nofollow">{html.escape(domain_label)}</a></div>
+    <p class="vendor-meta">{html.escape(region)}</p>
+    <ul class="vendor-facts">{fact_items}</ul>
+    <p class="vendor-why">{why}</p>
+    <p class="vendor-best"><strong>Best fit for:</strong> {html.escape(best_for)}</p>
+    <p class="vendor-verify"><strong>Verify before ordering:</strong> {html.escape(verify)}</p>
+  </div>
+</article>'''
+
+    body = f'''
+{page_grid_hero("Top 10 Dry Fruit Box Manufacturers", "Top 10 Dry Fruit Box Manufacturers: A Buyer's Shortlist", "A buyer's shortlist of global and Chinese dry fruit box manufacturers, plus what to ask before you place an order.", "Top 10 Dry Fruit Box Manufacturers", "assets/images/article-dry-fruit-window-box.webp", "AI-generated illustration of a kraft rigid dry fruit gift box with a clear window and mixed nuts", ["Rigid gift boxes", "Compartment inserts", "MOQ and sampling notes"], "AI-generated illustrative rendering, not a customer project. Actual board, wrap, colour and finish are confirmed on a physical sample.")}
+
+<section class="section white">
+  <div class="wrap article-column">
+    <p class="eyebrow">Direct answer</p>
+    <p class="direct-answer">For a custom rigid dry fruit box, start with RigidLuxe for OEM/ODM work from 5,000 units per size, then compare Pakoro and the specialist factories below on MOQ, compartment inserts, food-safe materials and export documentation. This shortlist covers ten manufacturers you can quote against, plus the questions that decide which one fits a dry fruit, nut or date gift program.</p>
+
+    <div class="takeaways">
+      <h2>Key takeaways</h2>
+      <ul>
+        <li>Dry fruit gift boxes are usually rigid two-piece, drawer, book-style or collapsible boxes with a compartment insert. The insert and the food-contact surface drive cost and safety more than the printing does.</li>
+        <li>RigidLuxe works from 5,000 units per structure per size; two sizes at 2,500 each cannot be combined to reach that minimum.</li>
+        <li>Chinese factories in this list quote MOQs from 500 units, while the Indian dry fruit box makers are built around much smaller festive and wedding orders.</li>
+        <li>Ask every supplier for board thickness in mm or gsm, wrap paper weight separately, and the exact inside and outside box dimensions.</li>
+        <li>A dry fruit gift box is not a shipping carton, and a decorative box is not automatically food-safe. Request both a food-contact statement and a separate transit-test report.</li>
+        <li>Prices, sample fees and lead times in this article are project-specific and must be confirmed in writing.</li>
+      </ul>
+    </div>
+
+    <nav class="article-toc" aria-label="Table of contents">
+      <h2>In this article</h2>
+      <ol>
+        <li><a href="#how-ranked">How this shortlist is organized</a></li>
+        <li><a href="#shortlist">The top 10 dry fruit box manufacturers</a></li>
+        <li><a href="#compare">Side-by-side comparison</a></li>
+        <li><a href="#cost">What a dry fruit box order costs</a></li>
+        <li><a href="#checklist">Buyer checklist before you order</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<section class="section" id="how-ranked">
+  <div class="wrap article-column">
+    <p class="eyebrow">Method</p>
+    <h2>How this shortlist is organized</h2>
+    <p>This is a buyer's shortlist, not a laboratory ranking. Each manufacturer was reviewed on four dimensions that change what a first order actually feels like:</p>
+    <ul class="check-list">
+      <li><strong>Structure and insert range.</strong> Whether the factory makes rigid two-piece, drawer, book-style and collapsible boxes with compartment inserts, or only folding cartons.</li>
+      <li><strong>MOQ and sampling.</strong> The stated minimum order quantity and whether a physical sample is offered before production.</li>
+      <li><strong>Capacity and equipment.</strong> Press type, finishing lines and plant size, taken from the supplier's own published pages.</li>
+      <li><strong>Food-packaging transparency.</strong> Whether the supplier publishes food-contact material statements, certifications or export documents a first-time importer can verify.</li>
+    </ul>
+    <p class="ai-note">{ai_note}</p>
+    <div class="notice-box">Rankings reflect publicly available information reviewed in December 2026 and are not an endorsement or a guarantee of quality. Confirm every figure directly with the supplier before you place an order.</div>
+  </div>
+</section>
+
+<section class="section white" id="shortlist">
+  <div class="wrap">
+    <div class="section-head"><div><p class="eyebrow">The shortlist</p><h2>Top 10 dry fruit box manufacturers</h2></div><p>RigidLuxe and Pakoro are listed first as the two China-based rigid box specialists this site compares. The remaining eight are footnoted with the specific pages that were checked.</p></div>
+
+    {vendor(1, "RigidLuxe", "https://rigidluxe.com/", "rigidluxe.com", "Shenzhen, Guangdong, China - rigid box OEM/ODM",
+            ["OEM and ODM rigid box manufacturer focused on two-piece, drawer, book-style and collapsible structures",
+             "MOQ from 5,000 units per structure per size; two sizes at 2,500 units each cannot be combined",
+             "Board, wrap paper, print, foil, emboss, lamination and compartment insert specified as one system",
+             "Export documentation and sample briefs handled through the quote process"],
+            "RigidLuxe is positioned first because the site documents structure-by-structure planning, a published MOQ rule and a sample-first workflow. That makes it the easiest starting point when you need a rigid dry fruit gift box rather than a folding carton.",
+            "Custom rigid dry fruit boxes, drawer and book-style gift packs, and projects that need a sample before a production run.",
+            "Board thickness in mm or gsm, wrap paper weight, box inside and outside dimensions, food-contact statement, sample fee and lead time.")}
+
+    {vendor(2, "Pakoro", "https://pakoro.com/", "pakoro.com", "China - custom packaging and sourcing",
+            ["Custom packaging supplier covering rigid boxes and related print finishing",
+             "Positioned as a sourcing and custom-packaging partner for export buyers",
+             "Product, structure and material pages published on the supplier site"],
+            "Pakoro is listed second as the companion China sourcing option to RigidLuxe. Buyers who want a second quote on the same brief, or a supplier that handles a broader packaging basket, can send the same specification.",
+            "Second-source quotes and buyers who want one supplier across several packaging components.",
+            "MOQ per structure and size, whether rigid boxes are made in-house or subcontracted, sample turnaround and Incoterms.")}
+
+    {vendor(3, "QunxingCraft", "https://www.qunxingcraft.com/", "qunxingcraft.com", "Shantou, China - custom rigid boxes since 1990",
+            ["Shaped rigid boxes for chocolate, cosmetics and gift brands; states a founding date of 1990",
+             "Published MOQ of 500 units, a 36-hour quote and a 7-day sample",
+             "FSC, SA8000 and SEDEX audited; inner trays include paper card, EPE, EVA and dry-pressed pulp"],
+            "QunxingCraft publishes audited labour and material credentials alongside a low MOQ, which is useful when a dry fruit brand sells into retailers that ask for factory audits.",
+            "Brands that need audited factory credentials and a shaped rigid box for a festive dry fruit pack.",
+            "Which box structure and inner tray are quoted, the MOQ for a compartment insert, and the exact board and wrap specification.")}
+
+    {vendor(4, "TOPACK", "https://www.chinatopack.com/", "chinatopack.com", "Yiwu, China - rigid box manufacturer",
+            ["Established 2002 in Yiwu with a 5,000 sqm factory",
+             "States daily capacity of 100,000 sets and exports to 93 countries",
+             "Heidelberg, Komori and Roland offset presses plus automated rigid box lines",
+             "Product range includes rigid boxes, kraft gift boxes, jewelry and cosmetic boxes"],
+            "TOPACK is the high-volume option on this list. Its published daily capacity and press list suit a large seasonal program where the same box ships in volume to several markets.",
+            "Large seasonal runs and buyers who need a big rigid box capacity with offset print quality.",
+            "MOQ per structure, whether a food-contact statement is provided, and how capacity is allocated in peak season.")}
+
+    {vendor(5, "AopaBox", "https://aopabox.com/", "aopabox.com", "Huzhou, China - rigid and folding box factory",
+            ["Exporting since 2007 from a 5,500 sqm Huzhou factory; states roughly 500 B2B clients in Europe and North America",
+             "MOQ of 500 units, free 24h CAD dielines and AQL 2.5 / 4.0 inspection",
+             "Flat-pack magnetic and triangle folding boxes ship flat to cut freight volume by up to 75%",
+             "In-house CNC velvet-flocked EVA and molded pulp inserts"],
+            "AopaBox is the strongest fit when freight cost matters, because its collapsible and flat-pack structures cut the volume of a dry fruit gift box shipment without moving the factory.",
+            "Buyers who want a flat-pack or collapsible dry fruit box and a documented AQL inspection standard.",
+            "Which structure is quoted, the real assembled size, and whether FSC board and food-contact papers are available for this order.")}
+
+    {vendor(6, "Chengyi Packaging", "https://chengyipackagingbox.com/", "chengyipackagingbox.com", "Dongguan, China - rigid box and food box factory",
+            ["States 400+ staff, a 20,000 sqm plant, 9 automated lines and 50 million units per year",
+             "MOQ of 500-1,000 units for offset-printed custom boxes and zero-MOQ sampling",
+             "Lists ISO 9001, ISO 14001, FSC, BSCI, CE and RoHS; Heidelberg presses and 40+ machines",
+             "Product range includes food boxes, cake boxes and compartment bakery gift boxes"],
+            "Chengyi is the broadest food-box range on this list, with dedicated food and bakery gift box pages alongside its rigid box lines. That helps when one dry fruit program needs both a gift box and a retail carton.",
+            "Food and dry fruit programs that need rigid boxes, compartment gift boxes and folding cartons from one factory.",
+            "Which certifications apply to the specific board and adhesive, the MOQ for a compartment insert, and lead time at peak season.")}
+
+    {vendor(7, "Packaging Man", "https://www.packaging-man.com/", "packaging-man.com", "China - custom packaging manufacturer since 2014",
+            ["Founded 2014, 8,000 sqm own factory, 30+ countries served and 1,000+ brands",
+             "Minimum of 1,000 units for custom orders; 24-hour inquiry response",
+             "Gourmet food and confectionery is a named industry page, with rigid gift boxes and box inserts",
+             "FSC-certified paper, recycled board, paper inserts and soy ink options"],
+            "Packaging Man is the clearest fit for a gourmet or dry fruit brand that wants sustainable material options and a single supplier for boxes, inserts and labels.",
+            "Gourmet food and dry fruit brands that want FSC paper and paper-based inserts instead of foam.",
+            "The exact insert material and food-contact status, the MOQ for rigid boxes specifically, and the door-to-door cost.")}
+
+    {vendor(8, "HengTai Packaging", "https://www.hengtaipacking.com/", "hengtaipacking.com", "China - rigid gift box OEM/ODM",
+            ["Custom rigid gift box manufacturer serving cosmetics, health food, wine and retail brands",
+             "Product range covers luxury rigid gift boxes, paper tubes, wooden and bamboo boxes and folding cartons",
+             "Offers OEM and ODM with custom size, logo and printing"],
+            "HengTai is listed for buyers who want a rigid box plus a tube or wooden presentation option in one quote, which is common for premium dry fruit and nut gift sets.",
+            "Premium dry fruit gift sets that combine a rigid box with a tube or wooden element.",
+            "The MOQ per structure, whether the factory is the manufacturer or a trading company, and the food-contact paperwork for each material.")}
+
+    {vendor(9, "Sant Gift Boxes", "https://www.santpackagingboxes.com/", "santpackagingboxes.com", "New Delhi, India - gift and dry fruit boxes since 2000",
+            ["Gift box, jewelry box and dry fruit box manufacturer established in 2000",
+             "Publishes dry fruit box prices from about Rs 35 to Rs 75 and a range of festive and section-box designs",
+             "States a team of up to 10 people and an IEC export code"],
+            "Sant Gift Boxes is the clearest example of an Indian festive dry fruit box specialist, with published section-box designs and prices. It is the right comparison when the target market is India.",
+            "Small festive, wedding and Diwali dry fruit box orders for the Indian market.",
+            "MOQ, lead time, whether boxes are sold empty or filled, and whether export packing is offered for overseas orders.")}
+
+    {vendor(10, "Kohinoor Packers", "https://www.kohinoorpackers.com/", "kohinoorpackers.com", "New Delhi, India - sweet and dry fruit box manufacturer",
+            ["Lists dry fruit boxes, sweet boxes, MDF boxes and wooden boxes; GST registration dated 2017",
+             "States 51-100 employees and an IEC export code",
+             "Publishes dry fruit box prices from about Rs 45 to Rs 250 depending on material and compartments"],
+            "Kohinoor Packers rounds out the India comparison with MDF and wooden dry fruit boxes, which is a different material path from the paper-based rigid boxes in the rest of this list.",
+            "Indian-market dry fruit boxes in cardboard, MDF and wood, and buyers who want a local supplier.",
+            "MOQ, whether prices include printing, who the legal entity is, and export experience for non-Indian orders.")}
+
+    {ai_img("assets/images/article-dry-fruit-compartment-insert.webp",
+            "AI-generated illustration of a dark green rigid dry fruit box with a moulded pulp compartment insert",
+            "The insert decides how the nuts sit, how much the box weighs and how the unit cost lands. A compartment insert must be quoted with the box, not added after the price is agreed.")}
+  </div>
+</section>
+
+<section class="section" id="compare">
+  <div class="wrap">
+    <div class="section-head"><div><p class="eyebrow">Comparison</p><h2>Side-by-side comparison</h2></div><p>Figures below are as published by each supplier in December 2026. Where a supplier states two different values, both are shown.</p></div>
+    <div class="table-scroll">
+      <table class="capability-table article-table">
+        <thead><tr><th>#</th><th>Manufacturer</th><th>Base</th><th>Stated MOQ</th><th>Main strength</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td><a href="#vendor-1">RigidLuxe</a></td><td>China</td><td>5,000 per structure per size</td><td>Rigid box OEM/ODM, sample-first workflow</td></tr>
+          <tr><td>2</td><td><a href="#vendor-2">Pakoro</a></td><td>China</td><td>Confirm per structure</td><td>Companion sourcing and custom packaging</td></tr>
+          <tr><td>3</td><td><a href="#vendor-3">QunxingCraft</a></td><td>China</td><td>500</td><td>Audited factory, shaped rigid boxes, low MOQ</td></tr>
+          <tr><td>4</td><td><a href="#vendor-4">TOPACK</a></td><td>China</td><td>Confirm per structure</td><td>High volume, 93 export countries</td></tr>
+          <tr><td>5</td><td><a href="#vendor-5">AopaBox</a></td><td>China</td><td>500</td><td>Flat-pack and collapsible freight savings</td></tr>
+          <tr><td>6</td><td><a href="#vendor-6">Chengyi Packaging</a></td><td>China</td><td>500-1,000</td><td>Broad food-box range, several certifications</td></tr>
+          <tr><td>7</td><td><a href="#vendor-7">Packaging Man</a></td><td>China</td><td>1,000</td><td>Gourmet food page, sustainable materials</td></tr>
+          <tr><td>8</td><td><a href="#vendor-8">HengTai Packaging</a></td><td>China</td><td>Confirm per structure</td><td>Rigid box plus tube and wooden options</td></tr>
+          <tr><td>9</td><td><a href="#vendor-9">Sant Gift Boxes</a></td><td>India</td><td>Confirm per structure</td><td>Festive dry fruit box specialist</td></tr>
+          <tr><td>10</td><td><a href="#vendor-10">Kohinoor Packers</a></td><td>India</td><td>Confirm per structure</td><td>Cardboard, MDF and wooden dry fruit boxes</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">MOQ is the manufacturer's own published figure and is not normalized. A 500-unit MOQ at one factory and a 5,000-unit MOQ at another are not comparable prices per unit.</p>
+  </div>
+</section>
+
+<section class="section white" id="cost">
+  <div class="wrap article-column">
+    <p class="eyebrow">Worked example</p>
+    <h2>What a dry fruit box order costs</h2>
+    <p>A dry fruit gift box has three cost drivers that move independently: the box structure, the compartment insert and the surface finish. Using a simple model, a rigid two-piece box with a moulded pulp insert is quoted per unit, and the insert and finishing are priced separately.</p>
+    <div class="calc-example">
+      <p><strong>Illustrative calculation:</strong> 5,000 units at a US$1.20 landed unit price = <strong>US$6,000</strong> in goods cost before freight and duty.</p>
+      <p>At a 500-unit trial the same box may be quoted at US$3.00 or more per unit, because the setup, die and insert tooling spread over far fewer pieces.</p>
+      <p>The gap is volume terms, not a better box. For a first dry fruit program, model two quantity tiers and confirm that the insert and food-contact papers are included at both.</p>
+    </div>
+    <p class="ai-note">Prices above are illustrative modelling figures, not a supplier quotation. They exclude freight, duty, insert tooling and finishing unless the supplier states otherwise. Real prices are project-specific and confirmed in writing.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    {cta_band("Need a dry fruit box quote?", "Send the fruit mix weight, box structure, insert direction, quantity per size and destination. We can confirm the MOQ path and sample brief in the first reply.")}
+  </div>
+</section>
+
+<section class="section white" id="checklist">
+  <div class="wrap article-column">
+    <p class="eyebrow">Before you order</p>
+    <h2>Buyer checklist before you order</h2>
+    <ol class="check-list">
+      <li>State the fruit mix weight and the box's <strong>inside net dimensions</strong> separately from its <strong>finished outside dimensions</strong>.</li>
+      <li>Specify board thickness in mm or gsm, and wrap paper weight as a separate figure. Grammage does not convert directly to thickness.</li>
+      <li>Confirm the structure: two-piece, drawer, book-style or collapsible. A magnetic closure and a book-style box can coexist.</li>
+      <li>Ask for the MOQ per structure and per size, not one blended number.</li>
+      <li>Request a food-contact statement for the board, wrap, adhesive and insert. A decorative box is not automatically food-safe.</li>
+      <li>Request a physical sample and confirm the sample fee, courier cost and whether it is credited against production.</li>
+      <li>Decide whether the gift box is the shipping carton. If not, request a separate transit-test report for the outer pack.</li>
+      <li>Get the export documents list in writing: invoice, packing list, certificate of origin and any test report.</li>
+    </ol>
+    {ai_img("assets/images/article-dry-fruit-drawer-collapsible.webp",
+            "AI-generated illustration of a closed drawer-style dry fruit box and an open flat-pack box with a divider insert",
+            "Drawer and collapsible structures suit dry fruit gift sets, but they change packing volume and assembly. Confirm who assembles the box and how it is shipped.")}
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap article-column">
+    <p class="eyebrow">FAQ</p>
+    <h2>Frequently asked questions</h2>
+    <details open><summary>What is the MOQ for a custom rigid dry fruit box?</summary><p>RigidLuxe works from 5,000 units per structure per size. Other manufacturers in this list quote from 500 units up, and the Indian dry fruit box makers are built around much smaller festive orders.</p></details>
+    <details><summary>Can two sizes be combined to reach the MOQ?</summary><p>Not at RigidLuxe. Two sizes at 2,500 units each cannot be combined to reach the 5,000-unit minimum, because each size needs its own setup.</p></details>
+    <details><summary>Is a dry fruit gift box the same as a shipping carton?</summary><p>No. A gift box is not a tested outer carton. If the box must survive parcel shipping, request a transit-test report for the outer packaging separately.</p></details>
+    <details><summary>What board is used for rigid dry fruit boxes?</summary><p>Rigid boxes use greyboard wrapped in printed paper. Ask for the greyboard thickness in mm and the wrap paper weight in gsm as two separate figures, because grammage does not convert directly to thickness.</p></details>
+    <details><summary>Is a decorative dry fruit box food-safe?</summary><p>Not automatically. Ask for a food-contact statement covering the board, wrap, adhesive and insert. For an unwrapped fruit mix, the insert material matters as much as the box.</p></details>
+    <details><summary>Can I have a magnetic closure on a book-style dry fruit box?</summary><p>Yes. A magnetic closure and a book-style structure can coexist. Confirm the magnet position and pull force on a physical sample.</p></details>
+    <details><summary>How long does a sample take?</summary><p>Sample turnaround is project-specific. Confirm the sample fee, courier cost and lead time in writing before you approve artwork.</p></details>
+    <details><summary>What is the difference between inside and outside dimensions?</summary><p>Inside net dimensions describe the space the fruit mix sits in. Finished outside dimensions include the board and wrap. Quote both, because a box that fits the mix may not fit the shelf or the carton.</p></details>
+    <details><summary>Which insert is best for a dry fruit box?</summary><p>Moulded pulp, paperboard and EVA are common. Paper-based inserts are easier to recycle; EVA is heavier and may need a food-contact statement. Confirm the insert material and its food-contact status before you approve a sample.</p></details>
+    <details><summary>Do these manufacturers ship worldwide?</summary><p>Several Chinese factories on this list publish export experience and destination markets, and two Indian suppliers hold an export code. Confirm Incoterms and the destination port or door in your quotation.</p></details>
+    <details><summary>What should I send for a first quotation?</summary><p>Fruit mix weight, box inside and outside dimensions, structure preference, insert direction, quantity per size, artwork status, finish direction and destination country. That is enough for a supplier to respond with a realistic MOQ path and sample brief.</p></details>
+  </div>
+</section>
+
+<section class="section white">
+  <div class="wrap article-column">
+    {cta_band("Ready to compare quotes?", "Share your specification with RigidLuxe and we will confirm the structure, MOQ path and sample plan.")}
+    <h2>Sources</h2>
+    <ul class="source-list">
+      <li>RigidLuxe - rigidluxe.com (accessed December 2026)</li>
+      <li>Pakoro - pakoro.com (accessed December 2026)</li>
+      <li>QunxingCraft - qunxingcraft.com (accessed December 2026)</li>
+      <li>TOPACK - chinatopack.com (accessed December 2026)</li>
+      <li>AopaBox - aopabox.com (accessed December 2026)</li>
+      <li>Chengyi Packaging - chengyipackagingbox.com (accessed December 2026)</li>
+      <li>Packaging Man - packaging-man.com (accessed December 2026)</li>
+      <li>HengTai Packaging - hengtaipacking.com (accessed December 2026)</li>
+      <li>Sant Gift Boxes - santpackagingboxes.com (accessed December 2026)</li>
+      <li>Kohinoor Packers - kohinoorpackers.com (accessed December 2026)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><div><p class="eyebrow">Keep reading</p><h2>Related guides</h2></div><p>Planning notes that pair with this shortlist.</p></div>
+    <div class="card-grid">
+      <article class="card"><div class="card-body"><span class="card-index">GUIDE</span><h3>Rigid Box MOQ</h3><p>How minimum order quantities are set per structure and per size.</p><a class="link" href="rigid-box-moq.html">Read guide</a></div></article>
+      <article class="card"><div class="card-body"><span class="card-index">GUIDE</span><h3>Two-Piece Rigid Boxes</h3><p>Lid and base construction, board and wrap choices.</p><a class="link" href="two-piece-rigid-boxes.html">Read guide</a></div></article>
+      <article class="card"><div class="card-body"><span class="card-index">GUIDE</span><h3>Drawer Rigid Boxes</h3><p>Sliding tray boxes for premium gifts and food sets.</p><a class="link" href="drawer-rigid-boxes.html">Read guide</a></div></article>
+      <article class="card"><div class="card-body"><span class="card-index">GUIDE</span><h3>Book-Style Rigid Boxes</h3><p>Magnetic closure and book-style structures explained.</p><a class="link" href="book-style-rigid-boxes.html">Read guide</a></div></article>
+      <article class="card"><div class="card-body"><span class="card-index">GUIDE</span><h3>Collapsible Rigid Boxes</h3><p>Flat-packed rigid boxes and freight savings.</p><a class="link" href="collapsible-rigid-boxes.html">Read guide</a></div></article>
+      <article class="card"><div class="card-body"><span class="card-index">GUIDE</span><h3>Foam vs Paper Inserts</h3><p>How insert material affects cost, weight and recycling.</p><a class="link" href="foam-versus-paper-inserts.html">Read guide</a></div></article>
+      <article class="card"><div class="card-body"><span class="card-index">GUIDE</span><h3>Custom Box Samples</h3><p>What a sample proves and what it does not.</p><a class="link" href="custom-box-samples.html">Read guide</a></div></article>
+      <article class="card"><div class="card-body"><span class="card-index">GUIDE</span><h3>Luxury Gift Packaging</h3><p>Premium gift box structures, inserts and finishes.</p><a class="link" href="luxury-gift-packaging.html">Read guide</a></div></article>
+    </div>
+  </div>
+</section>
+'''
+
+    faq_items = [
+        ("What is the MOQ for a custom rigid dry fruit box?", "RigidLuxe works from 5,000 units per structure per size. Other manufacturers in this list quote from 500 units up, and the Indian dry fruit box makers are built around much smaller festive orders."),
+        ("Can two sizes be combined to reach the MOQ?", "Not at RigidLuxe. Two sizes at 2,500 units each cannot be combined to reach the 5,000-unit minimum, because each size needs its own setup."),
+        ("Is a dry fruit gift box the same as a shipping carton?", "No. A gift box is not a tested outer carton. If the box must survive parcel shipping, request a transit-test report for the outer packaging separately."),
+        ("What board is used for rigid dry fruit boxes?", "Rigid boxes use greyboard wrapped in printed paper. Ask for the greyboard thickness in mm and the wrap paper weight in gsm as two separate figures, because grammage does not convert directly to thickness."),
+        ("Is a decorative dry fruit box food-safe?", "Not automatically. Ask for a food-contact statement covering the board, wrap, adhesive and insert. For an unwrapped fruit mix, the insert material matters as much as the box."),
+        ("Can I have a magnetic closure on a book-style dry fruit box?", "Yes. A magnetic closure and a book-style structure can coexist. Confirm the magnet position and pull force on a physical sample."),
+        ("How long does a sample take?", "Sample turnaround is project-specific. Confirm the sample fee, courier cost and lead time in writing before you approve artwork."),
+        ("What is the difference between inside and outside dimensions?", "Inside net dimensions describe the space the fruit mix sits in. Finished outside dimensions include the board and wrap. Quote both, because a box that fits the mix may not fit the shelf or the carton."),
+        ("Which insert is best for a dry fruit box?", "Moulded pulp, paperboard and EVA are common. Paper-based inserts are easier to recycle; EVA is heavier and may need a food-contact statement. Confirm the insert material and its food-contact status before you approve a sample."),
+        ("Do these manufacturers ship worldwide?", "Several Chinese factories on this list publish export experience and destination markets, and two Indian suppliers hold an export code. Confirm Incoterms and the destination port or door in your quotation."),
+        ("What should I send for a first quotation?", "Fruit mix weight, box inside and outside dimensions, structure preference, insert direction, quantity per size, artwork status, finish direction and destination country. That is enough for a supplier to respond with a realistic MOQ path and sample brief."),
+    ]
+
+    schema_article = {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Top 10 Dry Fruit Box Manufacturers: A Buyer's Shortlist",
+        "description": "A buyer's shortlist of global and Chinese dry fruit box manufacturers, plus what to ask before you place an order.",
+        "datePublished": "2026-12-23",
+        "dateModified": "2026-12-23",
+        "author": {"@type": "Organization", "name": "RigidLuxe"},
+        "publisher": {"@type": "Organization", "name": "RigidLuxe"},
+        "mainEntityOfPage": {"@type": "WebPage", "@id": f"{DOMAIN}/top-10-dry-fruit-box-manufacturers.html"},
+    }
+    schema_breadcrumb = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{DOMAIN}/"},
+            {"@type": "ListItem", "position": 2, "name": "Journal", "item": f"{DOMAIN}/blog.html"},
+            {"@type": "ListItem", "position": 3, "name": "Top 10 Dry Fruit Box Manufacturers", "item": f"{DOMAIN}/top-10-dry-fruit-box-manufacturers.html"},
+        ],
+    }
+    schema_faq = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in faq_items
+        ],
+    }
+    extra_head = (
+        f'  <script type="application/ld+json">{json.dumps(schema_article, ensure_ascii=False)}</script>\n'
+        f'  <script type="application/ld+json">{json.dumps(schema_breadcrumb, ensure_ascii=False)}</script>\n'
+        f'  <script type="application/ld+json">{json.dumps(schema_faq, ensure_ascii=False)}</script>\n'
+    )
+    related_blog = [
+        ("what-are-rigid-boxes.html", "What Is a Rigid Box?"),
+        ("rigid-box-dfm-rfq.html", "How to Prepare a Rigid Box RFQ"),
+        ("sampling-and-production-approval.html", "From Sample to Production: Approval Checklist"),
+    ]
+    hero = page_grid_hero("Top 10 Dry Fruit Box Manufacturers", "Top 10 Dry Fruit Box Manufacturers: A Buyer's Shortlist", "A buyer's shortlist of global and Chinese dry fruit box manufacturers, plus what to ask before you place an order.", "Top 10 Dry Fruit Box Manufacturers", "assets/images/article-dry-fruit-window-box.webp", "AI-generated illustration of a kraft rigid dry fruit gift box with a clear window and mixed nuts", ["Rigid gift boxes", "Compartment inserts", "MOQ and sampling notes"], "AI-generated illustrative rendering, not a customer project. Actual board, wrap, colour and finish are confirmed on a physical sample.")
+    article_body = article_layout_html(body.split('</section>', 1)[1] if '</section>' in body else body, related_blog)
+    full_body = hero + article_body
+    return page_shell(
+        "Top 10 Dry Fruit Box Manufacturers | RigidLuxe Packaging",
+        "A buyer's shortlist of global and Chinese dry fruit box manufacturers, plus what to ask before ordering. MOQ and insert checklist included.",
+        "top-10-dry-fruit-box-manufacturers.html",
+        full_body,
+        og_type="article",
+        og_image="assets/images/article-dry-fruit-window-box.webp",
+        extra_head=extra_head,
+    )
+
+
 def guide_article_html(slug, title, summary):
     detail = f'''<section class="section white"><div class="wrap article-column"><p class="eyebrow">Buyer guide</p><h2>What this guide helps you decide.</h2><p>{html.escape(summary)}</p><h3>Use the guide before you ask for a quotation.</h3><p>These planning notes help you describe the product, box, artwork and shipment consistently. The factory can then confirm the structure, board, insert and finish on a physical sample rather than treating a photo as a specification.</p><div class="notice-box">This is a planning guide for a custom project. It does not promise a fixed price, sample fee, lead time or laboratory test result.</div></div></section>'''
     hero = page_hero("Buyer guide", title, summary, "Guides")
@@ -1276,6 +1629,8 @@ for item in BUYING:
 for slug, title, summary, _ in BLOG_POSTS:
     if slug == "top-10-shoe-box-manufacturers.html":
         write_page(slug, shoe_box_manufacturers_article_html())
+    elif slug == "top-10-dry-fruit-box-manufacturers.html":
+        write_page(slug, dry_fruit_box_manufacturers_article_html())
     else:
         write_page(slug, guide_article_html(slug, title, summary))
 
