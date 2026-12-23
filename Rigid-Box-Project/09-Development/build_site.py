@@ -41,7 +41,7 @@ header = f'''
     <a class="brand" href="index.html" aria-label="{COMPANY} home"><img class="brand-logo" src="assets/images/logo-rigidluxe.svg" alt="{COMPANY} logo" width="180" height="32"><span class="sr-only">{COMPANY}</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
     <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
-      <a href="rigid-boxes.html">Products</a><a href="industries.html">Industries</a><a href="materials-and-finishes.html">Materials</a><a href="factory.html">Factory</a><a href="gallery.html">Gallery</a><a href="guides.html">Guides</a><a href="about.html">About</a><a href="quote.html">Contact</a>
+      <a href="rigid-boxes.html">Products</a><a href="industries.html">Industries</a><a href="materials-and-finishes.html">Materials</a><a href="factory.html">Factory</a><a href="gallery.html">Gallery</a><a href="guides.html">Guides</a><a href="blog.html">Blog</a><a href="about.html">About</a><a href="quote.html">Contact</a>
     </nav>
     <div class="header-actions"><a class="btn secondary" href="quote.html" data-cta-event="header_quote">Request a Quote</a><a class="btn gold" href="quote.html#rfq-form" data-cta-event="header_whatsapp">WhatsApp</a></div>
   </div>
@@ -111,6 +111,9 @@ FACTORY_GALLERY = [
 
 BLOG_IMAGES = {
     "top-10-shoe-box-manufacturers.html": "assets/images/article-shoe-box-two-piece.webp",
+    "what-are-rigid-boxes.html": "assets/images/product-two-piece.webp",
+    "rigid-box-dfm-rfq.html": "assets/images/factory-design-studio.webp",
+    "sampling-and-production-approval.html": "assets/images/factory-quality-control.webp",
 }
 
 def factory_gallery_html():
@@ -1035,11 +1038,20 @@ def shoe_box_manufacturers_article_html():
         f'  <script type="application/ld+json">{json.dumps(schema_breadcrumb, ensure_ascii=False)}</script>\n'
         f'  <script type="application/ld+json">{json.dumps(schema_faq, ensure_ascii=False)}</script>\n'
     )
+    related_blog = [
+        ("what-are-rigid-boxes.html", "What Is a Rigid Box?"),
+        ("rigid-box-dfm-rfq.html", "How to Prepare a Rigid Box RFQ"),
+        ("sampling-and-production-approval.html", "From Sample to Production: Approval Checklist"),
+    ]
+    # Hero stays full-width; the rest of the article sits in a two-column layout with sidebar.
+    hero = page_grid_hero("Top 10 Shoe Box Manufacturers", "Top 10 Shoe Box Manufacturers: A Buyer's Shortlist", "A buyer's shortlist of global and Chinese shoe box manufacturers, plus what to ask before you place an order.", "Top 10 Shoe Box Manufacturers", "assets/images/article-shoe-box-two-piece.webp", "AI-generated illustration of a navy two-piece rigid shoe box with a white sneaker", ["Rigid shoe boxes", "Folding cartons", "MOQ and sampling notes"], "AI-generated illustrative rendering, not a customer project. Actual board, wrap, colour and finish are confirmed on a physical sample.")
+    article_body = article_layout_html(body.split('</section>', 1)[1] if '</section>' in body else body, related_blog)
+    full_body = hero + article_body
     return page_shell(
         "Top 10 Shoe Box Manufacturers | RigidLuxe Packaging",
         "A buyer's shortlist of global and Chinese shoe box manufacturers, plus what to ask before you place an order. MOQ, structure and sourcing checklist included.",
         "top-10-shoe-box-manufacturers.html",
-        body,
+        full_body,
         og_type="article",
         og_image="assets/images/article-shoe-box-two-piece.webp",
         extra_head=extra_head,
@@ -1048,9 +1060,10 @@ def shoe_box_manufacturers_article_html():
 
 def guide_article_html(slug, title, summary):
     detail = f'''<section class="section white"><div class="wrap article-column"><p class="eyebrow">Buyer guide</p><h2>What this guide helps you decide.</h2><p>{html.escape(summary)}</p><h3>Use the guide before you ask for a quotation.</h3><p>These planning notes help you describe the product, box, artwork and shipment consistently. The factory can then confirm the structure, board, insert and finish on a physical sample rather than treating a photo as a specification.</p><div class="notice-box">This is a planning guide for a custom project. It does not promise a fixed price, sample fee, lead time or laboratory test result.</div></div></section>'''
-    body = f'''{page_hero("Buyer guide", title, summary, "Guides")}{detail}
-    <section class="section"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Next step</p><h2>Turn the guide into a brief.</h2></div><p>Send the product dimensions, box style, quantity, artwork and destination. If you are not sure which structure to use, tell us what you are comparing.</p></div><div class="hero-actions">{btn("Request a Quote", "quote.html#rfq-form", "btn", "guide_quote")}{btn("Request a Sample", "quote.html#rfq-form", "btn gold", "guide_sample")}{btn("WhatsApp Us", WHATSAPP_LINK, "btn secondary", "guide_whatsapp")}</div></div></section>
-    {cta_band("Have a packaging question?", "Share your reference image, size and target quantity. We can suggest the next practical step.")}'''
+    hero = page_hero("Buyer guide", title, summary, "Guides")
+    wrapped = article_layout_html(detail)
+    next_step = f'''<section class="section"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Next step</p><h2>Turn the guide into a brief.</h2></div><p>Send the product dimensions, box style, quantity, artwork and destination. If you are not sure which structure to use, tell us what you are comparing.</p></div><div class="hero-actions">{btn("Request a Quote", "quote.html#rfq-form", "btn", "guide_quote")}{btn("Request a Sample", "quote.html#rfq-form", "btn gold", "guide_sample")}{btn("WhatsApp Us", WHATSAPP_LINK, "btn secondary", "guide_whatsapp")}</div></div></section>'''
+    body = hero + wrapped + next_step + cta_band("Have a packaging question?", "Share your reference image, size and target quantity. We can suggest the next practical step.")
     return page_shell(f"{title} | {COMPANY}", f"{title}: {summary} Custom rigid packaging guidance from {COMPANY}. MOQ from {MOQ} units.", slug, body)
 
 
@@ -1066,13 +1079,102 @@ def guide_hub_html():
     return page_shell(f"Rigid Box Buying Guides | {COMPANY}", f"Rigid box guides from {COMPANY}: structure, materials, inserts, artwork, sampling, import costs and export documentation. MOQ from {MOQ} units.", "guides.html", body)
 
 
-def blog_hub_html():
-    cards = ''.join(f'<article class="card"><div class="svg-thumb"><img src="{BLOG_IMAGES.get(slug, "assets/images/factory-quality-control.webp")}" alt="{html.escape(title, quote=True)}" loading="lazy"></div><div class="card-body"><span class="card-index">JOURNAL</span><h3>{html.escape(title)}</h3><p>{html.escape(summary)}</p><a class="link" href="{slug}">Read article</a></div></article>' for slug, title, summary, _ in BLOG_POSTS)
-    body = f'''{page_hero("Journal", "Packaging Notes for Global Buyers", "Short, practical articles on rigid box structure, sampling, materials and buying a custom pack from China.", "Blog")}
-    <section class="section white"><div class="wrap"><div class="card-grid">{cards}</div></div></section>
-    {cta_band("Have a specific project?", "Use the quote form to share dimensions, quantity, finish direction and destination.")}'''
-    return page_shell(f"Packaging Blog | {COMPANY}", f"Packaging notes and buyer guides from {COMPANY}. Custom rigid boxes, samples, materials and export planning.", "blog.html", body)
+AUTHOR_INFO = {
+    "name": "RigidLuxe Packaging Team",
+    "role": "Custom rigid box manufacturer - Shenzhen, China",
+    "bio": "We are a Shenzhen-based rigid box OEM/ODM factory writing about structure, materials, sampling and export planning for global buyers. Every planning note is based on the questions buyers ask before they place an order.",
+    "email": "bpf2000@foxmail.com",
+    "phone": "+86 131 4991 0371",
+    "whatsapp": "https://wa.me/8613149910371",
+    "address": "No.17, Building 28, Shenzhen, China",
+}
 
+
+def blog_sidebar_html(related_posts=None):
+    """Right sidebar for blog articles: author card, contact card and optional related links."""
+    author = AUTHOR_INFO
+    rel_html = ""
+    if related_posts:
+        items = "".join(
+            '<li><a href="%s">%s</a></li>' % (slug, html.escape(title))
+            for slug, title in related_posts
+        )
+        rel_html = '<div class="blog-side-block blog-side-related"><h3>More articles</h3><ul class="blog-side-links">%s</ul></div>' % items
+    return (
+        '<aside class="blog-sidebar" aria-label="Author and contact">'
+        '<div class="sidebar-card blog-author-card">'
+        '<span class="blog-side-label">Written by</span>'
+        '<h3>%s</h3>'
+        '<p class="blog-author-role">%s</p>'
+        '<p>%s</p>'
+        '</div>'
+        '<div class="sidebar-card blog-contact-card">'
+        '<span class="blog-side-label">Talk to the factory</span>'
+        '<h3>Have a packaging question?</h3>'
+        '<p>Send your product size, box structure, quantity and destination. We reply with the next practical step.</p>'
+        '<ul class="blog-contact-list">'
+        '<li><strong>Email</strong><a href="mailto:%s">%s</a></li>'
+        '<li><strong>WhatsApp</strong><a href="%s" target="_blank" rel="noopener">%s</a></li>'
+        '<li><strong>Address</strong><span>%s</span></li>'
+        '</ul>'
+        '<a class="btn gold" href="quote.html#rfq-form" data-cta-event="blog_sidebar_quote">Request a Quote</a>'
+        '<a class="btn secondary" href="quote.html#rfq-form" data-cta-event="blog_sidebar_sample">Request a Sample</a>'
+        '</div>'
+        '%s'
+        '</aside>'
+    ) % (
+        html.escape(author["name"]),
+        html.escape(author["role"]),
+        html.escape(author["bio"]),
+        author["email"], author["email"],
+        author["whatsapp"], author["phone"],
+        html.escape(author["address"]),
+        rel_html,
+    )
+
+
+def blog_hub_html():
+    posts = [(slug, title, summary) for slug, title, summary, _ in BLOG_POSTS]
+    cards = "".join(
+        '<article class="blog-post-card"><a class="blog-post-thumb" href="%s">'
+        '<img src="%s" alt="%s" loading="lazy"></a>'
+        '<div class="blog-post-body"><span class="card-index">JOURNAL</span>'
+        '<h2><a href="%s">%s</a></h2>'
+        '<p>%s</p>'
+        '<a class="link" href="%s">Read article</a></div></article>' % (
+            slug,
+            BLOG_IMAGES.get(slug, "assets/images/factory-quality-control.webp"),
+            html.escape(title, quote=True),
+            slug, html.escape(title),
+            html.escape(summary),
+            slug,
+        )
+        for slug, title, summary in posts
+    )
+    related = [(s, t) for s, t, _ in posts[:4]]
+    body = (
+        page_hero("Journal", "Packaging Notes for Global Buyers", "Short, practical articles on rigid box structure, sampling, materials and buying a custom pack from China.", "Blog")
+        + '<section class="section white"><div class="wrap content-grid"><div class="blog-list">'
+        + '<div class="section-head"><div><p class="eyebrow">Latest articles</p><h2>Packaging notes for importers and brands.</h2></div></div>'
+        + cards
+        + '</div>'
+        + blog_sidebar_html(related)
+        + '</div></section>'
+        + cta_band("Have a specific project?", "Use the quote form to share dimensions, quantity, finish direction and destination.")
+    )
+    return page_shell("Packaging Blog | " + COMPANY, "Packaging notes and buyer guides from " + COMPANY + ". Custom rigid boxes, samples, materials and export planning.", "blog.html", body)
+
+
+def article_layout_html(article_html, related_posts=None, sidebar=True):
+    """Wrap article content in a two-column layout: article body + sticky author/contact sidebar."""
+    if not sidebar:
+        return article_html
+    return (
+        '<div class="wrap content-grid article-grid">'
+        '<div class="article-main">' + article_html + '</div>'
+        + blog_sidebar_html(related_posts)
+        + '</div>'
+    )
 
 def industries_hub_html():
     cards = ''.join(
