@@ -22,3 +22,4 @@ Thumbs.db
 
 # Workspace agent memory
 .workbuddy-ai/
+.tmp-rules/

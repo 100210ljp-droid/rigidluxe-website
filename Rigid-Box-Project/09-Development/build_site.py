@@ -3,6 +3,7 @@
 from pathlib import Path
 import json
 import html
+import os
 from content_data import PRODUCTS, INDUSTRIES, MATERIALS, FACTORY, BUYING, GUIDES, BLOG_POSTS
 
 SITE = Path(__file__).resolve().parent / "site"
@@ -18,7 +19,8 @@ WHATSAPP_NUMBER = "8613149910371"
 WHATSAPP_LINK = f"https://wa.me/{WHATSAPP_NUMBER}"
 ADDRESS = "No.17, Building 28, Shenzhen, China"  # user asked: 17号28栋
 MOQ = "5,000"
-DOMAIN = "https://example.com"  # placeholder until real domain is set
+DOMAIN = os.environ.get("RIGIDLUXE_DOMAIN", "https://rigidluxe.com").rstrip("/")
+ROBOTS = os.environ.get("RIGIDLUXE_ROBOTS", "index,follow")
 
 # Ensure QR code images exist (downloaded separately)
 for qr in ["wechat-qr-code.webp", "whatsapp-qr-code.webp"]:
@@ -107,6 +109,10 @@ FACTORY_GALLERY = [
     ("assets/images/factory-design-studio.webp", "Hands applying a label to a prototype rigid box"),
 ]
 
+BLOG_IMAGES = {
+    "top-10-shoe-box-manufacturers.html": "assets/images/article-shoe-box-two-piece.webp",
+}
+
 def factory_gallery_html():
     tiles = ''.join(f'<figure class="gallery-tile"><img src="{src}" alt="{html.escape(alt, quote=True)}" loading="lazy"><figcaption>{html.escape(alt)}</figcaption></figure>' for src, alt in FACTORY_GALLERY)
     return f'<div class="gallery-grid">{tiles}</div>'
@@ -137,7 +143,7 @@ index_html = f'''<!doctype html>
   <title>Custom Rigid Box Manufacturer | {COMPANY}</title>
   <meta name="description" content="Custom rigid box manufacturer from China. OEM/ODM magnetic, two-piece, drawer and book-style rigid boxes. MOQ from {MOQ} units. Request a quote with WhatsApp or file upload.">
   <link rel="canonical" href="{DOMAIN}/">
-  <meta name="robots" content="noindex,nofollow">
+  <meta name="robots" content="{ROBOTS}">
   <meta property="og:title" content="Custom Rigid Box Manufacturer | {COMPANY}">
   <meta property="og:description" content="Factory-direct rigid boxes from China. MOQ from {MOQ}. Request a quote via WhatsApp, email or file upload.">
   <meta property="og:type" content="website">
@@ -250,7 +256,7 @@ quote_html = f'''<!doctype html>
   <title>Request a Quote | {COMPANY}</title>
   <meta name="description" content="Request a custom rigid box quote. Tell us your product, box style, quantity, destination and upload reference artwork. MOQ from {MOQ} units.">
   <link rel="canonical" href="{DOMAIN}/quote.html">
-  <meta name="robots" content="noindex,nofollow">
+  <meta name="robots" content="{ROBOTS}">
   <link rel="preload" href="assets/css/site.css" as="style">
   <link rel="stylesheet" href="assets/css/site.css">
   <script>window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){{window.dataLayer.push(arguments);}};</script>
@@ -362,9 +368,11 @@ quote_html = f'''<!doctype html>
 </script>
 </body></html>'''
 
-def page_shell(title, description, canonical_path, body, extra_script=""):
+def page_shell(title, description, canonical_path, body, extra_script="", og_type="website", og_image=None, robots=None, extra_head=""):
     """Return one complete HTML page with shared header, footer and tracking shell."""
     canonical = f"{DOMAIN}/{canonical_path.lstrip('/')}" if canonical_path else f"{DOMAIN}/"
+    og_image_url = f"{DOMAIN}/{og_image.lstrip('/')}" if og_image else f"{DOMAIN}/assets/images/og-rigidluxe.jpg"
+    robots_val = robots or ROBOTS
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -373,18 +381,19 @@ def page_shell(title, description, canonical_path, body, extra_script=""):
   <title>{html.escape(title)}</title>
   <meta name="description" content="{html.escape(description, quote=True)}">
   <link rel="canonical" href="{canonical}">
-  <meta name="robots" content="noindex,nofollow">
+  <meta name="robots" content="{robots_val}">
   <meta property="og:title" content="{html.escape(title, quote=True)}">
   <meta property="og:description" content="{html.escape(description, quote=True)}">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="{og_type}">
   <meta property="og:url" content="{canonical}">
-  <meta property="og:image" content="{DOMAIN}/assets/images/og-rigidluxe.jpg">
+  <meta property="og:image" content="{og_image_url}">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon-rigidluxe.svg">
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon-rigidluxe.png">
   <link rel="preload" href="assets/css/site.css" as="style">
   <link rel="stylesheet" href="assets/css/site.css">
   <script>window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){{window.dataLayer.push(arguments);}};</script>
-</head>
+{extra_head}</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 {header}
@@ -698,6 +707,345 @@ def materials_hub_html():
     return page_shell(f"Rigid Box Materials & Finishes | {COMPANY}", f"Plan rigid box board, wrap papers, inserts, foil, emboss, lamination and UV with {COMPANY}. Custom premium rigid packaging, MOQ from {MOQ}.", "materials-and-finishes.html", body)
 
 
+
+
+def shoe_box_manufacturers_article_html():
+    """Top 10 Shoe Box Manufacturers buyer shortlist article (long-form landing page)."""
+    ai_note = "AI-generated illustrative rendering, not a customer project. Actual board, wrap, colour and finish are confirmed on a physical sample."
+
+    def ai_img(src, alt, caption):
+        return (f'<figure class="article-figure"><img src="{src}" alt="{html.escape(alt, quote=True)}" '
+                f'width="1200" height="800" loading="lazy">'
+                f'<figcaption>{html.escape(caption)} <span class="ai-flag">AI-generated illustration</span></figcaption></figure>')
+
+    def vendor(rank, name, url, domain_label, region, facts, why, best_for, verify):
+        fact_items = ''.join(f'<li>{f}</li>' for f in facts)
+        return f'''<article class="vendor-card" id="vendor-{rank}">
+  <div class="vendor-rank"><span>0{rank}</span></div>
+  <div class="vendor-body">
+    <div class="vendor-head"><h3>{html.escape(name)}</h3><a class="vendor-site" href="{url}" target="_blank" rel="noopener nofollow">{html.escape(domain_label)}</a></div>
+    <p class="vendor-meta">{html.escape(region)}</p>
+    <ul class="vendor-facts">{fact_items}</ul>
+    <p class="vendor-why">{why}</p>
+    <p class="vendor-best"><strong>Best fit for:</strong> {html.escape(best_for)}</p>
+    <p class="vendor-verify"><strong>Verify before ordering:</strong> {html.escape(verify)}</p>
+  </div>
+</article>'''
+
+    body = f'''
+{page_grid_hero("Top 10 Shoe Box Manufacturers", "Top 10 Shoe Box Manufacturers: A Buyer's Shortlist", "A buyer's shortlist of global and Chinese shoe box manufacturers, plus what to ask before you place an order.", "Top 10 Shoe Box Manufacturers", "assets/images/article-shoe-box-two-piece.webp", "AI-generated illustration of a navy two-piece rigid shoe box with a white sneaker", ["Rigid shoe boxes", "Folding cartons", "MOQ and sampling notes"], "AI-generated illustrative rendering, not a customer project. Actual board, wrap, colour and finish are confirmed on a physical sample.")}
+
+<section class="section white">
+  <div class="wrap article-column">
+    <p class="eyebrow">Direct answer</p>
+    <p class="direct-answer">For a custom rigid shoe box, start with RigidLuxe for OEM/ODM work from 5,000 units per size, then compare Pakoro and the specialist Chinese factories below on MOQ, structure range and export documentation. This shortlist covers ten manufacturers and distributors you can quote against, plus the questions that decide which one fits your project.</p>
+
+    <div class="takeaways">
+      <h2>Key takeaways</h2>
+      <ul>
+        <li>Shoe boxes are usually either folding cartons or rigid two-piece, drawer and book-style boxes. The structure you pick drives tooling, MOQ and unit price more than the printing does.</li>
+        <li>RigidLuxe works from 5,000 units per structure per size; two sizes at 2,500 each cannot be combined to reach that minimum.</li>
+        <li>Chinese manufacturers in this list quote MOQs from 100 sets to 5,000 units, so the lowest MOQ is rarely the lowest total cost.</li>
+        <li>Ask every supplier for board thickness in mm or gsm, wrap paper weight separately, and the exact inside and outside box dimensions.</li>
+        <li>A gift shoe box is not a shipping carton. Request a separate transit-test report before you rely on it as an outer pack.</li>
+        <li>Prices, sample fees and lead times in this article are project-specific and must be confirmed in writing.</li>
+      </ul>
+    </div>
+
+    <nav class="article-toc" aria-label="Table of contents">
+      <h2>In this article</h2>
+      <ol>
+        <li><a href="#how-ranked">How this shortlist is organized</a></li>
+        <li><a href="#shortlist">The top 10 shoe box manufacturers</a></li>
+        <li><a href="#compare">Side-by-side comparison</a></li>
+        <li><a href="#cost">What a shoe box order costs</a></li>
+        <li><a href="#checklist">Buyer checklist before you order</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<section class="section" id="how-ranked">
+  <div class="wrap article-column">
+    <p class="eyebrow">Method</p>
+    <h2>How this shortlist is organized</h2>
+    <p>This is a buyer's shortlist, not a laboratory ranking. Each manufacturer was reviewed on four dimensions that change what a first order actually feels like:</p>
+    <ul class="check-list">
+      <li><strong>Structure range.</strong> Whether the factory makes rigid two-piece, drawer, book-style and collapsible boxes, or only folding cartons.</li>
+      <li><strong>MOQ and sampling.</strong> The stated minimum order quantity and whether a physical sample is offered before production.</li>
+      <li><strong>Capacity and equipment.</strong> Press type, finishing lines and plant size, taken from the supplier's own published pages.</li>
+      <li><strong>Sourcing transparency.</strong> Whether MOQ, lead time and export documents are published in a way a first-time importer can verify.</li>
+    </ul>
+    <p class="ai-note">{ai_note}</p>
+    <div class="notice-box">Rankings reflect publicly available information reviewed in December 2026 and are not an endorsement or a guarantee of quality. Confirm every figure directly with the supplier before you place an order.</div>
+  </div>
+</section>
+
+<section class="section white" id="shortlist">
+  <div class="wrap">
+    <div class="section-head"><div><p class="eyebrow">The shortlist</p><h2>Top 10 shoe box manufacturers</h2></div><p>RigidLuxe and Pakoro are listed first as the two China-based rigid box specialists this site compares. The remaining eight are footnoted with the specific pages that were checked.</p></div>
+
+    {vendor(1, "RigidLuxe", "https://rigidluxe.com/", "rigidluxe.com", "Shenzhen, Guangdong, China - rigid box OEM/ODM",
+            ["OEM and ODM rigid box manufacturer focused on two-piece, drawer, book-style and collapsible structures",
+             "MOQ from 5,000 units per structure per size; two sizes at 2,500 units each cannot be combined",
+             "Board, wrap paper, print, foil, emboss, lamination and insert specified as one system",
+             "Export documentation and sample briefs handled through the quote process"],
+            "RigidLuxe is positioned first because the site documents structure-by-structure planning, a published MOQ rule and a sample-first workflow. That makes it the easiest starting point when you need a rigid shoe box rather than a folding carton.",
+            "Custom rigid shoe boxes, drawer and book-style packs, and projects that need a sample before a production run.",
+            "Board thickness in mm or gsm, wrap paper weight, box inside and outside dimensions, sample fee and lead time.")}
+
+    {vendor(2, "Pakoro", "https://pakoro.com/", "pakoro.com", "China - custom packaging and sourcing",
+            ["Custom packaging supplier covering rigid boxes and related print finishing",
+             "Positioned as a sourcing and custom-packaging partner for export buyers",
+             "Product, structure and material pages published on the supplier site"],
+            "Pakoro is listed second as the companion China sourcing option to RigidLuxe. Buyers who want a second quote on the same brief, or a supplier that handles a broader packaging basket, can send the same specification.",
+            "Second-source quotes and buyers who want one supplier across several packaging components.",
+            "MOQ per structure and size, whether rigid boxes are made in-house or subcontracted, sample turnaround and Incoterms.")}
+
+    {vendor(3, "Dongguan Jinying Packaging", "https://www.gpspacking.com/", "gpspacking.com", "Dongguan, China and Hai Phong, Vietnam",
+            ["Founded 1996, with production in Dongguan and a plant in Hai Phong, Vietnam",
+             "Roughly 9,500 sqm of floor space stated on the supplier site",
+             "MOQ is stated inconsistently across pages (1,000 and 500 appear in different places)"],
+            "Jinying is the most established rigid box specialist on this list by founding year, and the Vietnam plant is a practical option when a buyer is diversifying country of origin.",
+            "Buyers who need a long-established factory and a second country of manufacture.",
+            "Which MOQ figure applies, how Vietnam and China quotes differ, and who holds the export licence for each plant.")}
+
+    {vendor(4, "Linglongrui", "https://www.fancypackagingboxes.com/", "fancypackagingboxes.com", "Shenzhen, China",
+            ["Founded 2000, with roughly 200 to 300 staff stated",
+             "Heidelberg and Komori offset presses plus finishing lines",
+             "Export stated to more than 100 countries"],
+            "Linglongrui is a mid-sized specialist that pairs European offset presses with a wide export footprint, which usually means artwork files and shipping documents are handled routinely.",
+            "Brands that want offset print quality on a mid-volume rigid box run.",
+            "Which press a given job runs on, the MOQ for rigid shoe boxes specifically, and whether a white sample is provided.")}
+
+    {vendor(5, "Oneway Printing", "https://www.printpackagingboxes.com/", "printpackagingboxes.com", "China - printing and packaging",
+            ["Trading since 2004 according to the supplier site",
+             "Staff and floor-area figures differ between pages (400 to 600 staff and 13,000 sqm vs 5,000 sqm)",
+             "Offer both folding cartons and rigid boxes"],
+            "Oneway is a broad-line printer rather than a rigid-box-only house. That is useful when a shoe line needs matching cartons and gift boxes from one source.",
+            "Mixed programs: folding cartons for stock and rigid boxes for premium tiers.",
+            "Which facility makes the rigid boxes, the correct floor-area figure, and the MOQ split by structure.")}
+
+    {vendor(6, "Liyang Paper", "https://www.liyangprinting.com/", "liyangprinting.com", "China - paper printing and packaging",
+            ["Founding year is given as both 1999 and 2010 on different pages",
+             "About 200 staff and 10,000 sqm stated",
+             "MOQ quoted as both 500 and 1,000 depending on the page"],
+            "Liyang sits in the low-MOQ end of the specialist group, which suits a first test run or a limited colourway.",
+            "Trial orders and small launch runs before a full-size program.",
+            "The correct MOQ and founding date, and whether low-MOQ pricing holds at the 5,000-unit level.")}
+
+    {vendor(7, "Shanghai Unison", "https://paperbagchina.en.made-in-china.com/", "paperbagchina.en.made-in-china.com", "Shanghai, China - paper bags and boxes",
+            ["Verified marketplace storefront dated 2008-04-09 with about 155 staff and 14,852 sqm stated",
+             "Published MOQ of 500 units with a tiered price ladder from about US$0.96 down to US$0.19 per unit",
+             "Marketplace Diamond Member since 2020 and a 5.0 rating from 11 reviews"],
+            "Unison is the easiest factory in this list to model on price, because the marketplace storefront publishes a full tier ladder rather than a single 'contact us' figure.",
+            "Budget modelling and buyers who want a published price ladder before they enquire.",
+            "What the US$0.19 tier requires, whether the price includes printing and finishing, and the real unit weight for shipping.")}
+
+    {vendor(8, "Guangzhou Xinyi", "https://www.gzxinyiprint.com/", "gzxinyiprint.com", "Guangzhou, China",
+            ["MOQ stated from 100 sets, the lowest unit minimum on this list",
+             "Specialist in printed paper boxes and gift packaging"],
+            "Xinyi is the entry point for sample-level volumes. A 100-set minimum is useful for photography, trade shows or a single boutique launch.",
+            "Very small trial runs, samples for photography and short launch batches.",
+            "Per-unit cost at 100 sets versus 5,000, whether a custom size is possible at that volume, and stock board options.")}
+
+    {vendor(9, "Smurfit Westrock", "https://www.smurfitkappa.com/", "smurfitkappa.com", "Global - corrugated and paper-based packaging",
+            ["Global paper-based packaging group; its clothing and apparel sector page explicitly lists shoe box packaging",
+             "Strength is corrugated and folded carton production at scale rather than rigid gift boxes"],
+            "Smurfit Westrock is the benchmark for volume carton supply and for buyers who need a transit-ready shoe carton rather than a gift box.",
+            "Corrugated and folding-carton shoe boxes at large volume, and transit packaging for e-commerce.",
+            "Local plant coverage for your destination, minimum order volumes per plant, and whether rigid gift boxes are offered at all.")}
+
+    {vendor(10, "PCA (Packaging Corporation of America)", "https://www.packagingcorp.com/", "packagingcorp.com", "United States - containerboard and corrugated",
+            ["US containerboard and corrugated packaging producer",
+             "No shoe-specific packaging page was found during this review; the fit is inferred from its corrugated product range"],
+            "PCA is included for buyers who want a domestic US supply point for corrugated shoe cartons. Its fit for gift-grade shoe boxes is unverified from public pages.",
+            "US-based corrugated shoe cartons and domestic replenishment.",
+             "Whether shoe boxes are a served category, the nearest plant, and local minimums. Treat this entry as unverified until confirmed.")}
+
+    {ai_img("assets/images/article-shoe-box-insert-fit.webp",
+            "AI-generated illustration of a black rigid shoe box with moulded pulp insert and finger slot",
+            "Insert design changes the box depth and the unit cost more than most buyers expect. A moulded pulp or EVA insert must be quoted with the box, not after it.")}
+  </div>
+</section>
+
+<section class="section" id="compare">
+  <div class="wrap">
+    <div class="section-head"><div><p class="eyebrow">Comparison</p><h2>Side-by-side comparison</h2></div><p>Figures below are as published by each supplier in December 2026. Where a supplier states two different values, both are shown.</p></div>
+    <div class="table-scroll">
+      <table class="capability-table article-table">
+        <thead><tr><th>#</th><th>Manufacturer</th><th>Base</th><th>Stated MOQ</th><th>Main strength</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td><a href="#vendor-1">RigidLuxe</a></td><td>China</td><td>5,000 per structure per size</td><td>Rigid box OEM/ODM, sample-first workflow</td></tr>
+          <tr><td>2</td><td><a href="#vendor-2">Pakoro</a></td><td>China</td><td>Confirm per structure</td><td>Companion sourcing and custom packaging</td></tr>
+          <tr><td>3</td><td><a href="#vendor-3">Dongguan Jinying</a></td><td>China / Vietnam</td><td>500 or 1,000 (pages differ)</td><td>Established 1996, two-country production</td></tr>
+          <tr><td>4</td><td><a href="#vendor-4">Linglongrui</a></td><td>China</td><td>Confirm per structure</td><td>Heidelberg and Komori offset, 100+ export markets</td></tr>
+          <tr><td>5</td><td><a href="#vendor-5">Oneway Printing</a></td><td>China</td><td>Confirm per structure</td><td>Folding cartons and rigid boxes in one house</td></tr>
+          <tr><td>6</td><td><a href="#vendor-6">Liyang Paper</a></td><td>China</td><td>500 or 1,000 (pages differ)</td><td>Low-MOQ specialist for trial runs</td></tr>
+          <tr><td>7</td><td><a href="#vendor-7">Shanghai Unison</a></td><td>China</td><td>500</td><td>Published tiered price ladder</td></tr>
+          <tr><td>8</td><td><a href="#vendor-8">Guangzhou Xinyi</a></td><td>China</td><td>100 sets</td><td>Lowest unit minimum on this list</td></tr>
+          <tr><td>9</td><td><a href="#vendor-9">Smurfit Westrock</a></td><td>Global</td><td>Per plant</td><td>Corrugated and carton scale</td></tr>
+          <tr><td>10</td><td><a href="#vendor-10">PCA</a></td><td>United States</td><td>Per plant</td><td>Domestic US corrugated supply</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">MOQ is the manufacturer's own published figure and is not normalized. A 500-unit MOQ at one factory and a 5,000-unit MOQ at another are not comparable prices per unit.</p>
+  </div>
+</section>
+
+<section class="section white" id="cost">
+  <div class="wrap article-column">
+    <p class="eyebrow">Worked example</p>
+    <h2>What a shoe box order costs</h2>
+    <p>Unit price alone misleads, because Chinese quotation ladders fall steeply with volume. Using the published tier ladder from Shanghai Unison's marketplace storefront, a folding paper box drops from roughly US$0.96 per unit at the top tier to about US$0.19 per unit at volume.</p>
+    <div class="calc-example">
+      <p><strong>Illustrative calculation:</strong> 5,000 units at a US$0.23 entry tier = <strong>US$1,150</strong> in goods cost.</p>
+      <p>At US$0.96 per unit the same 5,000 units would cost US$4,800. The difference is volume terms, not a better box.</p>
+      <p>The same principle applies to rigid boxes: a 5,000-unit run carries a materially lower unit cost than a 500-unit trial, but the trial is still the right first step if the artwork, board and insert are not yet proven.</p>
+    </div>
+    <p class="ai-note">Prices above are published marketplace figures used for modelling only. They exclude freight, duty, insert, printing and finishing unless the supplier states otherwise.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    {cta_band("Need a shoe box quote?", "Send the shoe size, box structure, quantity per size and destination. We can confirm the MOQ path and sample brief in the first reply.")}
+  </div>
+</section>
+
+<section class="section white" id="checklist">
+  <div class="wrap article-column">
+    <p class="eyebrow">Before you order</p>
+    <h2>Buyer checklist before you order</h2>
+    <ol class="check-list">
+      <li>State the shoe size and the box's <strong>inside net dimensions</strong> separately from its <strong>finished outside dimensions</strong>.</li>
+      <li>Specify board thickness in mm or gsm, and wrap paper weight as a separate figure. Grammage does not convert directly to thickness.</li>
+      <li>Confirm the structure: two-piece, drawer, book-style or collapsible. A magnetic closure and a book-style box can coexist.</li>
+      <li>Ask for the MOQ per structure and per size, not one blended number.</li>
+      <li>Request a physical sample and confirm the sample fee, courier cost and whether it is credited against production.</li>
+      <li>Decide whether the gift box is the shipping carton. If not, request a separate transit-test report for the outer pack.</li>
+      <li>Get the export documents list in writing: invoice, packing list, certificate of origin and any test report.</li>
+      <li>Confirm Incoterms, lead time from sample approval, and who pays duty and freight.</li>
+    </ol>
+    {ai_img("assets/images/article-shoe-box-collapsible.webp",
+            "AI-generated illustration of a collapsible rigid shoe box shown assembled and flat-packed",
+            "Collapsible rigid boxes cut freight volume but change the assembly step. Confirm who assembles the box and how it is shipped.")}
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap article-column">
+    <p class="eyebrow">FAQ</p>
+    <h2>Frequently asked questions</h2>
+    <details open><summary>What is the MOQ for a custom rigid shoe box?</summary><p>RigidLuxe works from 5,000 units per structure per size. Other manufacturers in this list quote from 100 sets to 1,000 units, but the lower the MOQ, the higher the unit price usually is.</p></details>
+    <details><summary>Can two sizes be combined to reach the MOQ?</summary><p>Not at RigidLuxe. Two sizes at 2,500 units each cannot be combined to reach the 5,000-unit minimum, because each size needs its own setup.</p></details>
+    <details><summary>Is a shoe box the same as a shipping carton?</summary><p>No. A gift shoe box is not a tested outer carton. If the box must survive parcel shipping, request a transit-test report for the outer packaging separately.</p></details>
+    <details><summary>What board is used for rigid shoe boxes?</summary><p>Rigid boxes use greyboard wrapped in printed paper. Ask for the greyboard thickness in mm and the wrap paper weight in gsm as two separate figures, because grammage does not convert directly to thickness.</p></details>
+    <details><summary>Can I have a magnetic closure on a book-style box?</summary><p>Yes. A magnetic closure and a book-style structure can coexist. Confirm the magnet position and pull force on a physical sample.</p></details>
+    <details><summary>How long does a sample take?</summary><p>Sample turnaround is project-specific. Confirm the sample fee, courier cost and lead time in writing before you approve artwork.</p></details>
+    <details><summary>What is the difference between inside and outside dimensions?</summary><p>Inside net dimensions describe the space the shoe sits in. Finished outside dimensions include the board and wrap. Quote both, because a box that fits the shoe may not fit the shelf or the carton.</p></details>
+    <details><summary>Do these manufacturers ship worldwide?</summary><p>Most of the Chinese factories on this list state export experience, and several publish export destinations. Confirm Incoterms and the destination port or door in your quotation.</p></details>
+    <details><summary>Which supplier is cheapest?</summary><p>No single answer. Published ladders show large gaps between volume tiers, so the cheapest supplier depends on your quantity, structure and finish. Model at least two quantity tiers before deciding.</p></details>
+    <details><summary>Are the rankings in this article paid placements?</summary><p>No. The order is a buyer's shortlist based on publicly available information reviewed in December 2026. RigidLuxe and Pakoro are the two China-based specialists this site compares, which is why they lead the list.</p></details>
+    <details><summary>What should I send for a first quotation?</summary><p>Shoe size, box inside and outside dimensions, structure preference, quantity per size, artwork status, finish direction and destination country. That is enough for a supplier to respond with a realistic MOQ path and sample brief.</p></details>
+  </div>
+</section>
+
+<section class="section white">
+  <div class="wrap article-column">
+    {cta_band("Ready to compare quotes?", "Share your specification with RigidLuxe and we will confirm the structure, MOQ path and sample plan.")}
+    <h2>Sources</h2>
+    <ul class="source-list">
+      <li>RigidLuxe — rigidluxe.com (accessed December 2026)</li>
+      <li>Pakoro — pakoro.com (accessed December 2026)</li>
+      <li>Dongguan Jinying Packaging — gpspacking.com (accessed December 2026)</li>
+      <li>Linglongrui — fancypackagingboxes.com (accessed December 2026)</li>
+      <li>Oneway Printing — printpackagingboxes.com (accessed December 2026)</li>
+      <li>Liyang Paper — liyangprinting.com (accessed December 2026)</li>
+      <li>Shanghai Unison — paperbagchina.en.made-in-china.com (accessed December 2026)</li>
+      <li>Guangzhou Xinyi — gzxinyiprint.com (accessed December 2026)</li>
+      <li>Smurfit Westrock — smurfitkappa.com, clothing and apparel sector page (accessed December 2026)</li>
+      <li>Packaging Corporation of America — packagingcorp.com (accessed December 2026)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><div><p class="eyebrow">Keep reading</p><h2>Related guides</h2></div><p>Planning notes that pair with this shortlist.</p></div>
+    <div class="card-grid">
+      <article class="card"><div class="card-body"><span class="card-index">GUIDE</span><h3>Rigid Box MOQ</h3><p>How minimum order quantities are set per structure and per size.</p><a class="link" href="rigid-box-moq.html">Read guide</a></div></article>
+      <article class="card"><div class="card-body"><span class="card-index">GUIDE</span><h3>Two-Piece Rigid Boxes</h3><p>Lid and base construction, board and wrap choices.</p><a class="link" href="two-piece-rigid-boxes.html">Read guide</a></div></article>
+      <article class="card"><div class="card-body"><span class="card-index">GUIDE</span><h3>Drawer Rigid Boxes</h3><p>Sliding tray boxes for premium shoe and apparel packs.</p><a class="link" href="drawer-rigid-boxes.html">Read guide</a></div></article>
+      <article class="card"><div class="card-body"><span class="card-index">GUIDE</span><h3>Book-Style Rigid Boxes</h3><p>Magnetic closure and book-style structures explained.</p><a class="link" href="book-style-rigid-boxes.html">Read guide</a></div></article>
+      <article class="card"><div class="card-body"><span class="card-index">GUIDE</span><h3>Collapsible Rigid Boxes</h3><p>Flat-packed rigid boxes and freight savings.</p><a class="link" href="collapsible-rigid-boxes.html">Read guide</a></div></article>
+      <article class="card"><div class="card-body"><span class="card-index">GUIDE</span><h3>Importing Rigid Boxes</h3><p>Documents, duty and shipping basics for first-time importers.</p><a class="link" href="importing-rigid-boxes.html">Read guide</a></div></article>
+      <article class="card"><div class="card-body"><span class="card-index">GUIDE</span><h3>Custom Box Samples</h3><p>What a sample proves and what it does not.</p><a class="link" href="custom-box-samples.html">Read guide</a></div></article>
+      <article class="card"><div class="card-body"><span class="card-index">GUIDE</span><h3>Fashion &amp; Apparel Packaging</h3><p>Shoe and apparel packaging by structure and finish.</p><a class="link" href="fashion-apparel-packaging.html">Read guide</a></div></article>
+    </div>
+  </div>
+</section>
+'''
+
+    faq_items = [
+        ("What is the MOQ for a custom rigid shoe box?", "RigidLuxe works from 5,000 units per structure per size. Other manufacturers in this list quote from 100 sets to 1,000 units, but the lower the MOQ, the higher the unit price usually is."),
+        ("Can two sizes be combined to reach the MOQ?", "Not at RigidLuxe. Two sizes at 2,500 units each cannot be combined to reach the 5,000-unit minimum, because each size needs its own setup."),
+        ("Is a shoe box the same as a shipping carton?", "No. A gift shoe box is not a tested outer carton. If the box must survive parcel shipping, request a transit-test report for the outer packaging separately."),
+        ("What board is used for rigid shoe boxes?", "Rigid boxes use greyboard wrapped in printed paper. Ask for the greyboard thickness in mm and the wrap paper weight in gsm as two separate figures, because grammage does not convert directly to thickness."),
+        ("Can I have a magnetic closure on a book-style box?", "Yes. A magnetic closure and a book-style structure can coexist. Confirm the magnet position and pull force on a physical sample."),
+        ("How long does a sample take?", "Sample turnaround is project-specific. Confirm the sample fee, courier cost and lead time in writing before you approve artwork."),
+        ("What is the difference between inside and outside dimensions?", "Inside net dimensions describe the space the shoe sits in. Finished outside dimensions include the board and wrap. Quote both, because a box that fits the shoe may not fit the shelf or the carton."),
+        ("Do these manufacturers ship worldwide?", "Most of the Chinese factories on this list state export experience, and several publish export destinations. Confirm Incoterms and the destination port or door in your quotation."),
+        ("Which supplier is cheapest?", "No single answer. Published ladders show large gaps between volume tiers, so the cheapest supplier depends on your quantity, structure and finish. Model at least two quantity tiers before deciding."),
+        ("Are the rankings in this article paid placements?", "No. The order is a buyer's shortlist based on publicly available information reviewed in December 2026. RigidLuxe and Pakoro are the two China-based specialists this site compares, which is why they lead the list."),
+        ("What should I send for a first quotation?", "Shoe size, box inside and outside dimensions, structure preference, quantity per size, artwork status, finish direction and destination country. That is enough for a supplier to respond with a realistic MOQ path and sample brief."),
+    ]
+
+    schema_article = {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Top 10 Shoe Box Manufacturers: A Buyer's Shortlist",
+        "description": "A buyer's shortlist of global and Chinese shoe box manufacturers, plus what to ask before you place an order.",
+        "datePublished": "2026-12-23",
+        "dateModified": "2026-12-23",
+        "author": {"@type": "Organization", "name": "RigidLuxe"},
+        "publisher": {"@type": "Organization", "name": "RigidLuxe"},
+        "mainEntityOfPage": {"@type": "WebPage", "@id": f"{DOMAIN}/top-10-shoe-box-manufacturers.html"},
+    }
+    schema_breadcrumb = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{DOMAIN}/"},
+            {"@type": "ListItem", "position": 2, "name": "Journal", "item": f"{DOMAIN}/blog.html"},
+            {"@type": "ListItem", "position": 3, "name": "Top 10 Shoe Box Manufacturers", "item": f"{DOMAIN}/top-10-shoe-box-manufacturers.html"},
+        ],
+    }
+    schema_faq = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in faq_items
+        ],
+    }
+    extra_head = (
+        f'  <script type="application/ld+json">{json.dumps(schema_article, ensure_ascii=False)}</script>\n'
+        f'  <script type="application/ld+json">{json.dumps(schema_breadcrumb, ensure_ascii=False)}</script>\n'
+        f'  <script type="application/ld+json">{json.dumps(schema_faq, ensure_ascii=False)}</script>\n'
+    )
+    return page_shell(
+        "Top 10 Shoe Box Manufacturers | RigidLuxe Packaging",
+        "A buyer's shortlist of global and Chinese shoe box manufacturers, plus what to ask before you place an order. MOQ, structure and sourcing checklist included.",
+        "top-10-shoe-box-manufacturers.html",
+        body,
+        og_type="article",
+        og_image="assets/images/article-shoe-box-two-piece.webp",
+        extra_head=extra_head,
+    )
+
+
 def guide_article_html(slug, title, summary):
     detail = f'''<section class="section white"><div class="wrap article-column"><p class="eyebrow">Buyer guide</p><h2>What this guide helps you decide.</h2><p>{html.escape(summary)}</p><h3>Use the guide before you ask for a quotation.</h3><p>These planning notes help you describe the product, box, artwork and shipment consistently. The factory can then confirm the structure, board, insert and finish on a physical sample rather than treating a photo as a specification.</p><div class="notice-box">This is a planning guide for a custom project. It does not promise a fixed price, sample fee, lead time or laboratory test result.</div></div></section>'''
     body = f'''{page_hero("Buyer guide", title, summary, "Guides")}{detail}
@@ -719,7 +1067,7 @@ def guide_hub_html():
 
 
 def blog_hub_html():
-    cards = ''.join(f'<article class="card"><div class="card-body"><span class="card-index">JOURNAL</span><h3>{html.escape(title)}</h3><p>{html.escape(summary)}</p><a class="link" href="{slug}">Read article</a></div></article>' for slug, title, summary, _ in BLOG_POSTS)
+    cards = ''.join(f'<article class="card"><div class="svg-thumb"><img src="{BLOG_IMAGES.get(slug, "assets/images/factory-quality-control.webp")}" alt="{html.escape(title, quote=True)}" loading="lazy"></div><div class="card-body"><span class="card-index">JOURNAL</span><h3>{html.escape(title)}</h3><p>{html.escape(summary)}</p><a class="link" href="{slug}">Read article</a></div></article>' for slug, title, summary, _ in BLOG_POSTS)
     body = f'''{page_hero("Journal", "Packaging Notes for Global Buyers", "Short, practical articles on rigid box structure, sampling, materials and buying a custom pack from China.", "Blog")}
     <section class="section white"><div class="wrap"><div class="card-grid">{cards}</div></div></section>
     {cta_band("Have a specific project?", "Use the quote form to share dimensions, quantity, finish direction and destination.")}'''
@@ -823,10 +1171,11 @@ for item in FACTORY:
     write_page(item["slug"], factory_page_html(item))
 for item in BUYING:
     write_page(item["slug"], buying_page_html(item))
-for slug, title, summary in GUIDES:
-    if slug in written:
-        continue
-    write_page(slug, guide_article_html(slug, title, summary))
+for slug, title, summary, _ in BLOG_POSTS:
+    if slug == "top-10-shoe-box-manufacturers.html":
+        write_page(slug, shoe_box_manufacturers_article_html())
+    else:
+        write_page(slug, guide_article_html(slug, title, summary))
 
 state = {
     "homepage": str(SITE / "index.html"),

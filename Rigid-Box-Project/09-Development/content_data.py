@@ -738,6 +738,7 @@ GUIDES = [
 ]
 
 BLOG_POSTS = [
+    ("top-10-shoe-box-manufacturers.html", "Top 10 Shoe Box Manufacturers", "A buyer's shortlist of global and Chinese shoe box manufacturers, plus what to ask before you place an order.", "blog"),
     ("what-are-rigid-boxes.html", "What Is a Rigid Box?", "A rigid box uses a stiff board structure to protect and present a product. Learn how structure, wrap and inserts work together.", "rigid-boxes"),
     ("rigid-box-dfm-rfq.html", "How to Prepare a Rigid Box RFQ", "The product dimensions, quantity, finish and destination details that make a quotation more useful.", "how-to-order"),
     ("sampling-and-production-approval.html", "From Sample to Production: Approval Checklist", "What to record when you approve a sample so the production batch has a clear reference.", "custom-box-samples"),
