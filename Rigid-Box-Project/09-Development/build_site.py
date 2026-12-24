@@ -39,7 +39,7 @@ ICONS = {
 # Navigation config: 8 primary menus (execution brief Table 1)
 # Each group: (group title, [(label, href, note_or_None), ...])
 NAV_CONFIG = [
-    ("Rigid Boxes", "rigid-boxes.html", [
+    ("Products", "rigid-boxes.html", [
         ("By structure", [
             ("Magnetic Closure Rigid Boxes", "magnetic-closure-rigid-boxes.html", "Book-style opening with hidden magnets"),
             ("Two-Piece Rigid Boxes", "two-piece-rigid-boxes.html", "Separate lid and base, stackable"),
@@ -55,7 +55,7 @@ NAV_CONFIG = [
             ("Custom Shaped Boxes", "custom-shaped-boxes.html", "Die-cut outlines beyond rectangles"),
         ]),
     ]),
-    ("By Industry", "industries.html", [
+    ("Industries", "industries.html", [
         ("Beauty & personal care", [
             ("Perfume Packaging", "perfume-packaging.html", None),
             ("Cosmetic Packaging", "cosmetic-packaging.html", None),
@@ -77,7 +77,7 @@ NAV_CONFIG = [
             ("Electronics Packaging", "electronics-packaging.html", None),
         ]),
     ]),
-    ("Customization", "materials-and-finishes.html", [
+    ("Customize", "materials-and-finishes.html", [
         ("Materials & surface", [
             ("Materials & Finishes Library", "materials-and-finishes.html", "Board, wrap, foil, lamination, UV"),
             ("Printing", "custom-printing.html", "Offset, digital and special inks"),
@@ -91,7 +91,7 @@ NAV_CONFIG = [
             ("Ribbon & Accessories", "ribbon-accessories.html", "Pulls, bows and trims"),
         ]),
     ]),
-    ("Our Factory", "factory.html", [
+    ("Factory", "factory.html", [
         ("Visit & verify", [
             ("Factory Overview", "factory.html", "Company, location and capability"),
             ("Factory Tour", "factory-tour.html", "Step-by-step production walkthrough"),
@@ -105,7 +105,7 @@ NAV_CONFIG = [
             ("Warehouse & Shipping", "warehouse-shipping.html", None),
         ]),
     ]),
-    ("Our Work", "gallery.html", [
+    ("Work", "gallery.html", [
         ("Showcase", [
             ("Product Gallery", "gallery.html", "Structures, finishes and details"),
             ("Packaging Case Studies", "packaging-case-studies.html", "Approved public projects only"),
@@ -138,7 +138,7 @@ NAV_CONFIG = [
             ("Downloads", "downloads.html", "Checklists and templates"),
         ]),
     ]),
-    ("About & Contact", "about.html", [
+    ("About", "about.html", [
         ("Company", [
             ("About RigidLuxe", "about.html", None),
             ("Why Choose Us", "why-choose-us.html", None),
