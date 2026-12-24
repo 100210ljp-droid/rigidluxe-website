@@ -375,3 +375,86 @@ h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif;line-height:1.08;letter-
   .blog-post-card{grid-template-columns:1fr}
   .blog-post-thumb img{min-height:200px;aspect-ratio:16/9}
 }
+
+/* ===== Mega menu + search (2026-12 upgrade) ===== */
+.nav-list{display:flex;align-items:center;gap:4px;list-style:none;margin:0;padding:0}
+.nav-item{position:relative}
+.nav-link{display:inline-flex;align-items:center;gap:5px;padding:10px 9px;font-size:13px;font-weight:600;color:var(--charcoal);white-space:nowrap;border-radius:3px}
+.nav-link:after{content:"";width:5px;height:5px;border-right:1.4px solid var(--muted);border-bottom:1.4px solid var(--muted);transform:rotate(45deg) translateY(-1px);opacity:.55}
+.nav-link:hover,.nav-item:focus-within .nav-link{color:var(--ink);background:rgba(212,184,126,.16)}
+.mega{display:none;position:absolute;left:0;top:100%;z-index:120;background:var(--soft-white);border:1px solid var(--line);box-shadow:var(--shadow);padding:22px 24px 16px;min-width:660px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:6px 28px;border-radius:4px}
+.nav-item:last-child .mega{left:auto;right:0}
+.nav-item.has-mega:hover > .mega,.nav-item.has-mega:focus-within > .mega,.nav-item.has-mega.open > .mega{display:grid}
+.nav-group-title{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--champagne);font-weight:700;margin:0 0 8px}
+.nav-group ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.nav-group a{display:block;padding:6px 8px;font-size:13px;line-height:1.35;color:var(--charcoal);border-radius:3px;text-decoration:none}
+.nav-group a:hover{background:var(--warm-ivory);color:var(--ink)}
+.nav-note{display:block;font-size:11px;color:var(--muted);margin-top:1px}
+.mega-foot{grid-column:1/-1;border-top:1px solid var(--line);margin-top:8px;padding-top:10px}
+.mega-all{font-size:12px;font-weight:700;color:var(--ink);text-decoration:none}
+.mega-all:hover{color:var(--champagne)}
+.search-toggle{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border:1px solid var(--line);background:transparent;border-radius:var(--radius);color:var(--charcoal)}
+.search-toggle:hover{background:var(--warm-ivory)}
+.site-search{border-top:1px solid var(--line);background:var(--soft-white);padding:14px 0}
+.site-search[hidden]{display:none}
+.search-form{display:flex;gap:8px;max-width:720px}
+.search-form input{flex:1;padding:11px 14px;border:1px solid var(--line);border-radius:var(--radius);font-size:14px}
+.search-hint{font-size:12px;color:var(--muted);margin:8px 0 0}
+.footer-grid-8{grid-template-columns:1.5fr repeat(7,1fr);gap:18px}
+.footer-grid-8 .footer-col h3{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--champagne);margin:0 0 10px}
+.footer-grid-8 .footer-col a{display:block;font-size:12.5px;padding:3px 0;color:#d9dde1;text-decoration:none}
+.footer-grid-8 .footer-col a:hover{color:var(--champagne)}
+.footer-grid-8 .footer-contact{min-width:150px}
+.footer-grid-8 .footer-contact p{font-size:12.5px;margin:0 0 6px;color:#d9dde1}
+@media (max-width:1100px){
+  .nav-list{gap:0}
+  .nav-link{padding:9px 6px;font-size:12.5px}
+  .mega{min-width:520px}
+}
+@media (max-width:900px){
+  .nav-list{flex-direction:column;align-items:stretch;width:100%;gap:0}
+  .nav-item{border-bottom:1px solid var(--line);position:static}
+  .nav-link{width:100%;justify-content:space-between;padding:13px 4px;font-size:14px}
+  .nav-link:after{margin-right:4px}
+  .mega{position:static;display:none!important;min-width:0;box-shadow:none;border:1px solid var(--line);padding:10px 12px 12px;grid-template-columns:1fr;margin-bottom:8px;background:var(--soft-white)}
+  .nav-item.open > .mega{display:grid!important}
+  .nav-group{margin-bottom:6px}
+  .nav-group a{padding:9px 6px;font-size:13px}
+  .mega-foot{margin-top:4px}
+  .footer-grid-8{grid-template-columns:repeat(2,1fr)}
+}
+
+/* ===== 2026-12 upgrade: library, cost, tools, search ===== */
+.swatch-group{margin-bottom:38px}
+.swatch-group-title{font:700 12px/1.2 Inter,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--champagne);margin:0 0 14px}
+.swatch-card .card-body{display:flex;flex-direction:column;gap:6px}
+.swatch-card .swatch-thumb img{width:100%;height:130px;object-fit:cover}
+.swatch-card h3{font-size:18px!important;margin:0}
+.swatch-card p{font-size:13px!important;color:var(--muted);margin:0}
+.swatch-card .swatch-best strong{color:var(--charcoal)}
+.swatch-card .plain-list.small{margin:0;padding-left:16px;font-size:12px;color:var(--muted)}
+.swatch-card .swatch-meta{display:flex;flex-wrap:wrap;gap:8px;font-size:11px;color:var(--muted);border-top:1px solid var(--line);padding-top:8px;margin-top:4px}
+.swatch-card .link{margin-top:6px;font-weight:700;color:var(--ink);font-size:13px}
+.swatch-card .link:after{content:" \2192"}
+.swatch-card{scroll-margin-top:100px}
+.search-results{margin-top:22px}
+.search-list{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-direction:column;gap:10px}
+.search-list li{border:1px solid var(--line);background:var(--soft-white);padding:14px 16px}
+.search-list li a{display:block;font-weight:700;color:var(--ink);margin-bottom:4px}
+.search-list li span{font-size:13px;color:var(--muted)}
+.search-empty{padding:16px;background:var(--warm-ivory);border-left:3px solid var(--champagne)}
+.cbm-tool{border:1px solid var(--line);background:var(--soft-white);padding:22px 24px;margin:22px 0}
+.cbm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.cbm-grid label{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.cbm-grid input,.cbm-grid select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:var(--radius);font-size:14px;background:#fff}
+.cbm-actions{display:flex;gap:10px;margin:16px 0 10px}
+.cbm-result{padding:14px 16px;background:var(--warm-ivory);border-left:3px solid var(--champagne);font-size:14px;line-height:1.7}
+.cbm-result strong{color:var(--ink)}
+@media (max-width:900px){.cbm-grid{grid-template-columns:1fr}}
+
+/* --- Upgrade: quote form helpers --- */
+.hp-field{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;overflow:hidden!important;opacity:0!important}
+.file-hint{font-size:12px;color:#6b7280;margin:6px 0 0}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.5;color:var(--ink)}
+.consent input{margin-top:3px;flex:0 0 auto}
+.consent a{color:var(--ink);text-decoration:underline}

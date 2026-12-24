@@ -1,0 +1,826 @@
+{
+ "assets/images/article-dry-fruit-compartment-insert.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/article-dry-fruit-compartment-insert.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/article-dry-fruit-compartment-insert-800w.webp",
+    "avif": "assets/images/resp/article-dry-fruit-compartment-insert-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/article-dry-fruit-compartment-insert-480w.webp",
+    "avif": "assets/images/resp/article-dry-fruit-compartment-insert-480w.avif"
+   }
+  ]
+ },
+ "assets/images/article-dry-fruit-drawer-collapsible.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/article-dry-fruit-drawer-collapsible.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/article-dry-fruit-drawer-collapsible-800w.webp",
+    "avif": "assets/images/resp/article-dry-fruit-drawer-collapsible-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/article-dry-fruit-drawer-collapsible-480w.webp",
+    "avif": "assets/images/resp/article-dry-fruit-drawer-collapsible-480w.avif"
+   }
+  ]
+ },
+ "assets/images/article-dry-fruit-window-box.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/article-dry-fruit-window-box.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/article-dry-fruit-window-box-800w.webp",
+    "avif": "assets/images/resp/article-dry-fruit-window-box-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/article-dry-fruit-window-box-480w.webp",
+    "avif": "assets/images/resp/article-dry-fruit-window-box-480w.avif"
+   }
+  ]
+ },
+ "assets/images/article-shoe-box-collapsible.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/article-shoe-box-collapsible.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/article-shoe-box-collapsible-800w.webp",
+    "avif": "assets/images/resp/article-shoe-box-collapsible-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/article-shoe-box-collapsible-480w.webp",
+    "avif": "assets/images/resp/article-shoe-box-collapsible-480w.avif"
+   }
+  ]
+ },
+ "assets/images/article-shoe-box-insert-fit.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/article-shoe-box-insert-fit.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/article-shoe-box-insert-fit-800w.webp",
+    "avif": "assets/images/resp/article-shoe-box-insert-fit-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/article-shoe-box-insert-fit-480w.webp",
+    "avif": "assets/images/resp/article-shoe-box-insert-fit-480w.avif"
+   }
+  ]
+ },
+ "assets/images/article-shoe-box-two-piece.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/article-shoe-box-two-piece.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/article-shoe-box-two-piece-800w.webp",
+    "avif": "assets/images/resp/article-shoe-box-two-piece-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/article-shoe-box-two-piece-480w.webp",
+    "avif": "assets/images/resp/article-shoe-box-two-piece-480w.avif"
+   }
+  ]
+ },
+ "assets/images/article-wine-collapsible-flat-vs-assembled.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/article-wine-collapsible-flat-vs-assembled.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/article-wine-collapsible-flat-vs-assembled-800w.webp",
+    "avif": "assets/images/resp/article-wine-collapsible-flat-vs-assembled-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/article-wine-collapsible-flat-vs-assembled-480w.webp",
+    "avif": "assets/images/resp/article-wine-collapsible-flat-vs-assembled-480w.avif"
+   }
+  ]
+ },
+ "assets/images/article-wine-hinged-velvet-box.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/article-wine-hinged-velvet-box.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/article-wine-hinged-velvet-box-800w.webp",
+    "avif": "assets/images/resp/article-wine-hinged-velvet-box-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/article-wine-hinged-velvet-box-480w.webp",
+    "avif": "assets/images/resp/article-wine-hinged-velvet-box-480w.avif"
+   }
+  ]
+ },
+ "assets/images/article-wine-two-bottle-pulp-insert.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/article-wine-two-bottle-pulp-insert.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/article-wine-two-bottle-pulp-insert-800w.webp",
+    "avif": "assets/images/resp/article-wine-two-bottle-pulp-insert-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/article-wine-two-bottle-pulp-insert-480w.webp",
+    "avif": "assets/images/resp/article-wine-two-bottle-pulp-insert-480w.avif"
+   }
+  ]
+ },
+ "assets/images/factory-box-wrapping.webp": {
+  "w": 1200,
+  "h": 675,
+  "src": "assets/images/factory-box-wrapping.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 450,
+    "webp": "assets/images/resp/factory-box-wrapping-800w.webp",
+    "avif": "assets/images/resp/factory-box-wrapping-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 270,
+    "webp": "assets/images/resp/factory-box-wrapping-480w.webp",
+    "avif": "assets/images/resp/factory-box-wrapping-480w.avif"
+   }
+  ]
+ },
+ "assets/images/factory-design-studio.webp": {
+  "w": 1200,
+  "h": 675,
+  "src": "assets/images/factory-design-studio.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 450,
+    "webp": "assets/images/resp/factory-design-studio-800w.webp",
+    "avif": "assets/images/resp/factory-design-studio-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 270,
+    "webp": "assets/images/resp/factory-design-studio-480w.webp",
+    "avif": "assets/images/resp/factory-design-studio-480w.avif"
+   }
+  ]
+ },
+ "assets/images/factory-die-cutting.webp": {
+  "w": 1200,
+  "h": 675,
+  "src": "assets/images/factory-die-cutting.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 450,
+    "webp": "assets/images/resp/factory-die-cutting-800w.webp",
+    "avif": "assets/images/resp/factory-die-cutting-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 270,
+    "webp": "assets/images/resp/factory-die-cutting-480w.webp",
+    "avif": "assets/images/resp/factory-die-cutting-480w.avif"
+   }
+  ]
+ },
+ "assets/images/factory-export-packing.webp": {
+  "w": 1200,
+  "h": 675,
+  "src": "assets/images/factory-export-packing.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 450,
+    "webp": "assets/images/resp/factory-export-packing-800w.webp",
+    "avif": "assets/images/resp/factory-export-packing-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 270,
+    "webp": "assets/images/resp/factory-export-packing-480w.webp",
+    "avif": "assets/images/resp/factory-export-packing-480w.avif"
+   }
+  ]
+ },
+ "assets/images/factory-floor.webp": {
+  "w": 1200,
+  "h": 675,
+  "src": "assets/images/factory-floor.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 450,
+    "webp": "assets/images/resp/factory-floor-800w.webp",
+    "avif": "assets/images/resp/factory-floor-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 270,
+    "webp": "assets/images/resp/factory-floor-480w.webp",
+    "avif": "assets/images/resp/factory-floor-480w.avif"
+   }
+  ]
+ },
+ "assets/images/factory-foil-stamping.webp": {
+  "w": 1200,
+  "h": 675,
+  "src": "assets/images/factory-foil-stamping.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 450,
+    "webp": "assets/images/resp/factory-foil-stamping-800w.webp",
+    "avif": "assets/images/resp/factory-foil-stamping-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 270,
+    "webp": "assets/images/resp/factory-foil-stamping-480w.webp",
+    "avif": "assets/images/resp/factory-foil-stamping-480w.avif"
+   }
+  ]
+ },
+ "assets/images/factory-printing-press.webp": {
+  "w": 1200,
+  "h": 675,
+  "src": "assets/images/factory-printing-press.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 450,
+    "webp": "assets/images/resp/factory-printing-press-800w.webp",
+    "avif": "assets/images/resp/factory-printing-press-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 270,
+    "webp": "assets/images/resp/factory-printing-press-480w.webp",
+    "avif": "assets/images/resp/factory-printing-press-480w.avif"
+   }
+  ]
+ },
+ "assets/images/factory-production.webp": {
+  "w": 1200,
+  "h": 675,
+  "src": "assets/images/factory-production.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 450,
+    "webp": "assets/images/resp/factory-production-800w.webp",
+    "avif": "assets/images/resp/factory-production-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 270,
+    "webp": "assets/images/resp/factory-production-480w.webp",
+    "avif": "assets/images/resp/factory-production-480w.avif"
+   }
+  ]
+ },
+ "assets/images/factory-quality-control.webp": {
+  "w": 1200,
+  "h": 675,
+  "src": "assets/images/factory-quality-control.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 450,
+    "webp": "assets/images/resp/factory-quality-control-800w.webp",
+    "avif": "assets/images/resp/factory-quality-control-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 270,
+    "webp": "assets/images/resp/factory-quality-control-480w.webp",
+    "avif": "assets/images/resp/factory-quality-control-480w.avif"
+   }
+  ]
+ },
+ "assets/images/finish-emboss-deboss.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/finish-emboss-deboss.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/finish-emboss-deboss-800w.webp",
+    "avif": "assets/images/resp/finish-emboss-deboss-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/finish-emboss-deboss-480w.webp",
+    "avif": "assets/images/resp/finish-emboss-deboss-480w.avif"
+   }
+  ]
+ },
+ "assets/images/finish-hot-foil-stamping.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/finish-hot-foil-stamping.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/finish-hot-foil-stamping-800w.webp",
+    "avif": "assets/images/resp/finish-hot-foil-stamping-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/finish-hot-foil-stamping-480w.webp",
+    "avif": "assets/images/resp/finish-hot-foil-stamping-480w.avif"
+   }
+  ]
+ },
+ "assets/images/finish-insert-fit.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/finish-insert-fit.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/finish-insert-fit-800w.webp",
+    "avif": "assets/images/resp/finish-insert-fit-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/finish-insert-fit-480w.webp",
+    "avif": "assets/images/resp/finish-insert-fit-480w.avif"
+   }
+  ]
+ },
+ "assets/images/finish-lamination.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/finish-lamination.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/finish-lamination-800w.webp",
+    "avif": "assets/images/resp/finish-lamination-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/finish-lamination-480w.webp",
+    "avif": "assets/images/resp/finish-lamination-480w.avif"
+   }
+  ]
+ },
+ "assets/images/finish-spot-uv.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/finish-spot-uv.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/finish-spot-uv-800w.webp",
+    "avif": "assets/images/resp/finish-spot-uv-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/finish-spot-uv-480w.webp",
+    "avif": "assets/images/resp/finish-spot-uv-480w.avif"
+   }
+  ]
+ },
+ "assets/images/finish-surface-finishes.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/finish-surface-finishes.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/finish-surface-finishes-800w.webp",
+    "avif": "assets/images/resp/finish-surface-finishes-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/finish-surface-finishes-480w.webp",
+    "avif": "assets/images/resp/finish-surface-finishes-480w.avif"
+   }
+  ]
+ },
+ "assets/images/hero-rigid-box-collection-concept.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/hero-rigid-box-collection-concept.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/hero-rigid-box-collection-concept-800w.webp",
+    "avif": "assets/images/resp/hero-rigid-box-collection-concept-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/hero-rigid-box-collection-concept-480w.webp",
+    "avif": "assets/images/resp/hero-rigid-box-collection-concept-480w.avif"
+   }
+  ]
+ },
+ "assets/images/materials-finishes-overview.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/materials-finishes-overview.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/materials-finishes-overview-800w.webp",
+    "avif": "assets/images/resp/materials-finishes-overview-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/materials-finishes-overview-480w.webp",
+    "avif": "assets/images/resp/materials-finishes-overview-480w.avif"
+   }
+  ]
+ },
+ "assets/images/materials-finishes.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/materials-finishes.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/materials-finishes-800w.webp",
+    "avif": "assets/images/resp/materials-finishes-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/materials-finishes-480w.webp",
+    "avif": "assets/images/resp/materials-finishes-480w.avif"
+   }
+  ]
+ },
+ "assets/images/paperboard-board-samples.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/paperboard-board-samples.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/paperboard-board-samples-800w.webp",
+    "avif": "assets/images/resp/paperboard-board-samples-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/paperboard-board-samples-480w.webp",
+    "avif": "assets/images/resp/paperboard-board-samples-480w.avif"
+   }
+  ]
+ },
+ "assets/images/product-book-style.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/product-book-style.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/product-book-style-800w.webp",
+    "avif": "assets/images/resp/product-book-style-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/product-book-style-480w.webp",
+    "avif": "assets/images/resp/product-book-style-480w.avif"
+   }
+  ]
+ },
+ "assets/images/product-collapsible.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/product-collapsible.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/product-collapsible-800w.webp",
+    "avif": "assets/images/resp/product-collapsible-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/product-collapsible-480w.webp",
+    "avif": "assets/images/resp/product-collapsible-480w.avif"
+   }
+  ]
+ },
+ "assets/images/product-drawer.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/product-drawer.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/product-drawer-800w.webp",
+    "avif": "assets/images/resp/product-drawer-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/product-drawer-480w.webp",
+    "avif": "assets/images/resp/product-drawer-480w.avif"
+   }
+  ]
+ },
+ "assets/images/product-hinged-lid.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/product-hinged-lid.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/product-hinged-lid-800w.webp",
+    "avif": "assets/images/resp/product-hinged-lid-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/product-hinged-lid-480w.webp",
+    "avif": "assets/images/resp/product-hinged-lid-480w.avif"
+   }
+  ]
+ },
+ "assets/images/product-insert-fit.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/product-insert-fit.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/product-insert-fit-800w.webp",
+    "avif": "assets/images/resp/product-insert-fit-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/product-insert-fit-480w.webp",
+    "avif": "assets/images/resp/product-insert-fit-480w.avif"
+   }
+  ]
+ },
+ "assets/images/product-magnetic-closure.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/product-magnetic-closure.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/product-magnetic-closure-800w.webp",
+    "avif": "assets/images/resp/product-magnetic-closure-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/product-magnetic-closure-480w.webp",
+    "avif": "assets/images/resp/product-magnetic-closure-480w.avif"
+   }
+  ]
+ },
+ "assets/images/product-shoulder-neck.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/product-shoulder-neck.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/product-shoulder-neck-800w.webp",
+    "avif": "assets/images/resp/product-shoulder-neck-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/product-shoulder-neck-480w.webp",
+    "avif": "assets/images/resp/product-shoulder-neck-480w.avif"
+   }
+  ]
+ },
+ "assets/images/product-two-piece.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/product-two-piece.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/product-two-piece-800w.webp",
+    "avif": "assets/images/resp/product-two-piece-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/product-two-piece-480w.webp",
+    "avif": "assets/images/resp/product-two-piece-480w.avif"
+   }
+  ]
+ },
+ "assets/images/rigidluxe-mood-board.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/rigidluxe-mood-board.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/rigidluxe-mood-board-800w.webp",
+    "avif": "assets/images/resp/rigidluxe-mood-board-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/rigidluxe-mood-board-480w.webp",
+    "avif": "assets/images/resp/rigidluxe-mood-board-480w.avif"
+   }
+  ]
+ },
+ "assets/images/rigidluxe-vi-mockup.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/rigidluxe-vi-mockup.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/rigidluxe-vi-mockup-800w.webp",
+    "avif": "assets/images/resp/rigidluxe-vi-mockup-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/rigidluxe-vi-mockup-480w.webp",
+    "avif": "assets/images/resp/rigidluxe-vi-mockup-480w.avif"
+   }
+  ]
+ },
+ "assets/images/sample-deboss-rigidluxe.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/sample-deboss-rigidluxe.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/sample-deboss-rigidluxe-800w.webp",
+    "avif": "assets/images/resp/sample-deboss-rigidluxe-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/sample-deboss-rigidluxe-480w.webp",
+    "avif": "assets/images/resp/sample-deboss-rigidluxe-480w.avif"
+   }
+  ]
+ },
+ "assets/images/sample-flat-print-rigidluxe.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/sample-flat-print-rigidluxe.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/sample-flat-print-rigidluxe-800w.webp",
+    "avif": "assets/images/resp/sample-flat-print-rigidluxe-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/sample-flat-print-rigidluxe-480w.webp",
+    "avif": "assets/images/resp/sample-flat-print-rigidluxe-480w.avif"
+   }
+  ]
+ },
+ "assets/images/sample-foil-stamp-rigidluxe.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/sample-foil-stamp-rigidluxe.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/sample-foil-stamp-rigidluxe-800w.webp",
+    "avif": "assets/images/resp/sample-foil-stamp-rigidluxe-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/sample-foil-stamp-rigidluxe-480w.webp",
+    "avif": "assets/images/resp/sample-foil-stamp-rigidluxe-480w.avif"
+   }
+  ]
+ },
+ "assets/images/wechat-qr-code.webp": {
+  "w": 500,
+  "h": 500,
+  "src": "assets/images/wechat-qr-code.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/wechat-qr-code-480w.webp",
+    "avif": "assets/images/resp/wechat-qr-code-480w.avif"
+   }
+  ]
+ },
+ "assets/images/whatsapp-qr-code.webp": {
+  "w": 583,
+  "h": 583,
+  "src": "assets/images/whatsapp-qr-code.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/whatsapp-qr-code-480w.webp",
+    "avif": "assets/images/resp/whatsapp-qr-code-480w.avif"
+   }
+  ]
+ },
+ "assets/images/wrap-papers-samples.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/wrap-papers-samples.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/wrap-papers-samples-800w.webp",
+    "avif": "assets/images/resp/wrap-papers-samples-800w.avif"
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/wrap-papers-samples-480w.webp",
+    "avif": "assets/images/resp/wrap-papers-samples-480w.avif"
+   }
+  ]
+ }
+}

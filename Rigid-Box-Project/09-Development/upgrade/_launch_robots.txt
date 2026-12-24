@@ -1,0 +1,2 @@
+User-agent: *
+Disallow:/n/nSitemap: https://rigidluxe.com/sitemap.xml

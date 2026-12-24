@@ -32,8 +32,160 @@ ICONS = {
     "whatsapp": '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.4A10 10 0 1 0 12 2Zm4.7 14.6c-.2.6-1.2 1.1-1.7 1.2-.4.1-.9.1-1.3-.1-.3-.1-.7-.3-1.1-.5-1.6-.9-2.6-2.4-2.7-2.5-.1-.1-.6-.8-.6-1.6s.4-1.1.5-1.3c.1-.2.3-.2.4-.2h.3c.1 0 .3 0 .4.2.2.2.6.8.7 1 .2.2.2.3 0 .5-.1.1-.2.3-.3.4-.1.1-.2.2-.1.4.1.2.5.8 1.1 1.3.8.7 1.4.9 1.6 1 .2 0 .3 0 .4-.1.1-.2.5-.6.6-.8.2-.2.3-.2.5-.1.2.1 1.2.6 1.4.7.2.1.3.2.4.2.1-.1.2-.4.2-.9Z"/></svg>',
     "phone": '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>',
     "email": '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>',
-    "upload": '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>'
+    "upload": '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>',
+    "search": '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>'
 }
+
+# Navigation config: 8 primary menus (execution brief Table 1)
+# Each group: (group title, [(label, href, note_or_None), ...])
+NAV_CONFIG = [
+    ("Rigid Boxes", "rigid-boxes.html", [
+        ("By structure", [
+            ("Magnetic Closure Rigid Boxes", "magnetic-closure-rigid-boxes.html", "Book-style opening with hidden magnets"),
+            ("Two-Piece Rigid Boxes", "two-piece-rigid-boxes.html", "Separate lid and base, stackable"),
+            ("Drawer Rigid Boxes", "drawer-rigid-boxes.html", "Sliding tray with ribbon pull"),
+            ("Book-Style Rigid Boxes", "book-style-rigid-boxes.html", "Hinged cover with spine detail"),
+            ("Collapsible Rigid Boxes", "collapsible-rigid-boxes.html", "Flat-pack to cut freight volume"),
+        ]),
+        ("More structures", [
+            ("Shoulder Neck Rigid Boxes", "shoulder-neck-rigid-boxes.html", "Stepped lid reveal"),
+            ("Hinged Lid Rigid Boxes", "hinged-lid-rigid-boxes.html", "Connected cover and base"),
+            ("Round Rigid Boxes", "round-rigid-boxes.html", "Cylindrical drums and hat-box style"),
+            ("Rigid Gift Boxes", "rigid-gift-boxes.html", "Presentation gift formats"),
+            ("Custom Shaped Boxes", "custom-shaped-boxes.html", "Die-cut outlines beyond rectangles"),
+        ]),
+    ]),
+    ("By Industry", "industries.html", [
+        ("Beauty & personal care", [
+            ("Perfume Packaging", "perfume-packaging.html", None),
+            ("Cosmetic Packaging", "cosmetic-packaging.html", None),
+            ("Skincare Packaging", "skincare-packaging.html", None),
+            ("Candles Packaging", "candles-packaging.html", None),
+            ("Hair Extensions Packaging", "hair-extensions-packaging.html", None),
+        ]),
+        ("Fashion & lifestyle", [
+            ("Jewelry Packaging", "jewelry-packaging.html", None),
+            ("Watches Packaging", "watches-packaging.html", None),
+            ("Apparel Packaging", "fashion-apparel-packaging.html", None),
+            ("Hats Packaging", "hats-packaging.html", None),
+            ("Shoes Packaging", "shoes-packaging.html", None),
+        ]),
+        ("Food, drink & gifting", [
+            ("Chocolate Packaging", "chocolate-packaging.html", None),
+            ("Wine Packaging", "wine-packaging.html", None),
+            ("Luxury Gift Packaging", "luxury-gift-packaging.html", None),
+            ("Electronics Packaging", "electronics-packaging.html", None),
+        ]),
+    ]),
+    ("Customization", "materials-and-finishes.html", [
+        ("Materials & surface", [
+            ("Materials & Finishes Library", "materials-and-finishes.html", "Board, wrap, foil, lamination, UV"),
+            ("Printing", "custom-printing.html", "Offset, digital and special inks"),
+            ("Foil Stamping", "hot-foil-stamping.html", "Gold, silver and specialty foils"),
+            ("Embossing & Debossing", "embossing-debossing.html", "Raised and recessed relief"),
+            ("Sustainable Packaging", "sustainable-packaging.html", "Paper-based and recyclable options"),
+        ]),
+        ("Structure add-ons", [
+            ("Inserts", "inserts.html", "EVA, paperboard, XPE and trays"),
+            ("Magnets", "magnets.html", "Hidden closures and strength planning"),
+            ("Ribbon & Accessories", "ribbon-accessories.html", "Pulls, bows and trims"),
+        ]),
+    ]),
+    ("Our Factory", "factory.html", [
+        ("Visit & verify", [
+            ("Factory Overview", "factory.html", "Company, location and capability"),
+            ("Factory Tour", "factory-tour.html", "Step-by-step production walkthrough"),
+            ("Equipment", "equipment.html", "Printing, die-cutting, forming"),
+            ("Factory Videos", "factory-videos.html", "10 planned clips (footage pending)"),
+        ]),
+        ("Process & proof", [
+            ("Manufacturing Process", "manufacturing-process.html", None),
+            ("Quality Control", "quality-control.html", None),
+            ("Certificates", "certificates.html", "Subject to document verification"),
+            ("Warehouse & Shipping", "warehouse-shipping.html", None),
+        ]),
+    ]),
+    ("Our Work", "gallery.html", [
+        ("Showcase", [
+            ("Product Gallery", "gallery.html", "Structures, finishes and details"),
+            ("Packaging Case Studies", "packaging-case-studies.html", "Approved public projects only"),
+            ("Customer Reviews", "customer-reviews.html", "Only approved, verifiable quotes"),
+        ]),
+    ]),
+    ("Services", "services.html", [
+        ("Develop the box", [
+            ("OEM & ODM Manufacturing", "oem-odm-manufacturing.html", None),
+            ("Structural Design", "custom-rigid-box-design.html", None),
+            ("Samples", "custom-box-samples.html", None),
+            ("Custom Process", "custom-process.html", None),
+        ]),
+        ("Buy & receive", [
+            ("Wholesale & Bulk Orders", "bulk-orders.html", "Distributors, importers, multi-SKU"),
+            ("Shipping & Delivery", "shipping-delivery.html", "Incoterms, 40HQ loading, CBM"),
+            ("FAQs", "faqs.html", None),
+        ]),
+    ]),
+    ("Resources", "guides.html", [
+        ("Learn", [
+            ("Blog", "blog.html", None),
+            ("Buying Guides", "guides.html", None),
+            ("Packaging Knowledge", "packaging-knowledge.html", None),
+            ("Material Guides", "materials-and-finishes.html", None),
+        ]),
+        ("Decide & calculate", [
+            ("Cost & Pricing", "rigid-box-cost-pricing.html", "6 cost topics and examples"),
+            ("Shipping Tools", "packaging-shipping-tools.html", "CBM calculator and load planning"),
+            ("Downloads", "downloads.html", "Checklists and templates"),
+        ]),
+    ]),
+    ("About & Contact", "about.html", [
+        ("Company", [
+            ("About RigidLuxe", "about.html", None),
+            ("Why Choose Us", "why-choose-us.html", None),
+            ("Team", "team.html", "Profiles pending verification"),
+            ("Exhibitions", "exhibitions.html", "Records pending verification"),
+        ]),
+        ("Talk to us", [
+            ("Contact Us", "contact.html", None),
+            ("Request a Quote", "quote.html", None),
+            ("WhatsApp", "#whatsapp", None),
+        ]),
+    ]),
+]
+
+# Pages that exist but must not be linked from primary nav until documents arrive.
+NAV_PENDING_PAGES = {"certificates.html", "factory-videos.html", "team.html", "exhibitions.html", "customer-reviews.html"}
+
+
+def _nav_group_html(title, links):
+    items = []
+    for label, href, note in links:
+        if href == "#whatsapp":
+            items.append(f'<li><a href="{WHATSAPP_LINK}" target="_blank" rel="noopener" data-cta-event="nav_whatsapp">{html.escape(label)}</a></li>')
+            continue
+        if href in NAV_PENDING_PAGES:
+            # Show as a non-clickable "verifying" item so no unverified claim is linked as live content.
+            continue
+        note_html = f'<span class="nav-note">{html.escape(note)}</span>' if note else ""
+        items.append(f'<li><a href="{href}">{html.escape(label)}{note_html}</a></li>')
+    if not items:
+        return ""
+    return f'<div class="nav-group"><p class="nav-group-title">{html.escape(title)}</p><ul>{"".join(items)}</ul></div>'
+
+
+def build_mega_nav():
+    menus = []
+    for label, hub, groups in NAV_CONFIG:
+        group_html = "".join(_nav_group_html(gt, links) for gt, links in groups)
+        menus.append(
+            f'<li class="nav-item has-mega">'
+            f'<a class="nav-link" href="#" data-hub="{hub}" aria-haspopup="true" aria-expanded="false">{html.escape(label)}</a>'
+            f'<div class="mega" role="group" aria-label="{html.escape(label)}">{group_html}'
+            f'<div class="mega-foot"><a class="mega-all" href="{hub}">View all {html.escape(label.lower())} →</a></div></div>'
+            f'</li>'
+        )
+    return "".join(menus)
+
 
 header = f'''
 <header class="site-header">
@@ -41,9 +193,22 @@ header = f'''
     <a class="brand" href="index.html" aria-label="{COMPANY} home"><img class="brand-logo" src="assets/images/logo-rigidluxe.svg" alt="{COMPANY} logo" width="180" height="32"><span class="sr-only">{COMPANY}</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
     <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
-      <a href="rigid-boxes.html">Products</a><a href="industries.html">Industries</a><a href="materials-and-finishes.html">Materials</a><a href="factory.html">Factory</a><a href="gallery.html">Gallery</a><a href="guides.html">Guides</a><a href="blog.html">Blog</a><a href="about.html">About</a><a href="quote.html">Contact</a>
+      <ul class="nav-list">{build_mega_nav()}</ul>
     </nav>
-    <div class="header-actions"><a class="btn secondary" href="quote.html" data-cta-event="header_quote">Request a Quote</a><a class="btn gold" href="quote.html#rfq-form" data-cta-event="header_whatsapp">WhatsApp</a></div>
+    <div class="header-actions">
+      <button class="search-toggle" type="button" aria-expanded="false" aria-controls="site-search" aria-label="Search this site">{ICONS["search"]}</button>
+      <a class="btn secondary" href="quote.html" data-cta-event="header_quote">Get a Quote</a>
+    </div>
+  </div>
+  <div class="site-search" id="site-search" hidden>
+    <div class="wrap">
+      <form class="search-form" role="search" action="search.html" method="get">
+        <label class="sr-only" for="q">Search RigidLuxe</label>
+        <input id="q" name="q" type="search" placeholder="Search box structures, materials, guides…" autocomplete="off" required>
+        <button class="btn" type="submit">Search</button>
+      </form>
+      <p class="search-hint">Try: magnetic box, EVA insert, 40HQ loading, MOQ, foil stamping</p>
+    </div>
   </div>
 </header>
 '''.strip()
@@ -59,29 +224,34 @@ floating_bar = f'''
 footer = f'''
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
+    <div class="footer-grid footer-grid-8">
       <div class="footer-brand">
         <a class="brand" href="index.html"><img class="brand-logo" src="assets/images/logo-rigidluxe-reversed.svg" alt="{COMPANY} logo" width="160" height="28"></a>
-        <p>Leading custom rigid box manufacturer in China. Factory-direct supply, OEM/ODM service and specification-based quotation for global brands and importers.</p>
+        <p>Custom rigid box manufacturer in Shenzhen, China. Factory-direct supply, OEM/ODM service and specification-based quotation for global brands and importers.</p>
       </div>
-      <div class="footer-col"><h3>Products</h3><a href="rigid-boxes.html">All rigid box structures</a><a href="magnetic-closure-rigid-boxes.html">Magnetic closure</a><a href="two-piece-rigid-boxes.html">Two-piece</a><a href="drawer-rigid-boxes.html">Drawer</a><a href="book-style-rigid-boxes.html">Book-style</a></div>
-      <div class="footer-col"><h3>Resources</h3><a href="materials-and-finishes.html">Materials &amp; finishes</a><a href="manufacturing-process.html">Manufacturing process</a><a href="quality-control.html">Quality control</a><a href="guides.html">Buyer guides</a><a href="quote.html">Request a quote</a></div>
+      <div class="footer-col"><h3>Rigid Boxes</h3><a href="magnetic-closure-rigid-boxes.html">Magnetic closure</a><a href="two-piece-rigid-boxes.html">Two-piece</a><a href="drawer-rigid-boxes.html">Drawer</a><a href="book-style-rigid-boxes.html">Book-style</a><a href="collapsible-rigid-boxes.html">Collapsible</a><a href="rigid-boxes.html">All structures →</a></div>
+      <div class="footer-col"><h3>By Industry</h3><a href="perfume-packaging.html">Perfume</a><a href="cosmetic-packaging.html">Cosmetics</a><a href="jewelry-packaging.html">Jewelry</a><a href="wine-packaging.html">Wine</a><a href="chocolate-packaging.html">Chocolate</a><a href="industries.html">All industries →</a></div>
+      <div class="footer-col"><h3>Customization</h3><a href="materials-and-finishes.html">Materials &amp; finishes</a><a href="custom-printing.html">Printing</a><a href="hot-foil-stamping.html">Foil stamping</a><a href="embossing-debossing.html">Embossing</a><a href="inserts.html">Inserts</a><a href="sustainable-packaging.html">Sustainable packaging</a></div>
+      <div class="footer-col"><h3>Our Factory</h3><a href="factory.html">Factory overview</a><a href="factory-tour.html">Factory tour</a><a href="equipment.html">Equipment</a><a href="manufacturing-process.html">Manufacturing process</a><a href="quality-control.html">Quality control</a><a href="warehouse-shipping.html">Warehouse &amp; shipping</a></div>
+      <div class="footer-col"><h3>Services</h3><a href="oem-odm-manufacturing.html">OEM &amp; ODM</a><a href="custom-rigid-box-design.html">Structural design</a><a href="custom-box-samples.html">Samples</a><a href="bulk-orders.html">Wholesale &amp; bulk</a><a href="shipping-delivery.html">Shipping &amp; delivery</a><a href="faqs.html">FAQs</a></div>
+      <div class="footer-col"><h3>Resources</h3><a href="blog.html">Blog</a><a href="guides.html">Buying guides</a><a href="packaging-knowledge.html">Packaging knowledge</a><a href="rigid-box-cost-pricing.html">Cost &amp; pricing</a><a href="packaging-shipping-tools.html">Shipping tools</a><a href="downloads.html">Downloads</a></div>
       <div class="footer-col footer-contact">
         <h3>Contact</h3>
+        <p>Email: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+        <p>Tel/WhatsApp: <a href="tel:{PHONE.replace(' ', '')}">{PHONE}</a></p>
         <div class="qr-grid">
           <div><img src="assets/images/wechat-qr-code.webp" alt="WeChat QR Code" loading="lazy"><span>WeChat</span></div>
           <div><img src="assets/images/whatsapp-qr-code.webp" alt="WhatsApp QR Code" loading="lazy"><span>WhatsApp</span></div>
         </div>
-        <p>Email: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
-        <p>Tel/WhatsApp: <a href="tel:{PHONE.replace(' ', '')}">{PHONE}</a></p>
         <p><a href="{WHATSAPP_LINK}" target="_blank" rel="noopener">Open WhatsApp chat →</a></p>
       </div>
     </div>
-    <div class="footer-bottom"><span>© 2026 {COMPANY}. All rights reserved.</span><span>Add: {ADDRESS}. MOQ from {MOQ} units.</span></div>
+    <div class="footer-bottom"><span>© 2026 {COMPANY}. All rights reserved.</span><span>Add: {ADDRESS}. MOQ from {MOQ} units.</span><span><a href="quote.html">Get a Free Quote</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a></span></div>
   </div>
 </footer>
-<div class="mobile-cta-bar" aria-label="Quick inquiry"><a href="quote.html" data-cta-event="mobile_quote">Request a Quote</a><a href="{WHATSAPP_LINK}" data-cta-event="mobile_whatsapp">WhatsApp</a></div>
+<div class="mobile-cta-bar" aria-label="Quick inquiry"><a href="quote.html" data-cta-event="mobile_quote">Get a Quote</a><a href="{WHATSAPP_LINK}" data-cta-event="mobile_whatsapp">WhatsApp</a></div>
 '''.strip()
+
 
 end_scripts = '<script src="assets/js/site.js" defer></script>'
 
@@ -145,11 +315,11 @@ index_html = f'''<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Custom Rigid Box Manufacturer | {COMPANY}</title>
-  <meta name="description" content="Custom rigid box manufacturer from China. OEM/ODM magnetic, two-piece, drawer and book-style rigid boxes. MOQ from {MOQ} units. Request a quote with WhatsApp or file upload.">
+  <title>Custom Rigid Box Manufacturer in China | {COMPANY}</title>
+  <meta name="description" content="Custom rigid box manufacturer in China for magnetic, two-piece and drawer boxes. Send your product dimensions, order quantity and delivery postcode for a tailored quote.">
   <link rel="canonical" href="{DOMAIN}/">
   <meta name="robots" content="{ROBOTS}">
-  <meta property="og:title" content="Custom Rigid Box Manufacturer | {COMPANY}">
+  <meta property="og:title" content="Custom Rigid Box Manufacturer in China | {COMPANY}">
   <meta property="og:description" content="Factory-direct rigid boxes from China. MOQ from {MOQ}. Request a quote via WhatsApp, email or file upload.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="{DOMAIN}/">
@@ -169,9 +339,9 @@ index_html = f'''<!doctype html>
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="eyebrow">China factory-direct rigid boxes</p>
-        <h1>Custom Rigid Box Manufacturer for Global Brands &amp; Importers</h1>
-        <p class="hero-lead">OEM and ODM rigid packaging from {COMPANY}. Magnetic, two-piece, drawer, book-style and gift boxes with custom inserts, print and finishes. MOQ from {MOQ} units.</p>
-        <div class="hero-actions"><a class="btn" href="quote.html#rfq-form" data-cta-event="hero_quote">Request a Quote</a><a class="btn secondary" href="{WHATSAPP_LINK}" target="_blank" rel="noopener" data-cta-event="hero_whatsapp">WhatsApp Us</a><a class="btn gold" href="quote.html#rfq-form" data-cta-event="hero_sample">Request a Sample</a></div>
+        <h1>Custom Rigid Box Manufacturer in China</h1>
+        <p class="hero-lead">Explore magnetic, two-piece and drawer boxes for your next collection. Send your product dimensions, order quantity and delivery postcode for a tailored quote.</p>
+        <div class="hero-actions"><a class="btn" href="quote.html#rfq-form" data-cta-event="hero_quote">Get a Free Quote</a><a class="btn secondary" href="rigid-boxes.html" data-cta-event="hero_explore">Explore Our Boxes</a><a class="btn gold" href="quote.html#rfq-form" data-cta-event="hero_sample">Request a Sample</a></div>
         <ul class="hero-points"><li>MOQ from {MOQ} units</li><li>Structure-led design</li><li>Custom inserts &amp; finishes</li></ul>
       </div>
       <div class="hero-media"><img src="assets/images/hero-rigid-box-collection-concept.webp" alt="Collection of premium custom rigid boxes in ivory, charcoal and champagne gold"><div class="hero-caption">Premium rigid box collection: magnetic, two-piece, drawer, book-style and more.</div></div>
@@ -248,6 +418,8 @@ index_html = f'''<!doctype html>
   </section>
 
   <section class="cta-band" id="quote-cta"><div class="wrap cta-inner"><div><h2>Ready to turn your packaging idea into a clear RFQ?</h2><p>Share the product, quantity, destination and any reference image. The first reply should identify missing inputs and the next practical step, not promise an unverified price or timeline.</p></div><div class="cta-actions"><a class="btn gold" href="quote.html" data-cta-event="footer_quote">Request a Quote</a><a class="btn ghost" href="quote.html" data-cta-event="footer_sample">Request a Sample</a><a class="btn ghost" href="{WHATSAPP_LINK}" target="_blank" rel="noopener" data-cta-event="footer_whatsapp">WhatsApp Contact</a></div></div></section>
+
+@@HOME_EXTRA@@
 </main>
 {footer}
 {end_scripts}
@@ -327,6 +499,18 @@ quote_html = f'''<!doctype html>
               <input type="text" id="quantity" name="quantity" required placeholder="MOQ from {MOQ} units">
             </div>
             <div class="form-row">
+              <label for="destination">Delivery postcode / port</label>
+              <input type="text" id="destination" name="destination" placeholder="e.g. 90001, Los Angeles or Jebel Ali">
+            </div>
+            <div class="form-row">
+              <label for="material">Material / swatch code</label>
+              <input type="text" id="material" name="material" placeholder="e.g. RL-GB-1200, RL-FN-FOILG">
+            </div>
+            <div class="form-row">
+              <label for="swatch">Swatch code (from the materials library)</label>
+              <input type="text" id="swatch" name="swatch" readonly placeholder="Opened from a swatch link">
+            </div>
+            <div class="form-row">
               <label for="requirements">Customization requirements</label>
               <textarea id="requirements" name="requirements" rows="4" placeholder="Material, print, finish, insert, destination port, Incoterm, target price, etc."></textarea>
             </div>
@@ -338,6 +522,11 @@ quote_html = f'''<!doctype html>
                 <input type="file" id="file" name="file" accept=".pdf,.ai,.psd,.jpg,.jpeg,.png,.webp,.zip">
               </div>
               <p class="file-name" id="file-name">No file selected</p>
+              <p class="file-hint">Accepted: PDF, AI, PSD, JPG, PNG, WebP or ZIP. Maximum 15 MB per file.</p>
+            </div>
+            <div class="form-row">
+              <label class="consent"><input type="checkbox" id="consent" name="consent" required> I agree that RigidLuxe may use these details to reply to my inquiry. See the <a href="privacy-policy.html">privacy policy</a>.</label>
+              <input type="text" name="website" id="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
             </div>
             <div class="form-row form-actions">
               <button type="submit" class="btn">Send Inquiry</button>
@@ -369,6 +558,15 @@ quote_html = f'''<!doctype html>
   drop.addEventListener('dragleave',function(){{drop.classList.remove('active');}});
   drop.addEventListener('drop',function(e){{e.preventDefault();drop.classList.remove('active');if(e.dataTransfer.files.length){{input.files=e.dataTransfer.files;name.textContent=input.files[0].name;}}}});
   }}
+  (function(){{
+    var qp=new URLSearchParams(location.search);
+    function set(id,v){{var el=document.getElementById(id);if(el&&v){{el.value=v;}}}}
+    set('swatch',qp.get('swatch'));
+    if(qp.get('product')){{var r=document.getElementById('requirements');if(r&&!r.value){{r.value='Product: '+qp.get('product');}}}}
+    if(qp.get('box_style')) set('box-style',qp.get('box_style'));
+    if(qp.get('cbm')){{var r2=document.getElementById('requirements');if(r2){{r2.value=(r2.value?r2.value+String.fromCharCode(10):'')+'CBM estimate: '+qp.get('cbm')+' m3'+(qp.get('pack')?' | Packing: '+qp.get('pack'):'');}}}}
+    if(qp.get('qty')){{var q=document.getElementById('quantity');if(q&&!q.value){{q.value=qp.get('qty');}}}}
+  }})();
 }})();
 </script>
 </body></html>'''
@@ -1946,6 +2144,89 @@ def gallery_hub_html():
     return page_shell(f"Product & Factory Gallery | {COMPANY}", "Photo gallery of rigid box structures, materials, finishing and factory production areas.", "gallery.html", body)
 
 
+# ---- 2026-12 upgrade: data, page renderers, new page writes, robots/sitemap ----
+import sys as _sys
+_here = str(Path(__file__).resolve().parent / "upgrade")
+if _here not in _sys.path:
+    _sys.path.insert(0, _here)
+import _data_structures_industries as _DSI
+import _data_materials as _DMTL
+import _data_centers as _DCTR
+import _new_pages as _NP
+
+_SEARCH_ITEMS = [
+    ("Rigid Boxes — all structures", "rigid-boxes.html", "Magnetic, two-piece, drawer, book-style, collapsible, shoulder-neck, hinged-lid, round, gift and shaped boxes.", "box structure rigid boxes"),
+    ("Magnetic Closure Rigid Boxes", "magnetic-closure-rigid-boxes.html", "Book-style opening with hidden magnets for gifts, tech and cosmetics.", "magnetic closure gift box"),
+    ("Two-Piece Rigid Boxes", "two-piece-rigid-boxes.html", "Separate lid and base, stackable retail presentation.", "two piece lid base"),
+    ("Drawer Rigid Boxes", "drawer-rigid-boxes.html", "Sliding tray with ribbon pull for kits and accessories.", "drawer sliding tray"),
+    ("Book-Style Rigid Boxes", "book-style-rigid-boxes.html", "Hinged cover with spine detail.", "book style hinged"),
+    ("Collapsible Rigid Boxes", "collapsible-rigid-boxes.html", "Flat-pack design to reduce freight volume.", "collapsible flat pack shipping"),
+    ("Shoulder Neck Rigid Boxes", "shoulder-neck-rigid-boxes.html", "Stepped lid reveal for perfume and bottles.", "shoulder neck perfume"),
+    ("Hinged Lid Rigid Boxes", "hinged-lid-rigid-boxes.html", "Connected cover and base.", "hinged lid"),
+    ("Round Rigid Boxes", "round-rigid-boxes.html", "Cylindrical drums for candles, hats and bottles.", "round cylindrical hat box candle"),
+    ("Rigid Gift Boxes", "rigid-gift-boxes.html", "Presentation gift formats for corporate and seasonal gifting.", "gift box presentation"),
+    ("Custom Shaped Boxes", "custom-shaped-boxes.html", "Die-cut outlines beyond rectangles.", "custom shaped die cut"),
+    ("Perfume Packaging", "perfume-packaging.html", "Rigid perfume gift boxes with bottle inserts.", "perfume fragrance bottle"),
+    ("Cosmetic Packaging", "cosmetic-packaging.html", "Cosmetic presentation boxes and sets.", "cosmetic makeup"),
+    ("Skincare Packaging", "skincare-packaging.html", "Skincare sets and carton planning.", "skincare"),
+    ("Candles Packaging", "candles-packaging.html", "Rigid candle boxes for jar and pillar candles.", "candle jar"),
+    ("Hair Extensions Packaging", "hair-extensions-packaging.html", "Hair extension, wig and bundle boxes.", "hair extensions wig bundle"),
+    ("Jewelry Packaging", "jewelry-packaging.html", "Jewelry boxes with velvet insert fit.", "jewelry jewellery"),
+    ("Watches Packaging", "watches-packaging.html", "Watch boxes with cushioned inserts.", "watches watch"),
+    ("Apparel Packaging", "fashion-apparel-packaging.html", "Fashion and apparel retail boxes.", "apparel fashion clothing"),
+    ("Hats Packaging", "hats-packaging.html", "Hat and cap boxes.", "hat hat box cap"),
+    ("Shoes Packaging", "shoes-packaging.html", "Premium shoebox presentation boxes.", "shoe shoebox"),
+    ("Chocolate Packaging", "chocolate-packaging.html", "Chocolate boxes and truffle sets.", "chocolate confectionery truffle"),
+    ("Wine Packaging", "wine-packaging.html", "Wine gift boxes and bottle inserts.", "wine bottle"),
+    ("Luxury Gift Packaging", "luxury-gift-packaging.html", "Luxury gift box structures and finishes.", "luxury gift"),
+    ("Electronics Packaging", "electronics-packaging.html", "Electronics boxes and accessory kits.", "electronics tech"),
+    ("Industries — all", "industries.html", "All industry packaging entry points.", "industry industries"),
+    ("Materials & Finishes Library", "materials-library.html", "Board, wrap, foil, lamination, UV, inserts and accessories with swatch codes.", "materials finishes swatch library greyboard"),
+    ("Materials & Finishes", "materials-and-finishes.html", "Materials and finishes hub.", "materials finishes lamination"),
+    ("Printing", "custom-printing.html", "Offset, digital and special inks.", "printing print"),
+    ("Foil Stamping", "hot-foil-stamping.html", "Gold, silver and specialty foils.", "foil stamping gold silver"),
+    ("Embossing & Debossing", "embossing-debossing.html", "Raised and recessed relief.", "emboss deboss"),
+    ("Inserts", "inserts.html", "EVA, paperboard, XPE and trays.", "insert eva foam tray"),
+    ("Magnets", "magnets.html", "Hidden closures and magnet strength.", "magnet"),
+    ("Ribbon & Accessories", "ribbon-accessories.html", "Pulls, bows and trims.", "ribbon bow accessories"),
+    ("Sustainable Packaging", "sustainable-packaging.html", "Paper-based and recyclable options.", "sustainable recyclable eco"),
+    ("Our Factory", "factory.html", "Company, location and capability.", "factory manufacturer"),
+    ("Factory Tour", "factory-tour.html", "Step-by-step production walkthrough.", "factory tour"),
+    ("Equipment", "equipment.html", "Printing, die-cutting and forming equipment.", "equipment machines"),
+    ("Manufacturing Process", "manufacturing-process.html", "Production process from board to box.", "manufacturing process production"),
+    ("Quality Control", "quality-control.html", "Inspection against the approved sample.", "quality control inspection qc"),
+    ("Warehouse & Shipping", "warehouse-shipping.html", "Packing, labelling, palletising and loading.", "warehouse shipping loading"),
+    ("Factory Videos", "factory-videos.html", "Ten planned factory clips (footage pending).", "video videos factory"),
+    ("Certificates", "certificates.html", "Certificate verification in progress.", "certificate certificates"),
+    ("Product Gallery", "gallery.html", "Structures, finishes and factory imagery.", "gallery photos images"),
+    ("Packaging Case Studies", "packaging-case-studies.html", "Approved public projects only.", "case studies"),
+    ("Services", "services.html", "OEM & ODM, design, samples, bulk, shipping, FAQs.", "services"),
+    ("OEM & ODM Manufacturing", "oem-odm-manufacturing.html", "Private-label production and custom structures.", "oem odm"),
+    ("Structural Design", "custom-rigid-box-design.html", "Turn a brief into a buildable box structure.", "structural design die line"),
+    ("Samples", "custom-box-samples.html", "What a sample proves and how to approve it.", "sample samples"),
+    ("Wholesale & Bulk Orders", "bulk-orders.html", "Distributors, importers, retail brands, multi-SKU programs.", "wholesale bulk distributor importer sku"),
+    ("Custom Process", "custom-process.html", "Brief to shipment with a decision at every step.", "custom process workflow"),
+    ("Shipping & Delivery", "shipping-delivery.html", "Incoterms, 40HQ loading, CBM and volume reduction.", "shipping delivery incoterm 40hq exw fob ddp"),
+    ("FAQs", "faqs.html", "Short answers to common questions.", "faq frequently asked"),
+    ("Blog", "blog.html", "Buyer articles and manufacturer shortlists.", "blog articles news"),
+    ("Buying Guides", "guides.html", "Buyer guides and planning notes.", "guides buying guide"),
+    ("Packaging Knowledge", "packaging-knowledge.html", "Packaging terms and definitions.", "knowledge glossary terms"),
+    ("Cost & Pricing", "rigid-box-cost-pricing.html", "Rigid box cost drivers and pricing tiers.", "cost pricing price how much"),
+    ("Shipping Tools", "packaging-shipping-tools.html", "CBM calculator and load planning.", "cbm calculator shipping tools volume"),
+    ("Downloads", "downloads.html", "Checklists and templates.", "download checklist template"),
+    ("Why Choose Us", "why-choose-us.html", "How RigidLuxe works with buyers.", "why choose us"),
+    ("About", "about.html", "About RigidLuxe Packaging.", "about company"),
+    ("Contact Us", "contact.html", "Send a brief by form, email, WhatsApp or phone.", "contact email whatsapp phone"),
+    ("Request a Quote", "quote.html", "Request a custom rigid box quote.", "quote rfq inquiry"),
+    ("Rigid Box MOQ", "rigid-box-moq.html", "How minimum order quantities are set.", "moq minimum order"),
+    ("Rigid Box DFM & RFQ", "rigid-box-dfm-rfq.html", "Design for manufacturing and RFQ inputs.", "dfm rfq"),
+    ("Importing Rigid Boxes", "importing-rigid-boxes.html", "Documents, duty and shipping basics.", "import customs duty"),
+    ("Import Costs", "import-costs.html", "What adds to the landed cost.", "import cost landed"),
+]
+_ctx = {"page_shell": page_shell, "page_hero": page_hero, "page_grid_hero": page_grid_hero, "cta_band": cta_band,
+        "MOQ": MOQ, "WHATSAPP_LINK": WHATSAPP_LINK, "DOMAIN": DOMAIN, "EMAIL": EMAIL, "PHONE": PHONE, "ADDRESS": ADDRESS,
+        "search_index": [{"t": t, "u": u, "d": d, "k": k} for t, u, d, k in _SEARCH_ITEMS]}
+
 written = {}
 def write_page(filename, content):
     path = SITE / filename
@@ -1955,7 +2236,7 @@ def write_page(filename, content):
 
 
 # Homepage and quote keep their original purpose; all other pages share the same shell and design system.
-write_page("index.html", index_html)
+write_page("index.html", index_html.replace("@@HOME_EXTRA@@", _NP.home_ranked_modules(_ctx)))
 write_page("quote.html", quote_html)
 write_page("rigid-boxes.html", product_hub_html())
 write_page("materials-and-finishes.html", materials_hub_html())
@@ -1985,6 +2266,54 @@ for slug, title, summary, _ in BLOG_POSTS:
         write_page(slug, wine_box_manufacturers_article_html())
     else:
         write_page(slug, guide_article_html(slug, title, summary))
+
+# ===== 2026-12 upgrade: write new pages =====
+# New structures (3)
+for _item in [_DSI.ROUND_BOX, _DSI.RIGID_GIFT_BOX, _DSI.CUSTOM_SHAPED_BOX]:
+    write_page(_item["slug"], _NP.structure_page(_ctx, _item))
+# New industries (7)
+for _item in [_DSI.CHOCOLATE_BOX, _DSI.WINE_BOX, _DSI.WATCHES_BOX, _DSI.CANDLES_BOX, _DSI.HATS_BOX, _DSI.SHOES_BOX, _DSI.HAIR_EXTENSIONS_BOX]:
+    write_page(_item["slug"], _NP.industry_page(_ctx, _item))
+# Customization support pages
+for _item in [_DMTL.MAGNETS_PAGE, _DMTL.RIBBON_ACCESSORIES_PAGE, _DMTL.SUSTAINABLE_PACKAGING_PAGE]:
+    write_page(_item["slug"], _NP.static_block_page(_ctx, _item["slug"], _item["title"], _item["lead"], "Customization", _item["sections"], _item["faq"]))
+# Materials & finishes library
+write_page("materials-library.html", _NP.materials_library_page(_ctx, _DMTL.SWATCHES))
+# Cost & pricing centre
+write_page("rigid-box-cost-pricing.html", _NP.cost_centre_page(_ctx, _DCTR.COST_TOPICS, _DCTR.COST_EXAMPLE))
+# Shipping centre + tools
+write_page("shipping-delivery.html", _NP.shipping_centre_page(_ctx, _DCTR.SHIPPING_TOPICS))
+write_page("packaging-shipping-tools.html", _NP.tools_page(_ctx))
+# Factory pages
+write_page("factory-tour.html", _NP.factory_tour_page(_ctx))
+write_page("equipment.html", _NP.equipment_page(_ctx))
+write_page("warehouse-shipping.html", _NP.warehouse_page(_ctx))
+write_page("factory-videos.html", _NP.factory_videos_page(_ctx, _DCTR.VIDEO_PLAN))
+write_page("certificates.html", _NP.certificates_page(_ctx))
+# Work pages
+write_page("packaging-case-studies.html", _NP.cases_page(_ctx, _DCTR.CASE_STUDIES, _DCTR.CASE_PLACEHOLDER, _DCTR.DESIGN_CONCEPTS))
+write_page("customer-reviews.html", _NP.static_block_page(_ctx, "customer-reviews.html", "Customer Reviews", "Only approved, verifiable customer feedback is published here. Reviews are pending verification and collection.", "Customer Reviews", [
+    ("No reviews published yet", "Customer reviews will appear here only when the customer has given written approval and the quote can be verified. This site does not invent reviews."),
+    ("What a published review includes", "The customer's own words, the product or project it refers to, and the date. Names and logos are shown only with permission."),
+    ("How to share your experience", "If you have worked with RigidLuxe and would like to share feedback, contact us and we will confirm how it can be used."),
+], [("Why are no reviews shown?", "We publish reviews only with written approval and verification. None have been collected and verified yet."), ("Can I see references?", "Tell us your product category and we will confirm whether a reference or sample is available.")]))
+# Services pages
+write_page("services.html", _NP.services_hub_page(_ctx))
+write_page("custom-process.html", _NP.custom_process_page(_ctx))
+write_page("faqs.html", _NP.faqs_page(_ctx, _DCTR.ALL_FAQS))
+write_page("downloads.html", _NP.downloads_page(_ctx, _DCTR.DOWNLOAD_CHECKLIST))
+write_page("packaging-knowledge.html", _NP.knowledge_page(_ctx, _DCTR.GLOSSARY))
+# Contact & about
+write_page("contact.html", _NP.contact_page(_ctx))
+write_page("team.html", _NP.static_block_page(_ctx, "team.html", "Our Team", "Team profiles are being verified. Only named people with confirmed roles and consent are listed.", "Team", [
+    ("Profiles pending", "The team page will list the people a buyer actually talks to, with their role and how to reach them. Profiles are pending confirmation."),
+    ("Why this matters", "A named contact with a role is part of trust. We do not list people or titles that are not confirmed."),
+]))
+write_page("exhibitions.html", _NP.static_block_page(_ctx, "exhibitions.html", "Exhibitions", "Fair and exhibition records are being verified. Only events the company actually attended, with the year and venue, are listed.", "Exhibitions", [
+    ("Records pending", "Exhibition records will be listed here once the year, venue and participation are confirmed."),
+    ("Why this matters", "An exhibition record is a trust signal only if it is real and checkable. We do not list unverified shows."),
+]))
+write_page("search.html", _NP.search_page(_ctx))
 
 state = {
     "homepage": str(SITE / "index.html"),

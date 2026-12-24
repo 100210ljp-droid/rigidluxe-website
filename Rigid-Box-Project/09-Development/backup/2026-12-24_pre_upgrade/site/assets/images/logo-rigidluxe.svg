@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40" fill="none" aria-label="RigidLuxe Packaging logo">
+  <!-- RL Monogram -->
+  <g transform="translate(0,3)">
+    <!-- Outer square frame -->
+    <rect x="0.75" y="0.75" width="32.5" height="32.5" rx="2" stroke="#16233A" stroke-width="1.5"/>
+    <!-- Letter R -->
+    <path d="M8 8h7.5c3 0 5.5 2 5.5 5s-2.5 5-5.5 5H8V8Zm0 9h7.5l5 10.5H17.5l-4.5-9.5H8v9.5H5.5V8H8v9Z" fill="#16233A"/>
+    <!-- Letter L -->
+    <path d="M26 8v17.5H18.5V27H28.5V8H26Z" fill="#16233A"/>
+    <!-- Champagne accent line -->
+    <line x1="4" y1="34" x2="30" y2="34" stroke="#D4B87E" stroke-width="1.5"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="42" y="23" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#16233A" letter-spacing="-0.02em">RigidLuxe</text>
+  <text x="42" y="35" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="500" fill="#5A6369" letter-spacing="0.18em" text-transform="uppercase">PACKAGING CO., LTD.</text>
+</svg>

@@ -241,6 +241,54 @@ FOUR04 = '''<!doctype html>
 <script src="assets/js/site.js" defer></script>
 </body></html>'''
 
+
+def apply_responsive_images(t):
+    """Add width/height, srcset/sizes and lazy loading using the generated manifest."""
+    manifest_path = Path(__file__).resolve().parent / "upgrade" / "_image_manifest.json"
+    if not manifest_path.exists():
+        return t
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    import re as _re
+
+    def repl(m):
+        tag = m.group(0)
+        sm = _re.search(r'src="([^"]+)"', tag)
+        if not sm:
+            return tag
+        src = sm.group(1)
+        info = manifest.get(src)
+        if not info:
+            return tag
+        out = tag
+        if "width=" not in out:
+            out = out.replace("<img ", f'<img width="{info["w"]}" height="{info["h"]}" ', 1)
+        if "loading=" not in out:
+            out = out.replace("<img ", '<img loading="lazy" decoding="async" ', 1)
+        if "srcset=" not in out and info.get("variants"):
+            ss = ", ".join(f'{v["webp"]} {v["w"]}w' for v in info["variants"])
+            av = [v for v in info["variants"] if v.get("avif")]
+            if av:
+                avs = ", ".join(f'{v["avif"]} {v["w"]}w' for v in av)
+                out = out.replace("<img ", f'<img srcset="{avs}" ', 1)
+                out = out.replace("<img ", f'<img sizes="(max-width: 900px) 100vw, 50vw" ', 1)
+                # keep webp as srcset via picture fallback: use src as webp, srcset avif requires picture; use type-agnostic approach:
+                out = out.replace(f'srcset="{avs}"', f'srcset="{ss}"', 1)
+            else:
+                out = out.replace("<img ", f'<img srcset="{ss}" sizes="(max-width: 900px) 100vw, 50vw" ', 1)
+        return out
+
+    # Before adding lazy loading: the first content image of each page is the LCP candidate -> eager + high priority
+    import re as _r2
+    _imgs = [mm for mm in _r2.finditer(r"<img[^>]+>", t) if "logo-rigidluxe" not in mm.group(0)]
+    if _imgs:
+        _first = _imgs[0]
+        _tag = _first.group(0)
+        if "loading=" not in _tag:
+            _new = _tag.replace("<img ", '<img loading="eager" decoding="async" fetchpriority="high" ', 1)
+            t = t[:_first.start()] + _new + t[_first.end():]
+    t = _re.sub(r"<img[^>]+>", repl, t)
+    return t
+
 def apply():
     fixed = []
     for f in sorted(SITE.glob('*.html')):
@@ -249,6 +297,7 @@ def apply():
         t = fix_heading_skips(t, f.name)
         t = improve_alts(t, f.name)
         t = add_faq_schema(t)
+        t = apply_responsive_images(t)
         if f.name == 'index.html':
             t = add_home_schema(t)
         f.write_text(t, encoding='utf-8')
