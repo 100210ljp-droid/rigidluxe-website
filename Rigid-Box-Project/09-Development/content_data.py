@@ -738,6 +738,7 @@ GUIDES = [
 ]
 
 BLOG_POSTS = [
+    ("top-10-wine-box-manufacturers.html", "Top 10 Wine Box Manufacturers", "A buyer's shortlist of global and Chinese wine box manufacturers, plus what to ask before you place an order.", "blog"),
     ("top-10-dry-fruit-box-manufacturers.html", "Top 10 Dry Fruit Box Manufacturers", "A buyer's shortlist of global and Chinese dry fruit box manufacturers, plus what to ask before you place an order.", "blog"),
     ("top-10-shoe-box-manufacturers.html", "Top 10 Shoe Box Manufacturers", "A buyer's shortlist of global and Chinese shoe box manufacturers, plus what to ask before you place an order.", "blog"),
     ("what-are-rigid-boxes.html", "What Is a Rigid Box?", "A rigid box uses a stiff board structure to protect and present a product. Learn how structure, wrap and inserts work together.", "rigid-boxes"),
