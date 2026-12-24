@@ -2255,8 +2255,13 @@ def write_page(filename, content):
     print(f"{filename} written:", path)
 
 
-# Homepage and quote keep their original purpose; all other pages share the same shell and design system.
-write_page("index.html", index_html.replace("@@HOME_EXTRA@@", _NP.home_ranked_modules(_ctx)))
+# Homepage is now rendered by the AIDA home renderer (original copy + SEO/GEO schema).
+import _data_home as _HOME_DATA
+import _aida_home as _HOME_AIDA
+_ctx["HOME"] = _HOME_DATA.HOME
+_ctx["COMPANY"] = COMPANY
+_home_body, _home_head = _HOME_AIDA.render(_ctx, _HOME_DATA.HOME)
+write_page("index.html", page_shell(_HOME_DATA.HOME["meta_title"], _HOME_DATA.HOME["meta_desc"], "", _home_body, extra_head=_home_head, og_type="website"))
 write_page("quote.html", quote_html)
 write_page("rigid-boxes.html", product_hub_html())
 write_page("materials-and-finishes.html", materials_hub_html())

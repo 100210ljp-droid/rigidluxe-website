@@ -1,0 +1,806 @@
+{
+ "assets/images/ref/js-05.webp": {
+  "w": 790,
+  "h": 667,
+  "source_file": "05.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-1-1-1.webp": {
+  "w": 1000,
+  "h": 1000,
+  "source_file": "1-1.1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-1-1.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "1-1-__.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-1-2.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "1-2.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-1-3.webp": {
+  "w": 880,
+  "h": 880,
+  "source_file": "1-3.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-1-4.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "1-4.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-1.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "____-__-__1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-10.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "10.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-11.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "11.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-12.webp": {
+  "w": 1080,
+  "h": 1260,
+  "source_file": "12.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-13.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "13.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-14-1.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "14-1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-14.webp": {
+  "w": 1080,
+  "h": 1260,
+  "source_file": "14.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-15-1.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "15-1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-15.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "15.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-16-1.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "16-1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-16-2.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "16-2.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-17.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "17.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-18.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "18.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-2-2.webp": {
+  "w": 700,
+  "h": 500,
+  "source_file": "2-2.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-2-3.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "2-3.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-2-4.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "2-4.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-2-7.webp": {
+  "w": 1080,
+  "h": 1260,
+  "source_file": "2-7.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-2.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "____-2.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-2023-hongkong-exhibition-1.webp": {
+  "w": 550,
+  "h": 550,
+  "source_file": "2023-hongkong-exhibition-1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-2023-hongkong-exhibition-2-1.webp": {
+  "w": 550,
+  "h": 550,
+  "source_file": "2023-hongkong-exhibition-2-1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-3-1.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "3-1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-3-2.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "3-2.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-3-24.webp": {
+  "w": 1080,
+  "h": 1260,
+  "source_file": "3-24.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-3-3.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "3-3.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-3-4.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "3-4.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-3-6.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "3-6.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-3.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "____-__-__3.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-4-1.webp": {
+  "w": 750,
+  "h": 750,
+  "source_file": "_____-4-1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-4-20.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "4-20.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-4-22.webp": {
+  "w": 1080,
+  "h": 1260,
+  "source_file": "4-22.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-4-3.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "4-3.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-4-7.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "4-7.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-4-8.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "4-8.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-4.webp": {
+  "w": 750,
+  "h": 750,
+  "source_file": "_____-4.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-5-1.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "5-1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-5-2.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "5-2.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-5-4.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "5-4.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-5.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "5.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-6-21.webp": {
+  "w": 750,
+  "h": 750,
+  "source_file": "6-21.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-6-3.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "6-3.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-6-4.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "6-4.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-6.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "6.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-7-20.webp": {
+  "w": 750,
+  "h": 750,
+  "source_file": "7-20.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-7-24.webp": {
+  "w": 1080,
+  "h": 1260,
+  "source_file": "7-24.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-7-4.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "7-4.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-7-6.webp": {
+  "w": 1080,
+  "h": 1260,
+  "source_file": "7-6.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-8-3.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "8-3.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-8.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "8.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-9-16.webp": {
+  "w": 1080,
+  "h": 1260,
+  "source_file": "9-16.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-9.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "9.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-.webp": {
+  "w": 813,
+  "h": 762,
+  "source_file": "____.png",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-after-sale-service-2.webp": {
+  "w": 700,
+  "h": 500,
+  "source_file": "after-sale-service_-2.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-bag-style.webp": {
+  "w": 700,
+  "h": 500,
+  "source_file": "bag-style.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-better-unboxing-experience.webp": {
+  "w": 700,
+  "h": 467,
+  "source_file": "better-unboxing-experience.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-box-die-cutting-and-forming.webp": {
+  "w": 700,
+  "h": 500,
+  "source_file": "box-die-cutting-and-forming.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-brand-consistency-rnqb8lgwnim0c8aq506bgxwv8hzr00myrab4ctr3um.webp": {
+  "w": 700,
+  "h": 467,
+  "source_file": "brand-consistency-rnqb8lgwnim0c8aq506bgxwv8hzr00myrab4ctr3um.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-bsci.webp": {
+  "w": 500,
+  "h": 750,
+  "source_file": "bsci.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-ceo.webp": {
+  "w": 360,
+  "h": 540,
+  "source_file": "ceo.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-colorful-printing-mailer-box.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "colorful-printing-mailer-box.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-cover-jspackaging.webp": {
+  "w": 700,
+  "h": 500,
+  "source_file": "cover-jspackaging.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-cover.webp": {
+  "w": 700,
+  "h": 500,
+  "source_file": "cover.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-custom-box-insert-1.webp": {
+  "w": 1200,
+  "h": 800,
+  "source_file": "custom-box-insert-1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-custom-box-material-1.webp": {
+  "w": 700,
+  "h": 500,
+  "source_file": "custom-box-material-1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-custom-box-material-2.webp": {
+  "w": 700,
+  "h": 500,
+  "source_file": "custom-box-material-2.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-custom-box-material.webp": {
+  "w": 700,
+  "h": 500,
+  "source_file": "custom-box-material.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-custom-box-style-1.webp": {
+  "w": 700,
+  "h": 500,
+  "source_file": "custom-box-style-1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-custom-box-surface-treatment-1.webp": {
+  "w": 1200,
+  "h": 800,
+  "source_file": "custom-box-surface-treatment-1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-custom-flip-top-box-2.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "custom-flip-top-box-2.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-custom-gift-box-with-2-bottles-for-wine.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "custom-gift-box-with-2-bottles-for-wine.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-custom-gift-box-with-insert.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "custom-gift-box-with-insert.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-custom-gift-box-with-pvc-window.webp": {
+  "w": 1000,
+  "h": 1000,
+  "source_file": "custom-gift-box-with-pvc-window.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-custom-handle-type-1.webp": {
+  "w": 1200,
+  "h": 800,
+  "source_file": "custom-handle-type-1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-custom-paper-bag-printing-1.webp": {
+  "w": 1200,
+  "h": 800,
+  "source_file": "custom-paper-bag-printing-1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-custom-paper-box-manufacturer.webp": {
+  "w": 500,
+  "h": 500,
+  "source_file": "custom-paper-box-manufacturer.png",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-custom-paper-box.webp": {
+  "w": 167,
+  "h": 60,
+  "source_file": "custom-paper-box.png",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-custom-size-and-thickness.webp": {
+  "w": 800,
+  "h": 350,
+  "source_file": "custom-size-and-thickness.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-design-confirmation-1.webp": {
+  "w": 700,
+  "h": 500,
+  "source_file": "design-confirmation-1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-design-confirmation-2.webp": {
+  "w": 700,
+  "h": 500,
+  "source_file": "design-confirmation-2.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-design-with-drawings-and-samples.webp": {
+  "w": 1200,
+  "h": 800,
+  "source_file": "design-with-drawings-and-samples_.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-documentation-review-and-final-inpection-qm9bf3rdvh4uhrbwrbpzy29pm4.webp": {
+  "w": 700,
+  "h": 400,
+  "source_file": "documentation-review-and-final-inpection-qm9bf3rdvh4uhrbwrbpzy29pm48k0ok2hvurciwbz4.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-drawer-box-for-perfume.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "drawer-box-for-perfume.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-drawer-box-with-jewelry.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "drawer-box-with-jewelry.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-drawer-box-with-perfume.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "drawer-box-with-perfume.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-drawer-gift-box-with-coffee.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "drawer-gift-box-with-coffee.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-drawer-gift-box-with-wine.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "drawer-gift-box-with-wine.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-dubai-2023-exhibition-2.webp": {
+  "w": 550,
+  "h": 550,
+  "source_file": "dubai-2023-exhibition-2.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-dubai-2023-exhibition.webp": {
+  "w": 550,
+  "h": 550,
+  "source_file": "dubai-2023-exhibition.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-five-color-printing-machine.webp": {
+  "w": 700,
+  "h": 500,
+  "source_file": "five-color-printing-machine.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-flip-top-box-for-skincare.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "flip-top-box-for-skincare.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-flip-top-box.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "flip-top-box.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-foldable-gift-box.webp": {
+  "w": 1000,
+  "h": 1000,
+  "source_file": "foldable-gift-box.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-foldable-lid-and-base-box.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "foldable-lid-and-base-box.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-folding-box-with-handle.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "folding-box-with-handle.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-folding-box-with-wine.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "folding-box-with-wine.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-folding-magnetic-box.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "folding-magnetic-box.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-fsc-for-packaging.webp": {
+  "w": 500,
+  "h": 750,
+  "source_file": "fsc-for-packaging.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-full-customization-2.webp": {
+  "w": 790,
+  "h": 650,
+  "source_file": "full-customization-2.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-full-customization.webp": {
+  "w": 790,
+  "h": 644,
+  "source_file": "full-customization.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-gift-box-for-beauty.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "gift-box-for-beauty.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-giftbag-23.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "giftbag-23.png",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-giftbag-5.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "giftbag-5.png",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-giftbag-9.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "giftbag-9.png",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-hight-2.webp": {
+  "w": 700,
+  "h": 467,
+  "source_file": "hight-2.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-hk-expo1-1.webp": {
+  "w": 550,
+  "h": 550,
+  "source_file": "hk-expo1-1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-holographic-folding-box.webp": {
+  "w": 1000,
+  "h": 1000,
+  "source_file": "holographic-folding-box.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-inquiries.webp": {
+  "w": 600,
+  "h": 400,
+  "source_file": "inquiries.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-iso-9001-for-packaging.webp": {
+  "w": 500,
+  "h": 750,
+  "source_file": "iso-9001-for-packaging.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-js-packaging-1.webp": {
+  "w": 1400,
+  "h": 995,
+  "source_file": "js-packaging-1.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-kraft-printing.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "kraft-printing-.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-lid-and-base-box.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "lid-and-base-box.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-lid-and-bottom-box-with-candle.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "lid-and-bottom-box-with-candle.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-luxury-cosmetic-box.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "luxury-cosmetic-box.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-magnetic-box-with-skincare.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "magnetic-box-with-skincare.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-magnetic-box-with-wine.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "magnetic-box-with-wine.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-one-stop-packaging-solution-2.webp": {
+  "w": 700,
+  "h": 467,
+  "source_file": "one-stop-packaging-solution-2.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-our-team.webp": {
+  "w": 790,
+  "h": 339,
+  "source_file": "our-team.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-packaging-design.webp": {
+  "w": 600,
+  "h": 400,
+  "source_file": "packaging-design.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-packaging-printing.webp": {
+  "w": 600,
+  "h": 400,
+  "source_file": "packaging-printing.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-paper-bag.webp": {
+  "w": 1062,
+  "h": 501,
+  "source_file": "paper-bag.png",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-pvc-window-gift-box.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "pvc-window-gift-box.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-sample-or-bulk-order.webp": {
+  "w": 700,
+  "h": 500,
+  "source_file": "sample-or-bulk-order.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-shipping-inpection.webp": {
+  "w": 700,
+  "h": 500,
+  "source_file": "shipping-inpection.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-single-sides-printing-mailer-box.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "single-sides-printing-mailer-box.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-sliding-box-with-underwear.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "sliding-box-with-underwear.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-suprise-gift-box-with-wine.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "suprise-gift-box-with-wine.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-surface-finished.webp": {
+  "w": 700,
+  "h": 500,
+  "source_file": "surface-finished.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-tear-mailer-box.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "tear-mailer-box.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ },
+ "assets/images/ref/js-wholesale-gift-box-with-eva.webp": {
+  "w": 800,
+  "h": 800,
+  "source_file": "wholesale-gift-box-with-eva.jpg",
+  "source": "https://jsbrandpacking.com/wp-content/uploads/"
+ }
+}

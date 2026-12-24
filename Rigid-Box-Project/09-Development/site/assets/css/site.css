@@ -469,3 +469,11 @@ h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif;line-height:1.08;letter-
 .gallery-tile.square figcaption{min-height:3em}
 .page-hero.split .page-visual img{height:auto;max-height:480px;object-fit:contain;background:#f1ede6}
 .process-step.hidden{display:none}
+
+/* AIDA homepage stats strip (2026-12) */
+.aida-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+.aida-stats .stat{background:var(--warm-ivory);border:1px solid var(--line);border-left:3px solid var(--champagne);padding:20px 18px}
+.aida-stats .stat strong{display:block;font-family:Georgia,"Times New Roman",serif;font-size:30px;line-height:1;color:var(--ink);margin-bottom:6px}
+.aida-stats .stat span{font-size:12px;color:var(--muted);line-height:1.4}
+@media (max-width:900px){.aida-stats{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.aida-stats{grid-template-columns:1fr}}

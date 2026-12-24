@@ -55,7 +55,7 @@ async function check(page, name, viewport) {
     await page.goto(`${BASE}/index.html?v=qa`, { waitUntil: 'networkidle' });
     await page.screenshot({ path: path.join(OUT, `homepage-${name}.png`), fullPage: true });
     const home = await check(page, `homepage-${name}`, { width: w, height: h });
-    const sections = ['hero', 'products', 'solutions', 'materials', 'capabilities', 'process', 'quality', 'industries', 'why', 'faq', 'quote-cta'];
+    const sections = ['hero', 'products', 'why', 'gallery', 'industries', 'process', 'guides', 'faq', 'quote-cta'];
     home.missingSections = [];
     for (const id of sections) if (!(await page.locator(`#${id}`).count())) home.missingSections.push(id);
     results.push(home);
