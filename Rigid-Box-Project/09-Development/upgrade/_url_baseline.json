@@ -22,12 +22,12 @@
   "h1": "About Us",
   "canonical": "https://rigidluxe.com/about.html",
   "robots": "index,follow",
-  "images": 14,
+  "images": 23,
   "missing_alt": 0,
-  "internal_links": 124,
+  "internal_links": 116,
   "external_links": 8,
   "cta": 11,
-  "words": 1022
+  "words": 1079
  },
  {
   "url": "artwork-and-preflight.html",
@@ -54,7 +54,7 @@
   "robots": "index,follow",
   "images": 10,
   "missing_alt": 0,
-  "internal_links": 145,
+  "internal_links": 137,
   "external_links": 8,
   "cta": 11,
   "words": 852
@@ -76,18 +76,18 @@
  },
  {
   "url": "book-style-rigid-boxes.html",
-  "title": "Book-Style Rigid Boxes | RigidLuxe Packaging Co., Ltd.",
-  "desc_len": 160,
+  "title": "Book-Style Rigid Boxes | Hinged Cover Presentation Boxes ...",
+  "desc_len": 146,
   "h1_count": 1,
   "h1": "Book-Style Rigid Boxes",
   "canonical": "https://rigidluxe.com/book-style-rigid-boxes.html",
   "robots": "index,follow",
-  "images": 12,
+  "images": 17,
   "missing_alt": 0,
-  "internal_links": 126,
+  "internal_links": 122,
   "external_links": 8,
   "cta": 12,
-  "words": 1146
+  "words": 2188
  },
  {
   "url": "bulk-orders.html",
@@ -99,7 +99,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 126,
+  "internal_links": 118,
   "external_links": 8,
   "cta": 12,
   "words": 864
@@ -112,12 +112,12 @@
   "h1": "Candle Packaging",
   "canonical": "https://rigidluxe.com/candles-packaging.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 8,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 7,
   "cta": 9,
-  "words": 1036
+  "words": 1084
  },
  {
   "url": "certificates.html",
@@ -127,12 +127,12 @@
   "h1": "Certificates",
   "canonical": "https://rigidluxe.com/certificates.html",
   "robots": "index,follow",
-  "images": 4,
+  "images": 7,
   "missing_alt": 0,
-  "internal_links": 121,
+  "internal_links": 113,
   "external_links": 7,
   "cta": 9,
-  "words": 691
+  "words": 737
  },
  {
   "url": "chocolate-packaging.html",
@@ -142,27 +142,27 @@
   "h1": "Chocolate Packaging",
   "canonical": "https://rigidluxe.com/chocolate-packaging.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 9,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 7,
   "cta": 9,
-  "words": 1025
+  "words": 1074
  },
  {
   "url": "collapsible-rigid-boxes.html",
-  "title": "Collapsible Rigid Boxes | RigidLuxe Packaging Co., Ltd.",
-  "desc_len": 117,
+  "title": "Collapsible Rigid Boxes | Flat-Pack Rigid Boxes for Expor...",
+  "desc_len": 140,
   "h1_count": 1,
   "h1": "Collapsible Rigid Boxes",
   "canonical": "https://rigidluxe.com/collapsible-rigid-boxes.html",
   "robots": "index,follow",
-  "images": 12,
+  "images": 16,
   "missing_alt": 0,
-  "internal_links": 126,
+  "internal_links": 122,
   "external_links": 8,
   "cta": 12,
-  "words": 1127
+  "words": 2194
  },
  {
   "url": "consumer-goods-packaging.html",
@@ -174,7 +174,7 @@
   "robots": "index,follow",
   "images": 5,
   "missing_alt": 0,
-  "internal_links": 122,
+  "internal_links": 114,
   "external_links": 7,
   "cta": 9,
   "words": 892
@@ -189,7 +189,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 122,
+  "internal_links": 114,
   "external_links": 9,
   "cta": 11,
   "words": 678
@@ -202,12 +202,12 @@
   "h1": "Corporate Gift Packaging",
   "canonical": "https://rigidluxe.com/corporate-gift-packaging.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 9,
   "missing_alt": 0,
-  "internal_links": 123,
+  "internal_links": 115,
   "external_links": 7,
   "cta": 9,
-  "words": 919
+  "words": 972
  },
  {
   "url": "cosmetic-packaging.html",
@@ -217,12 +217,12 @@
   "h1": "Cosmetic Packaging",
   "canonical": "https://rigidluxe.com/cosmetic-packaging.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 8,
   "missing_alt": 0,
-  "internal_links": 123,
+  "internal_links": 115,
   "external_links": 7,
   "cta": 9,
-  "words": 929
+  "words": 968
  },
  {
   "url": "custom-box-samples.html",
@@ -232,12 +232,12 @@
   "h1": "Custom Box Samples",
   "canonical": "https://rigidluxe.com/custom-box-samples.html",
   "robots": "index,follow",
-  "images": 4,
+  "images": 7,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 8,
   "cta": 12,
-  "words": 842
+  "words": 879
  },
  {
   "url": "custom-printing.html",
@@ -247,12 +247,12 @@
   "h1": "Custom Printing",
   "canonical": "https://rigidluxe.com/custom-printing.html",
   "robots": "index,follow",
-  "images": 4,
+  "images": 6,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 8,
   "cta": 12,
-  "words": 846
+  "words": 881
  },
  {
   "url": "custom-process.html",
@@ -262,12 +262,12 @@
   "h1": "Custom Process",
   "canonical": "https://rigidluxe.com/custom-process.html",
   "robots": "index,follow",
-  "images": 4,
+  "images": 10,
   "missing_alt": 0,
-  "internal_links": 121,
+  "internal_links": 113,
   "external_links": 7,
   "cta": 9,
-  "words": 664
+  "words": 710
  },
  {
   "url": "custom-rigid-box-design.html",
@@ -277,12 +277,12 @@
   "h1": "Custom Rigid Box Design",
   "canonical": "https://rigidluxe.com/custom-rigid-box-design.html",
   "robots": "index,follow",
-  "images": 4,
+  "images": 8,
   "missing_alt": 0,
-  "internal_links": 126,
+  "internal_links": 118,
   "external_links": 8,
   "cta": 12,
-  "words": 881
+  "words": 922
  },
  {
   "url": "custom-rigid-box-pricing.html",
@@ -294,25 +294,25 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 8,
   "cta": 12,
   "words": 837
  },
  {
   "url": "custom-shaped-boxes.html",
-  "title": "Custom Shaped Rigid Boxes | Custom Rigid Box Structure | ...",
-  "desc_len": 143,
+  "title": "Custom Shaped Rigid Boxes | Die-Cut Silhouette Packaging ...",
+  "desc_len": 149,
   "h1_count": 1,
   "h1": "Custom Shaped Rigid Boxes",
   "canonical": "https://rigidluxe.com/custom-shaped-boxes.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 13,
   "missing_alt": 0,
-  "internal_links": 127,
+  "internal_links": 122,
   "external_links": 8,
   "cta": 12,
-  "words": 1125
+  "words": 2123
  },
  {
   "url": "customer-reviews.html",
@@ -324,7 +324,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 121,
+  "internal_links": 113,
   "external_links": 7,
   "cta": 9,
   "words": 720
@@ -339,25 +339,25 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 7,
   "cta": 9,
   "words": 689
  },
  {
   "url": "drawer-rigid-boxes.html",
-  "title": "Drawer Rigid Boxes | RigidLuxe Packaging Co., Ltd.",
-  "desc_len": 156,
+  "title": "Drawer Rigid Boxes | Sliding Tray &amp; Ribbon Pull Gift Boxe...",
+  "desc_len": 149,
   "h1_count": 1,
   "h1": "Drawer Rigid Boxes",
   "canonical": "https://rigidluxe.com/drawer-rigid-boxes.html",
   "robots": "index,follow",
-  "images": 12,
+  "images": 17,
   "missing_alt": 0,
-  "internal_links": 126,
+  "internal_links": 122,
   "external_links": 8,
   "cta": 12,
-  "words": 1142
+  "words": 2205
  },
  {
   "url": "electronics-packaging.html",
@@ -367,12 +367,12 @@
   "h1": "Electronics Packaging",
   "canonical": "https://rigidluxe.com/electronics-packaging.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 8,
   "missing_alt": 0,
-  "internal_links": 123,
+  "internal_links": 115,
   "external_links": 7,
   "cta": 9,
-  "words": 914
+  "words": 960
  },
  {
   "url": "embossing-debossing.html",
@@ -384,7 +384,7 @@
   "robots": "index,follow",
   "images": 5,
   "missing_alt": 0,
-  "internal_links": 124,
+  "internal_links": 116,
   "external_links": 7,
   "cta": 9,
   "words": 912
@@ -399,7 +399,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 121,
+  "internal_links": 113,
   "external_links": 7,
   "cta": 9,
   "words": 735
@@ -414,7 +414,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 121,
+  "internal_links": 113,
   "external_links": 7,
   "cta": 9,
   "words": 632
@@ -429,7 +429,7 @@
   "robots": "index,follow",
   "images": 14,
   "missing_alt": 0,
-  "internal_links": 124,
+  "internal_links": 116,
   "external_links": 8,
   "cta": 11,
   "words": 1016
@@ -459,7 +459,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 122,
+  "internal_links": 114,
   "external_links": 7,
   "cta": 9,
   "words": 759
@@ -474,7 +474,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 131,
+  "internal_links": 123,
   "external_links": 7,
   "cta": 9,
   "words": 854
@@ -487,12 +487,12 @@
   "h1": "Factory &amp; Manufacturing",
   "canonical": "https://rigidluxe.com/factory.html",
   "robots": "index,follow",
-  "images": 13,
+  "images": 21,
   "missing_alt": 0,
-  "internal_links": 128,
+  "internal_links": 120,
   "external_links": 7,
   "cta": 9,
-  "words": 837
+  "words": 884
  },
  {
   "url": "faqs.html",
@@ -502,12 +502,12 @@
   "h1": "Frequently Asked Questions",
   "canonical": "https://rigidluxe.com/faqs.html",
   "robots": "index,follow",
-  "images": 4,
+  "images": 10,
   "missing_alt": 0,
-  "internal_links": 121,
+  "internal_links": 113,
   "external_links": 7,
   "cta": 9,
-  "words": 1073
+  "words": 1121
  },
  {
   "url": "fashion-apparel-packaging.html",
@@ -517,12 +517,12 @@
   "h1": "Fashion &amp; Apparel Packaging",
   "canonical": "https://rigidluxe.com/fashion-apparel-packaging.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 9,
   "missing_alt": 0,
-  "internal_links": 124,
+  "internal_links": 116,
   "external_links": 7,
   "cta": 9,
-  "words": 934
+  "words": 980
  },
  {
   "url": "foam-versus-paper-inserts.html",
@@ -542,17 +542,17 @@
  {
   "url": "gallery.html",
   "title": "Product &amp; Factory Gallery | RigidLuxe Packaging Co., Ltd.",
-  "desc_len": 89,
+  "desc_len": 147,
   "h1_count": 1,
   "h1": "Product &amp; Factory Gallery",
   "canonical": "https://rigidluxe.com/gallery.html",
   "robots": "index,follow",
-  "images": 29,
+  "images": 49,
   "missing_alt": 0,
-  "internal_links": 121,
+  "internal_links": 113,
   "external_links": 7,
   "cta": 9,
-  "words": 716
+  "words": 885
  },
  {
   "url": "global-packaging-solutions.html",
@@ -564,7 +564,7 @@
   "robots": "index,follow",
   "images": 14,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 8,
   "cta": 11,
   "words": 1039
@@ -579,7 +579,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 131,
+  "internal_links": 123,
   "external_links": 7,
   "cta": 9,
   "words": 765
@@ -592,12 +592,12 @@
   "h1": "Hair Extensions Packaging",
   "canonical": "https://rigidluxe.com/hair-extensions-packaging.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 8,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 7,
   "cta": 9,
-  "words": 988
+  "words": 1034
  },
  {
   "url": "hats-packaging.html",
@@ -607,27 +607,27 @@
   "h1": "Hat Packaging",
   "canonical": "https://rigidluxe.com/hats-packaging.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 7,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 7,
   "cta": 9,
-  "words": 1025
+  "words": 1064
  },
  {
   "url": "hinged-lid-rigid-boxes.html",
-  "title": "Hinged-Lid Rigid Boxes | RigidLuxe Packaging Co., Ltd.",
-  "desc_len": 160,
+  "title": "Hinged-Lid Rigid Boxes | Attached Cover Presentation Boxe...",
+  "desc_len": 154,
   "h1_count": 1,
   "h1": "Hinged-Lid Rigid Boxes",
   "canonical": "https://rigidluxe.com/hinged-lid-rigid-boxes.html",
   "robots": "index,follow",
-  "images": 12,
+  "images": 16,
   "missing_alt": 0,
-  "internal_links": 126,
+  "internal_links": 122,
   "external_links": 8,
   "cta": 12,
-  "words": 1117
+  "words": 2101
  },
  {
   "url": "hot-foil-stamping.html",
@@ -639,7 +639,7 @@
   "robots": "index,follow",
   "images": 5,
   "missing_alt": 0,
-  "internal_links": 123,
+  "internal_links": 115,
   "external_links": 7,
   "cta": 9,
   "words": 901
@@ -654,7 +654,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 8,
   "cta": 12,
   "words": 860
@@ -684,25 +684,25 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 126,
+  "internal_links": 118,
   "external_links": 8,
   "cta": 12,
   "words": 852
  },
  {
   "url": "index.html",
-  "title": "Custom Rigid Box Manufacturer | RigidLuxe",
-  "desc_len": 115,
+  "title": "Custom Rigid Box Manufacturer in China | RigidLuxe",
+  "desc_len": 80,
   "h1_count": 1,
   "h1": "Custom Rigid Box Manufacturer in China",
   "canonical": "https://rigidluxe.com/",
   "robots": "index,follow",
   "images": 25,
   "missing_alt": 0,
-  "internal_links": 174,
+  "internal_links": 166,
   "external_links": 8,
   "cta": 14,
-  "words": 2123
+  "words": 2125
  },
  {
   "url": "industries.html",
@@ -714,7 +714,7 @@
   "robots": "index,follow",
   "images": 23,
   "missing_alt": 0,
-  "internal_links": 131,
+  "internal_links": 123,
   "external_links": 7,
   "cta": 9,
   "words": 895
@@ -727,12 +727,12 @@
   "h1": "Inserts &amp; Fit",
   "canonical": "https://rigidluxe.com/inserts.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 8,
   "missing_alt": 0,
-  "internal_links": 122,
+  "internal_links": 114,
   "external_links": 7,
   "cta": 9,
-  "words": 899
+  "words": 940
  },
  {
   "url": "jewelry-packaging.html",
@@ -742,12 +742,12 @@
   "h1": "Jewelry Packaging",
   "canonical": "https://rigidluxe.com/jewelry-packaging.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 8,
   "missing_alt": 0,
-  "internal_links": 123,
+  "internal_links": 115,
   "external_links": 7,
   "cta": 9,
-  "words": 927
+  "words": 971
  },
  {
   "url": "logistics-planning.html",
@@ -759,7 +759,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 126,
+  "internal_links": 118,
   "external_links": 8,
   "cta": 12,
   "words": 854
@@ -772,27 +772,27 @@
   "h1": "Luxury Gift Packaging",
   "canonical": "https://rigidluxe.com/luxury-gift-packaging.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 10,
   "missing_alt": 0,
-  "internal_links": 123,
+  "internal_links": 115,
   "external_links": 7,
   "cta": 9,
-  "words": 917
+  "words": 978
  },
  {
   "url": "magnetic-closure-rigid-boxes.html",
-  "title": "Magnetic Closure Rigid Boxes | RigidLuxe Packaging Co., Ltd.",
-  "desc_len": 122,
+  "title": "Magnetic Closure Rigid Boxes | Hidden-Magnet Gift Boxes |...",
+  "desc_len": 142,
   "h1_count": 1,
   "h1": "Magnetic Closure Rigid Boxes",
   "canonical": "https://rigidluxe.com/magnetic-closure-rigid-boxes.html",
   "robots": "index,follow",
-  "images": 12,
+  "images": 18,
   "missing_alt": 0,
-  "internal_links": 126,
+  "internal_links": 122,
   "external_links": 8,
   "cta": 12,
-  "words": 1160
+  "words": 2341
  },
  {
   "url": "magnets.html",
@@ -804,7 +804,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 121,
+  "internal_links": 113,
   "external_links": 7,
   "cta": 9,
   "words": 842
@@ -819,7 +819,7 @@
   "robots": "index,follow",
   "images": 14,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 8,
   "cta": 11,
   "words": 1081
@@ -832,12 +832,12 @@
   "h1": "Materials &amp; Finishes",
   "canonical": "https://rigidluxe.com/materials-and-finishes.html",
   "robots": "index,follow",
-  "images": 19,
+  "images": 25,
   "missing_alt": 0,
-  "internal_links": 130,
+  "internal_links": 122,
   "external_links": 7,
   "cta": 9,
-  "words": 867
+  "words": 922
  },
  {
   "url": "materials-library.html",
@@ -849,10 +849,10 @@
   "robots": "index,follow",
   "images": 28,
   "missing_alt": 0,
-  "internal_links": 142,
+  "internal_links": 134,
   "external_links": 7,
   "cta": 30,
-  "words": 2337
+  "words": 2414
  },
  {
   "url": "matte-gloss-lamination.html",
@@ -862,12 +862,12 @@
   "h1": "Matte, Gloss &amp; Soft-Touch Lamination",
   "canonical": "https://rigidluxe.com/matte-gloss-lamination.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 7,
   "missing_alt": 0,
-  "internal_links": 124,
+  "internal_links": 116,
   "external_links": 7,
   "cta": 9,
-  "words": 916
+  "words": 953
  },
  {
   "url": "oem-odm-manufacturing.html",
@@ -879,7 +879,7 @@
   "robots": "index,follow",
   "images": 14,
   "missing_alt": 0,
-  "internal_links": 124,
+  "internal_links": 116,
   "external_links": 8,
   "cta": 11,
   "words": 1053
@@ -894,7 +894,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 121,
+  "internal_links": 113,
   "external_links": 7,
   "cta": 9,
   "words": 753
@@ -909,7 +909,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 121,
+  "internal_links": 113,
   "external_links": 7,
   "cta": 9,
   "words": 879
@@ -924,10 +924,10 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 121,
+  "internal_links": 115,
   "external_links": 7,
   "cta": 9,
-  "words": 830
+  "words": 836
  },
  {
   "url": "paper-and-board.html",
@@ -937,12 +937,12 @@
   "h1": "Paperboard &amp; Board",
   "canonical": "https://rigidluxe.com/paper-and-board.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 7,
   "missing_alt": 0,
-  "internal_links": 124,
+  "internal_links": 116,
   "external_links": 7,
   "cta": 9,
-  "words": 931
+  "words": 965
  },
  {
   "url": "perfume-packaging.html",
@@ -952,12 +952,12 @@
   "h1": "Perfume Packaging",
   "canonical": "https://rigidluxe.com/perfume-packaging.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 9,
   "missing_alt": 0,
-  "internal_links": 123,
+  "internal_links": 115,
   "external_links": 7,
   "cta": 9,
-  "words": 918
+  "words": 964
  },
  {
   "url": "premium-retail-packaging.html",
@@ -969,7 +969,7 @@
   "robots": "index,follow",
   "images": 5,
   "missing_alt": 0,
-  "internal_links": 123,
+  "internal_links": 115,
   "external_links": 7,
   "cta": 9,
   "words": 927
@@ -982,12 +982,12 @@
   "h1": "Quality Control",
   "canonical": "https://rigidluxe.com/quality-control.html",
   "robots": "index,follow",
-  "images": 14,
+  "images": 17,
   "missing_alt": 0,
-  "internal_links": 124,
+  "internal_links": 116,
   "external_links": 8,
   "cta": 11,
-  "words": 1077
+  "words": 1113
  },
  {
   "url": "quote.html",
@@ -999,10 +999,10 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 118,
+  "internal_links": 111,
   "external_links": 8,
   "cta": 4,
-  "words": 653
+  "words": 699
  },
  {
   "url": "ribbon-accessories.html",
@@ -1014,7 +1014,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 121,
+  "internal_links": 113,
   "external_links": 7,
   "cta": 9,
   "words": 814
@@ -1044,7 +1044,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 121,
+  "internal_links": 113,
   "external_links": 7,
   "cta": 9,
   "words": 1604
@@ -1059,7 +1059,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 9,
   "cta": 14,
   "words": 797
@@ -1074,7 +1074,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 8,
   "cta": 12,
   "words": 855
@@ -1102,42 +1102,42 @@
   "h1": "Custom Rigid Box Structures",
   "canonical": "https://rigidluxe.com/rigid-boxes.html",
   "robots": "index,follow",
-  "images": 11,
+  "images": 29,
   "missing_alt": 0,
-  "internal_links": 128,
+  "internal_links": 120,
   "external_links": 7,
   "cta": 9,
-  "words": 855
+  "words": 926
  },
  {
   "url": "rigid-gift-boxes.html",
-  "title": "Rigid Gift Boxes | Custom Rigid Box Structure | RigidLuxe...",
-  "desc_len": 134,
+  "title": "Rigid Gift Boxes | Custom Presentation &amp; Corporate Gift B...",
+  "desc_len": 152,
   "h1_count": 1,
   "h1": "Rigid Gift Boxes",
   "canonical": "https://rigidluxe.com/rigid-gift-boxes.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 15,
   "missing_alt": 0,
-  "internal_links": 127,
+  "internal_links": 122,
   "external_links": 8,
   "cta": 12,
-  "words": 1165
+  "words": 2181
  },
  {
   "url": "round-rigid-boxes.html",
-  "title": "Round Rigid Boxes | Custom Rigid Box Structure | RigidLux...",
-  "desc_len": 135,
+  "title": "Round Rigid Boxes | Cylindrical Candle &amp; Hat Boxes | Rigi...",
+  "desc_len": 156,
   "h1_count": 1,
   "h1": "Round Rigid Boxes",
   "canonical": "https://rigidluxe.com/round-rigid-boxes.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 13,
   "missing_alt": 0,
-  "internal_links": 127,
+  "internal_links": 122,
   "external_links": 8,
   "cta": 12,
-  "words": 1181
+  "words": 2154
  },
  {
   "url": "sampling-and-production-approval.html",
@@ -1149,7 +1149,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 9,
   "cta": 14,
   "words": 799
@@ -1164,7 +1164,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 117,
+  "internal_links": 109,
   "external_links": 5,
   "cta": 4,
   "words": 537
@@ -1179,7 +1179,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 128,
+  "internal_links": 120,
   "external_links": 7,
   "cta": 9,
   "words": 699
@@ -1194,7 +1194,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 122,
+  "internal_links": 114,
   "external_links": 7,
   "cta": 9,
   "words": 1043
@@ -1207,27 +1207,27 @@
   "h1": "Shoes Packaging",
   "canonical": "https://rigidluxe.com/shoes-packaging.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 9,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 7,
   "cta": 9,
-  "words": 1006
+  "words": 1055
  },
  {
   "url": "shoulder-neck-rigid-boxes.html",
-  "title": "Shoulder-Neck Rigid Boxes | RigidLuxe Packaging Co., Ltd.",
-  "desc_len": 119,
+  "title": "Shoulder-Neck Rigid Boxes | Stepped Lid Reveal Gift Boxes...",
+  "desc_len": 148,
   "h1_count": 1,
   "h1": "Shoulder-Neck Rigid Boxes",
   "canonical": "https://rigidluxe.com/shoulder-neck-rigid-boxes.html",
   "robots": "index,follow",
-  "images": 12,
+  "images": 17,
   "missing_alt": 0,
-  "internal_links": 126,
+  "internal_links": 122,
   "external_links": 8,
   "cta": 12,
-  "words": 1124
+  "words": 2177
  },
  {
   "url": "skincare-packaging.html",
@@ -1237,12 +1237,12 @@
   "h1": "Skincare Packaging",
   "canonical": "https://rigidluxe.com/skincare-packaging.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 10,
   "missing_alt": 0,
-  "internal_links": 123,
+  "internal_links": 115,
   "external_links": 7,
   "cta": 9,
-  "words": 919
+  "words": 971
  },
  {
   "url": "spot-uv-and-varnish.html",
@@ -1254,7 +1254,7 @@
   "robots": "index,follow",
   "images": 5,
   "missing_alt": 0,
-  "internal_links": 123,
+  "internal_links": 115,
   "external_links": 7,
   "cta": 9,
   "words": 909
@@ -1269,7 +1269,7 @@
   "robots": "index,follow",
   "images": 5,
   "missing_alt": 0,
-  "internal_links": 127,
+  "internal_links": 119,
   "external_links": 7,
   "cta": 9,
   "words": 913
@@ -1284,7 +1284,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 121,
+  "internal_links": 113,
   "external_links": 7,
   "cta": 9,
   "words": 848
@@ -1299,7 +1299,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 121,
+  "internal_links": 113,
   "external_links": 7,
   "cta": 9,
   "words": 640
@@ -1314,7 +1314,7 @@
   "robots": "index,follow",
   "images": 7,
   "missing_alt": 0,
-  "internal_links": 135,
+  "internal_links": 127,
   "external_links": 19,
   "cta": 13,
   "words": 3672
@@ -1329,7 +1329,7 @@
   "robots": "index,follow",
   "images": 7,
   "missing_alt": 0,
-  "internal_links": 135,
+  "internal_links": 127,
   "external_links": 19,
   "cta": 13,
   "words": 3367
@@ -1344,25 +1344,25 @@
   "robots": "index,follow",
   "images": 7,
   "missing_alt": 0,
-  "internal_links": 135,
+  "internal_links": 127,
   "external_links": 19,
   "cta": 13,
   "words": 3521
  },
  {
   "url": "two-piece-rigid-boxes.html",
-  "title": "Two-Piece Rigid Boxes | RigidLuxe Packaging Co., Ltd.",
-  "desc_len": 159,
+  "title": "Two-Piece Rigid Boxes | Separate Lid &amp; Base Gift Boxes | ...",
+  "desc_len": 146,
   "h1_count": 1,
   "h1": "Two-Piece Rigid Boxes",
   "canonical": "https://rigidluxe.com/two-piece-rigid-boxes.html",
   "robots": "index,follow",
-  "images": 12,
+  "images": 17,
   "missing_alt": 0,
-  "internal_links": 126,
+  "internal_links": 122,
   "external_links": 8,
   "cta": 12,
-  "words": 1171
+  "words": 2245
  },
  {
   "url": "warehouse-shipping.html",
@@ -1374,7 +1374,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 122,
+  "internal_links": 114,
   "external_links": 7,
   "cta": 9,
   "words": 718
@@ -1387,12 +1387,12 @@
   "h1": "Watch Packaging",
   "canonical": "https://rigidluxe.com/watches-packaging.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 7,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 7,
   "cta": 9,
-  "words": 1019
+  "words": 1058
  },
  {
   "url": "what-are-rigid-boxes.html",
@@ -1404,7 +1404,7 @@
   "robots": "index,follow",
   "images": 4,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 9,
   "cta": 14,
   "words": 812
@@ -1419,7 +1419,7 @@
   "robots": "index,follow",
   "images": 14,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 8,
   "cta": 11,
   "words": 1052
@@ -1432,12 +1432,12 @@
   "h1": "Wine Packaging",
   "canonical": "https://rigidluxe.com/wine-packaging.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 10,
   "missing_alt": 0,
-  "internal_links": 125,
+  "internal_links": 117,
   "external_links": 7,
   "cta": 9,
-  "words": 1029
+  "words": 1080
  },
  {
   "url": "wrap-papers.html",
@@ -1447,11 +1447,11 @@
   "h1": "Wrap Papers",
   "canonical": "https://rigidluxe.com/wrap-papers.html",
   "robots": "index,follow",
-  "images": 5,
+  "images": 7,
   "missing_alt": 0,
-  "internal_links": 123,
+  "internal_links": 115,
   "external_links": 7,
   "cta": 9,
-  "words": 897
+  "words": 936
  }
 ]

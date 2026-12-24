@@ -780,6 +780,16 @@ def product_line_html(item):
 
 
 def product_page_html(item):
+    """AIDA product page (Attention -> Interest -> Desire -> Action) with SEO/GEO schema.
+
+    Copy lives in upgrade/_data_aida.py; the renderer is upgrade/_aida_page.py.
+    Falls back to the previous layout if a slug has no AIDA entry yet.
+    """
+    aida = getattr(_NP, "AIDA_COPY", {}).get(item["slug"])
+    if aida:
+        body, schema = _NP.aida_page(_ctx, item, aida)
+        return page_shell(aida["meta_title"], aida["meta_desc"], item["slug"], body, extra_head=schema, og_type="product")
+    # legacy fallback for structures without an AIDA entry
     specs = ''.join(f'<tr><th>{html.escape(k)}</th><td>{html.escape(v)}</td></tr>' for k, v in item["specs"])
     list_items = ''.join(f'<li>{html.escape(x)}</li>' for x in item["best_for"])
     benefit_list = ''.join(f'<li>{html.escape(x)}</li>' for x in item["benefits"])
@@ -787,7 +797,6 @@ def product_page_html(item):
     body = f'''{page_grid_hero(item["eyebrow"], item["title"], item["tagline"], "Products", image, item["image_alt"], [
         f"MOQ from {MOQ} units", "Custom structure & finish", "OEM / ODM support"
     ])}
-    {product_gallery_html(item)}
     <section class="section white"><div class="wrap split-copy"><div><p class="eyebrow">Overview</p><h2>Design the structure around your product.</h2><p>{html.escape(item["intro"])}</p><p>{html.escape(item["buyer_note"])}</p><div class="hero-actions">{btn("Request a Quote", "quote.html#rfq-form", "btn", "product_quote")}{btn("Request a Sample", "quote.html#rfq-form", "btn gold", "product_sample")}{btn("Message on WhatsApp", WHATSAPP_LINK, "btn secondary", "product_whatsapp")}</div></div><div class="detail-card"><h3>Best suited for</h3><ul class="plain-list">{list_items}</ul></div></div></section>
     <section class="section"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Why this structure</p><h2>Practical reasons buyers choose it.</h2></div><p>Final structure, board and finish must be confirmed on a physical sample for your exact product.</p></div><ul class="feature-list">{benefit_list}</ul></div></section>
     <section class="section white"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Specification planning</p><h2>What to confirm before sampling.</h2></div><p>These are planning fields, not fixed production guarantees. Send the product details for a feasibility review.</p></div><table class="capability-table"><tbody>{specs}</tbody></table></div></section>
@@ -2138,10 +2147,21 @@ def gallery_hub_html():
         f'<figure class="gallery-tile"><img src="{s}" alt="{html.escape(a, quote=True)}" loading="lazy"><figcaption>{html.escape(a)}</figcaption></figure>'
         for s, a in gallery_items
     )
+    shown = {s for s, _ in gallery_items}
+    _rest = globals().get("_REF_GALLERY_REST", [])
+    _s_idx = globals().get("REF_GALLERY_START", 0)
+    ref_tiles = ''.join(
+        f'<figure class="gallery-tile square"><img src="{r["src"]}" alt="{html.escape(r["alt"], quote=True)}" loading="lazy" decoding="async"><figcaption>{html.escape(r["title"])}</figcaption></figure>'
+        for r in _rest if r["src"] not in shown
+    )
+    ref_sections = f'''
+    <section class="section" id="library"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Visual library</p><h2>More boxes, finishes and production views.</h2></div><p>A wider set of reference photos: gift sets, bottle boxes, beauty sets, folding formats and production details. Every box can be re-wrapped and re-branded for your product.</p></div>
+      <div class="gallery-grid">{ref_tiles}</div>
+      <p class="table-note">Reference photos are shown to illustrate structure and finish. The final board, wrap and insert for your box are confirmed on a physical sample.</p></div></section>'''
     body = f'''{page_hero("Visual library", "Product & Factory Gallery", "A single view of the rigid box structures, finishes and factory floor imagery used across the site.", "Gallery")}
-    <section class="section white"><div class="wrap"><div class="section-head"><div><p class="eyebrow">All imagery</p><h2>Products, materials, production and quality.</h2></div><p>Use these images to compare structures. Final appearance is confirmed on an approved sample.</p></div><div class="gallery-grid wide">{tiles}</div></div></section>
+    <section class="section white"><div class="wrap"><div class="section-head"><div><p class="eyebrow">All imagery</p><h2>Products, materials, production and quality.</h2></div><p>Use these images to compare structures. Final appearance is confirmed on an approved sample.</p></div><div class="gallery-grid wide">{tiles}</div></div></section>{ref_sections}
     {cta_band("Want to see a specific structure or finish?", "Send a reference image and product size. We can match an existing structure or discuss a custom build.")}'''
-    return page_shell(f"Product & Factory Gallery | {COMPANY}", "Photo gallery of rigid box structures, materials, finishing and factory production areas.", "gallery.html", body)
+    return page_shell(f"Product & Factory Gallery | {COMPANY}", "Photo gallery of rigid box structures, materials, finishing and factory production areas, plus a reference library of gift sets and folded formats.", "gallery.html", body)
 
 
 # ---- 2026-12 upgrade: data, page renderers, new page writes, robots/sitemap ----
@@ -2314,6 +2334,59 @@ write_page("exhibitions.html", _NP.static_block_page(_ctx, "exhibitions.html", "
     ("Why this matters", "An exhibition record is a trust signal only if it is real and checkable. We do not list unverified shows."),
 ]))
 write_page("search.html", _NP.search_page(_ctx))
+
+# ---- 2026-12: reference-library images -------------------------------------
+# Every downloaded image in site/assets/images/ref/ is placed somewhere on the
+# site. REF_EXTRA_BLOCKS (upgrade/_ref_gallery_map.py) maps a page to a small
+# block of photos that is appended before the footer; REF_GALLERY_REST is the
+# remaining library shown in one grid on gallery.html.
+import _ref_gallery_map as _RGM
+_PLACED_REF = set()
+for _persona in ("magnetic-closure-rigid-boxes.html", "two-piece-rigid-boxes.html", "drawer-rigid-boxes.html",
+                 "book-style-rigid-boxes.html", "collapsible-rigid-boxes.html", "shoulder-neck-rigid-boxes.html",
+                 "hinged-lid-rigid-boxes.html", "round-rigid-boxes.html", "rigid-gift-boxes.html", "custom-shaped-boxes.html"):
+    for _it in _NP.AIDA_COPY.get(_persona, {}).get("samples", []):
+        if "/ref/" in _it[0]:
+            _PLACED_REF.add(_it[0].split("/ref/")[-1].replace(".webp", ""))
+_REF_BLOCKS = {}
+for _slug, (_h, _l, _items) in _RGM.REF_EXTRA_BLOCKS.items():
+    _tiles = []
+    for _stem, _cap in _items:
+        _src = f"assets/images/ref/js-{_stem}.webp"
+        if not (SITE / _src).exists():
+            continue
+        _PLACED_REF.add(_stem)
+        _tiles.append((_src, _cap))
+    if _tiles:
+        _REF_BLOCKS[_slug] = (_h, _l, _tiles)
+
+def _append_ref_block(slug, html_text):
+    blk = _REF_BLOCKS.get(slug)
+    if not blk:
+        return html_text
+    h, lead, tiles = blk
+    fig = "".join(
+        f'<figure class="gallery-tile square"><img src="{src}" alt="{html.escape(cap, quote=True)}" loading="lazy" decoding="async"><figcaption>{html.escape(cap)}</figcaption></figure>'
+        for src, cap in tiles
+    )
+    section = (f'<section class="section" id="ref-library"><div class="wrap">'
+               f'<div class="section-head"><div><p class="eyebrow">Visual library</p><h2>{html.escape(h)}</h2></div>'
+               f'<p>{html.escape(lead)}</p></div><div class="gallery-grid">{fig}</div>'
+               f'<p class="table-note">Reference photos illustrate structure and finish. The final board, wrap and insert for your box are confirmed on a physical sample.</p>'
+               f'</div></section>')
+    return html_text.replace("</main>", section + "\n</main>", 1)
+
+for _slug in list(_REF_BLOCKS):
+    _p = SITE / _slug
+    if _p.exists():
+        _t = _p.read_text(encoding="utf-8")
+        _p.write_text(_append_ref_block(_slug, _t), encoding="utf-8")
+
+# anything still unplaced goes to gallery.html in one extra grid
+import glob as _glob
+_all_ref = sorted(f.split("ref/js-")[-1][:-5] for f in _glob.glob(str(SITE / "assets/images/ref/js-*.webp")) if f.split("ref/js-")[-1] != ".webp")
+_rest = [r for r in _all_ref if r and r not in _PLACED_REF]
+_REF_GALLERY_REST = [{"src": f"assets/images/ref/js-{r}.webp", "alt": f"Rigid box reference photo: {r.replace('-', ' ')}", "title": "Rigid box reference"} for r in _rest]
 
 state = {
     "homepage": str(SITE / "index.html"),

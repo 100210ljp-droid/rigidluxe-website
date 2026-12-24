@@ -4,6 +4,16 @@
 import html
 import json
 
+# ---- AIDA product pages (2026-12) -------------------------------------------
+# _data_aida.py holds the original copy for the 7 core structures; _aida_page.py
+# renders the shared AIDA layout. Re-exported here so build_site.py can use it
+# through the same _NP module.
+try:
+    import _data_aida as _AIDA_DATA
+    AIDA_COPY = _AIDA_DATA.AIDA
+except Exception:  # pragma: no cover - build still works without the copy file
+    AIDA_COPY = {}
+
 CO_JSON = None
 
 
@@ -42,7 +52,15 @@ def link_cards(items, index_label="RELATED"):
 
 
 def structure_page(ctx, item):
-    """Render a new box-structure page from the data dict."""
+    """Render a newer box-structure page. Uses the shared AIDA layout when copy exists."""
+    aida = AIDA_COPY.get(item["slug"])
+    if aida:
+        import _aida_page
+        body, schema = _aida_page.render(ctx, item, aida)
+        _t = item["title"]
+        _tl = aida.get("meta_title") or (_t + " | Custom Rigid Box Structure | RigidLuxe Packaging")
+        _md = aida.get("meta_desc") or f"{_t} from RigidLuxe. Custom premium rigid packaging with MOQ from {ctx['MOQ']} units."
+        return ctx["page_shell"](_tl, _md, item["slug"], body, og_type="product", extra_head=schema)
     page_shell, page_grid_hero, cta_band, MOQ, WHATSAPP_LINK, DOMAIN = (
         ctx["page_shell"], ctx["page_grid_hero"], ctx["cta_band"], ctx["MOQ"], ctx["WHATSAPP_LINK"], ctx["DOMAIN"])
     best = "".join(f"<li>{html.escape(x)}</li>" for x in item["best_for"])
@@ -625,3 +643,8 @@ def home_ranked_modules(ctx):
   <!-- 20 Company & footer: existing footer -->
 </div>
 '''
+
+def aida_page(ctx, item, aida):
+    """Render a structure page with the shared AIDA layout. Returns (body, head_schema)."""
+    import _aida_page
+    return _aida_page.render(ctx, item, aida)

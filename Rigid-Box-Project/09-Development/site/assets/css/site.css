@@ -458,3 +458,13 @@ h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif;line-height:1.08;letter-
 .consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.5;color:var(--ink)}
 .consent input{margin-top:3px;flex:0 0 auto}
 .consent a{color:var(--ink);text-decoration:underline}
+
+/* AIDA product pages (2026-12) */
+.subhead{font-size:22px;margin:40px 0 16px}
+.aida-lead{font-size:18px;line-height:1.6}
+.aida-answer{margin:18px 0 0}
+.aida-answer p{margin:0;font-size:16px!important}
+.gallery-tile.square img{aspect-ratio:1/1;object-fit:cover}
+.gallery-tile.square figcaption{min-height:3em}
+.page-hero.split .page-visual img{height:auto;max-height:480px;object-fit:contain;background:#f1ede6}
+.process-step.hidden{display:none}

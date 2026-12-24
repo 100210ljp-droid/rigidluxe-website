@@ -822,5 +822,1840 @@
     "avif": "assets/images/resp/wrap-papers-samples-480w.avif"
    }
   ]
+ },
+ "assets/images/ref/js-05.webp": {
+  "w": 790,
+  "h": 667,
+  "src": "assets/images/ref/js-05.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 405,
+    "webp": "assets/images/resp/js-05-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-1-1-1.webp": {
+  "w": 1000,
+  "h": 1000,
+  "src": "assets/images/ref/js-1-1-1.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 800,
+    "webp": "assets/images/resp/js-1-1-1-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-1-1-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-1-1.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-1-1.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-1-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-1-2.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-1-2.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-1-2-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-1-3.webp": {
+  "w": 880,
+  "h": 880,
+  "src": "assets/images/ref/js-1-3.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 800,
+    "webp": "assets/images/resp/js-1-3-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-1-3-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-1-4.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-1-4.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-1-4-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-1.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-1.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-10.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-10.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-10-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-11.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-11.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-11-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-12.webp": {
+  "w": 1080,
+  "h": 1260,
+  "src": "assets/images/ref/js-12.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 933,
+    "webp": "assets/images/resp/js-12-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 560,
+    "webp": "assets/images/resp/js-12-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-13.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-13.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-13-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-14-1.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-14-1.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-14-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-14.webp": {
+  "w": 1080,
+  "h": 1260,
+  "src": "assets/images/ref/js-14.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 933,
+    "webp": "assets/images/resp/js-14-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 560,
+    "webp": "assets/images/resp/js-14-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-15-1.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-15-1.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-15-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-15.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-15.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-15-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-16-1.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-16-1.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-16-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-16-2.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-16-2.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-16-2-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-17.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-17.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-17-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-18.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-18.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-18-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-2-2.webp": {
+  "w": 700,
+  "h": 500,
+  "src": "assets/images/ref/js-2-2.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 343,
+    "webp": "assets/images/resp/js-2-2-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-2-3.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-2-3.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-2-3-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-2-4.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-2-4.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-2-4-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-2-7.webp": {
+  "w": 1080,
+  "h": 1260,
+  "src": "assets/images/ref/js-2-7.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 933,
+    "webp": "assets/images/resp/js-2-7-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 560,
+    "webp": "assets/images/resp/js-2-7-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-2.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-2.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-2-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-2023-hongkong-exhibition-1.webp": {
+  "w": 550,
+  "h": 550,
+  "src": "assets/images/ref/js-2023-hongkong-exhibition-1.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-2023-hongkong-exhibition-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-2023-hongkong-exhibition-2-1.webp": {
+  "w": 550,
+  "h": 550,
+  "src": "assets/images/ref/js-2023-hongkong-exhibition-2-1.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-2023-hongkong-exhibition-2-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-3-1.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-3-1.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-3-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-3-2.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-3-2.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-3-2-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-3-24.webp": {
+  "w": 1080,
+  "h": 1260,
+  "src": "assets/images/ref/js-3-24.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 933,
+    "webp": "assets/images/resp/js-3-24-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 560,
+    "webp": "assets/images/resp/js-3-24-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-3-3.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-3-3.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-3-3-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-3-4.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-3-4.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-3-4-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-3-6.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-3-6.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-3-6-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-3.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-3.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-3-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-4-1.webp": {
+  "w": 750,
+  "h": 750,
+  "src": "assets/images/ref/js-4-1.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-4-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-4-20.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-4-20.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-4-20-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-4-22.webp": {
+  "w": 1080,
+  "h": 1260,
+  "src": "assets/images/ref/js-4-22.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 933,
+    "webp": "assets/images/resp/js-4-22-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 560,
+    "webp": "assets/images/resp/js-4-22-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-4-3.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-4-3.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-4-3-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-4-7.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-4-7.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-4-7-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-4-8.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-4-8.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-4-8-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-4.webp": {
+  "w": 750,
+  "h": 750,
+  "src": "assets/images/ref/js-4.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-4-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-5-1.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-5-1.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-5-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-5-2.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-5-2.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-5-2-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-5-4.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-5-4.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-5-4-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-5.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-5.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-5-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-6-21.webp": {
+  "w": 750,
+  "h": 750,
+  "src": "assets/images/ref/js-6-21.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-6-21-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-6-3.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-6-3.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-6-3-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-6-4.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-6-4.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-6-4-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-6.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-6.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-6-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-7-20.webp": {
+  "w": 750,
+  "h": 750,
+  "src": "assets/images/ref/js-7-20.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-7-20-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-7-24.webp": {
+  "w": 1080,
+  "h": 1260,
+  "src": "assets/images/ref/js-7-24.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 933,
+    "webp": "assets/images/resp/js-7-24-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 560,
+    "webp": "assets/images/resp/js-7-24-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-7-4.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-7-4.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-7-4-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-7-6.webp": {
+  "w": 1080,
+  "h": 1260,
+  "src": "assets/images/ref/js-7-6.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 933,
+    "webp": "assets/images/resp/js-7-6-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 560,
+    "webp": "assets/images/resp/js-7-6-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-8-3.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-8-3.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-8-3-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-8.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-8.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-8-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-9-16.webp": {
+  "w": 1080,
+  "h": 1260,
+  "src": "assets/images/ref/js-9-16.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 933,
+    "webp": "assets/images/resp/js-9-16-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 560,
+    "webp": "assets/images/resp/js-9-16-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-9.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-9.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-9-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-after-sale-service-2.webp": {
+  "w": 700,
+  "h": 500,
+  "src": "assets/images/ref/js-after-sale-service-2.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 343,
+    "webp": "assets/images/resp/js-after-sale-service-2-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-bag-style.webp": {
+  "w": 700,
+  "h": 500,
+  "src": "assets/images/ref/js-bag-style.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 343,
+    "webp": "assets/images/resp/js-bag-style-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-better-unboxing-experience.webp": {
+  "w": 700,
+  "h": 467,
+  "src": "assets/images/ref/js-better-unboxing-experience.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/js-better-unboxing-experience-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-box-die-cutting-and-forming.webp": {
+  "w": 700,
+  "h": 500,
+  "src": "assets/images/ref/js-box-die-cutting-and-forming.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 343,
+    "webp": "assets/images/resp/js-box-die-cutting-and-forming-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-brand-consistency-rnqb8lgwnim0c8aq506bgxwv8hzr00myrab4ctr3um.webp": {
+  "w": 700,
+  "h": 467,
+  "src": "assets/images/ref/js-brand-consistency-rnqb8lgwnim0c8aq506bgxwv8hzr00myrab4ctr3um.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/js-brand-consistency-rnqb8lgwnim0c8aq506bgxwv8hzr00myrab4ctr3um-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-bsci.webp": {
+  "w": 500,
+  "h": 750,
+  "src": "assets/images/ref/js-bsci.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 720,
+    "webp": "assets/images/resp/js-bsci-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-ceo.webp": {
+  "w": 360,
+  "h": 540,
+  "src": "assets/images/ref/js-ceo.webp",
+  "variants": []
+ },
+ "assets/images/ref/js-colorful-printing-mailer-box.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-colorful-printing-mailer-box.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-colorful-printing-mailer-box-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-cover-jspackaging.webp": {
+  "w": 700,
+  "h": 500,
+  "src": "assets/images/ref/js-cover-jspackaging.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 343,
+    "webp": "assets/images/resp/js-cover-jspackaging-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-cover.webp": {
+  "w": 700,
+  "h": 500,
+  "src": "assets/images/ref/js-cover.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 343,
+    "webp": "assets/images/resp/js-cover-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-custom-box-insert-1.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/ref/js-custom-box-insert-1.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/js-custom-box-insert-1-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/js-custom-box-insert-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-custom-box-material-1.webp": {
+  "w": 700,
+  "h": 500,
+  "src": "assets/images/ref/js-custom-box-material-1.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 343,
+    "webp": "assets/images/resp/js-custom-box-material-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-custom-box-material-2.webp": {
+  "w": 700,
+  "h": 500,
+  "src": "assets/images/ref/js-custom-box-material-2.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 343,
+    "webp": "assets/images/resp/js-custom-box-material-2-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-custom-box-material.webp": {
+  "w": 700,
+  "h": 500,
+  "src": "assets/images/ref/js-custom-box-material.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 343,
+    "webp": "assets/images/resp/js-custom-box-material-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-custom-box-style-1.webp": {
+  "w": 700,
+  "h": 500,
+  "src": "assets/images/ref/js-custom-box-style-1.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 343,
+    "webp": "assets/images/resp/js-custom-box-style-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-custom-box-surface-treatment-1.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/ref/js-custom-box-surface-treatment-1.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/js-custom-box-surface-treatment-1-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/js-custom-box-surface-treatment-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-custom-flip-top-box-2.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-custom-flip-top-box-2.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-custom-flip-top-box-2-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-custom-gift-box-with-2-bottles-for-wine.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-custom-gift-box-with-2-bottles-for-wine.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-custom-gift-box-with-2-bottles-for-wine-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-custom-gift-box-with-insert.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-custom-gift-box-with-insert.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-custom-gift-box-with-insert-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-custom-gift-box-with-pvc-window.webp": {
+  "w": 1000,
+  "h": 1000,
+  "src": "assets/images/ref/js-custom-gift-box-with-pvc-window.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 800,
+    "webp": "assets/images/resp/js-custom-gift-box-with-pvc-window-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-custom-gift-box-with-pvc-window-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-custom-handle-type-1.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/ref/js-custom-handle-type-1.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/js-custom-handle-type-1-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/js-custom-handle-type-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-custom-paper-bag-printing-1.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/ref/js-custom-paper-bag-printing-1.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/js-custom-paper-bag-printing-1-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/js-custom-paper-bag-printing-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-custom-paper-box-manufacturer.webp": {
+  "w": 500,
+  "h": 500,
+  "src": "assets/images/ref/js-custom-paper-box-manufacturer.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-custom-paper-box-manufacturer-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-custom-paper-box.webp": {
+  "w": 167,
+  "h": 60,
+  "src": "assets/images/ref/js-custom-paper-box.webp",
+  "variants": []
+ },
+ "assets/images/ref/js-custom-size-and-thickness.webp": {
+  "w": 800,
+  "h": 350,
+  "src": "assets/images/ref/js-custom-size-and-thickness.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 210,
+    "webp": "assets/images/resp/js-custom-size-and-thickness-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-design-confirmation-1.webp": {
+  "w": 700,
+  "h": 500,
+  "src": "assets/images/ref/js-design-confirmation-1.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 343,
+    "webp": "assets/images/resp/js-design-confirmation-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-design-confirmation-2.webp": {
+  "w": 700,
+  "h": 500,
+  "src": "assets/images/ref/js-design-confirmation-2.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 343,
+    "webp": "assets/images/resp/js-design-confirmation-2-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-design-with-drawings-and-samples.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/ref/js-design-with-drawings-and-samples.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/js-design-with-drawings-and-samples-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/js-design-with-drawings-and-samples-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-documentation-review-and-final-inpection-qm9bf3rdvh4uhrbwrbpzy29pm4.webp": {
+  "w": 700,
+  "h": 400,
+  "src": "assets/images/ref/js-documentation-review-and-final-inpection-qm9bf3rdvh4uhrbwrbpzy29pm4.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 274,
+    "webp": "assets/images/resp/js-documentation-review-and-final-inpection-qm9bf3rdvh4uhrbwrbpzy29pm4-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-drawer-box-for-perfume.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-drawer-box-for-perfume.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-drawer-box-for-perfume-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-drawer-box-with-jewelry.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-drawer-box-with-jewelry.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-drawer-box-with-jewelry-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-drawer-box-with-perfume.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-drawer-box-with-perfume.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-drawer-box-with-perfume-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-drawer-gift-box-with-coffee.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-drawer-gift-box-with-coffee.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-drawer-gift-box-with-coffee-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-drawer-gift-box-with-wine.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-drawer-gift-box-with-wine.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-drawer-gift-box-with-wine-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-dubai-2023-exhibition-2.webp": {
+  "w": 550,
+  "h": 550,
+  "src": "assets/images/ref/js-dubai-2023-exhibition-2.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-dubai-2023-exhibition-2-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-dubai-2023-exhibition.webp": {
+  "w": 550,
+  "h": 550,
+  "src": "assets/images/ref/js-dubai-2023-exhibition.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-dubai-2023-exhibition-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-five-color-printing-machine.webp": {
+  "w": 700,
+  "h": 500,
+  "src": "assets/images/ref/js-five-color-printing-machine.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 343,
+    "webp": "assets/images/resp/js-five-color-printing-machine-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-flip-top-box-for-skincare.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-flip-top-box-for-skincare.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-flip-top-box-for-skincare-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-flip-top-box.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-flip-top-box.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-flip-top-box-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-foldable-gift-box.webp": {
+  "w": 1000,
+  "h": 1000,
+  "src": "assets/images/ref/js-foldable-gift-box.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 800,
+    "webp": "assets/images/resp/js-foldable-gift-box-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-foldable-gift-box-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-foldable-lid-and-base-box.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-foldable-lid-and-base-box.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-foldable-lid-and-base-box-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-folding-box-with-handle.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-folding-box-with-handle.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-folding-box-with-handle-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-folding-box-with-wine.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-folding-box-with-wine.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-folding-box-with-wine-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-folding-magnetic-box.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-folding-magnetic-box.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-folding-magnetic-box-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-fsc-for-packaging.webp": {
+  "w": 500,
+  "h": 750,
+  "src": "assets/images/ref/js-fsc-for-packaging.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 720,
+    "webp": "assets/images/resp/js-fsc-for-packaging-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-full-customization-2.webp": {
+  "w": 790,
+  "h": 650,
+  "src": "assets/images/ref/js-full-customization-2.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 395,
+    "webp": "assets/images/resp/js-full-customization-2-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-full-customization.webp": {
+  "w": 790,
+  "h": 644,
+  "src": "assets/images/ref/js-full-customization.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 391,
+    "webp": "assets/images/resp/js-full-customization-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-gift-box-for-beauty.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-gift-box-for-beauty.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-gift-box-for-beauty-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-giftbag-23.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-giftbag-23.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-giftbag-23-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-giftbag-5.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-giftbag-5.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-giftbag-5-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-giftbag-9.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-giftbag-9.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-giftbag-9-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-hight-2.webp": {
+  "w": 700,
+  "h": 467,
+  "src": "assets/images/ref/js-hight-2.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/js-hight-2-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-hk-expo1-1.webp": {
+  "w": 550,
+  "h": 550,
+  "src": "assets/images/ref/js-hk-expo1-1.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-hk-expo1-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-holographic-folding-box.webp": {
+  "w": 1000,
+  "h": 1000,
+  "src": "assets/images/ref/js-holographic-folding-box.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 800,
+    "webp": "assets/images/resp/js-holographic-folding-box-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-holographic-folding-box-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-inquiries.webp": {
+  "w": 600,
+  "h": 400,
+  "src": "assets/images/ref/js-inquiries.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/js-inquiries-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-iso-9001-for-packaging.webp": {
+  "w": 500,
+  "h": 750,
+  "src": "assets/images/ref/js-iso-9001-for-packaging.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 720,
+    "webp": "assets/images/resp/js-iso-9001-for-packaging-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-js-packaging-1.webp": {
+  "w": 1400,
+  "h": 995,
+  "src": "assets/images/ref/js-js-packaging-1.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 569,
+    "webp": "assets/images/resp/js-js-packaging-1-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 341,
+    "webp": "assets/images/resp/js-js-packaging-1-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-kraft-printing.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-kraft-printing.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-kraft-printing-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-lid-and-base-box.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-lid-and-base-box.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-lid-and-base-box-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-lid-and-bottom-box-with-candle.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-lid-and-bottom-box-with-candle.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-lid-and-bottom-box-with-candle-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-luxury-cosmetic-box.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-luxury-cosmetic-box.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-luxury-cosmetic-box-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-magnetic-box-with-skincare.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-magnetic-box-with-skincare.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-magnetic-box-with-skincare-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-magnetic-box-with-wine.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-magnetic-box-with-wine.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-magnetic-box-with-wine-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-one-stop-packaging-solution-2.webp": {
+  "w": 700,
+  "h": 467,
+  "src": "assets/images/ref/js-one-stop-packaging-solution-2.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/js-one-stop-packaging-solution-2-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-our-team.webp": {
+  "w": 790,
+  "h": 339,
+  "src": "assets/images/ref/js-our-team.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 206,
+    "webp": "assets/images/resp/js-our-team-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-packaging-design.webp": {
+  "w": 600,
+  "h": 400,
+  "src": "assets/images/ref/js-packaging-design.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/js-packaging-design-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-packaging-printing.webp": {
+  "w": 600,
+  "h": 400,
+  "src": "assets/images/ref/js-packaging-printing.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/js-packaging-printing-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-paper-bag.webp": {
+  "w": 1062,
+  "h": 501,
+  "src": "assets/images/ref/js-paper-bag.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 377,
+    "webp": "assets/images/resp/js-paper-bag-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 226,
+    "webp": "assets/images/resp/js-paper-bag-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-pvc-window-gift-box.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-pvc-window-gift-box.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-pvc-window-gift-box-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-sample-or-bulk-order.webp": {
+  "w": 700,
+  "h": 500,
+  "src": "assets/images/ref/js-sample-or-bulk-order.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 343,
+    "webp": "assets/images/resp/js-sample-or-bulk-order-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-shipping-inpection.webp": {
+  "w": 700,
+  "h": 500,
+  "src": "assets/images/ref/js-shipping-inpection.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 343,
+    "webp": "assets/images/resp/js-shipping-inpection-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-single-sides-printing-mailer-box.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-single-sides-printing-mailer-box.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-single-sides-printing-mailer-box-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-sliding-box-with-underwear.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-sliding-box-with-underwear.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-sliding-box-with-underwear-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-suprise-gift-box-with-wine.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-suprise-gift-box-with-wine.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-suprise-gift-box-with-wine-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-surface-finished.webp": {
+  "w": 700,
+  "h": 500,
+  "src": "assets/images/ref/js-surface-finished.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 343,
+    "webp": "assets/images/resp/js-surface-finished-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-tear-mailer-box.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-tear-mailer-box.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-tear-mailer-box-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/ref/js-wholesale-gift-box-with-eva.webp": {
+  "w": 800,
+  "h": 800,
+  "src": "assets/images/ref/js-wholesale-gift-box-with-eva.webp",
+  "variants": [
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-wholesale-gift-box-with-eva-480w.webp",
+    "avif": null
+   }
+  ]
  }
 }
