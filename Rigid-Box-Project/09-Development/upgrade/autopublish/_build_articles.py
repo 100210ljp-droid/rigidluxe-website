@@ -176,7 +176,8 @@ def main(batch_path):
         # Here we only write the article fragment to a temp json so publish step can wrap it.
         out.append({"meta": {k: a.get(k) for k in (
             "id", "slug", "cluster", "keyword", "title", "h1", "meta_desc", "summary",
-            "read_time", "hero_image", "hero_alt", "hero_caption", "date", "links", "related")},
+            "read_time", "hero_image", "hero_alt", "hero_caption", "links", "related",
+            "primary_link", "volume", "kd")},
             "body": body, "faqs": a.get("faqs", []), "cta_title": a.get("cta_title", ""),
             "cta_copy": a.get("cta_copy", "")})
         meta[slug] = {
@@ -187,6 +188,9 @@ def main(batch_path):
             "hero_image": a.get("hero_image", ""), "hero_alt": a.get("hero_alt", ""),
             "hero_caption": a.get("hero_caption", ""), "date": date,
             "related": a.get("related", []),
+            "primary_link": a.get("primary_link", ""),
+            "volume": a.get("volume"), "kd": a.get("kd"),
+            "links": a.get("links", []),
         }
     META.write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     frag_path = ROOT / "upgrade" / "_auto_fragments.json"

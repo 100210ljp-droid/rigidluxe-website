@@ -1,0 +1,1884 @@
+{
+ "site": "https://rigidluxe.com",
+ "plan_id": "rigidluxe-us-24-phase1",
+ "plan_name": "RigidLuxe 美国关键词文章发布（第一阶段 24 篇）",
+ "version": 2,
+ "created_at": "2026-12-25",
+ "replaces": "upgrade/autopublish/rigidluxe-40day-plan.json",
+ "status": "active",
+ "data_source": "Semrush Keyword Overview -> Bulk Analysis, US database, 2026-12-25",
+ "filters": {
+  "min_monthly_volume": 100,
+  "max_kd": 20,
+  "require_complete_data": true
+ },
+ "per_day": 3,
+ "total_days": 8,
+ "total_target": 24,
+ "start_date_beijing": "2026-12-26",
+ "run_time_beijing": "09:00",
+ "pause_after_completion": true,
+ "summary": {
+  "appendix_keywords": 200,
+  "qualified": 48,
+  "main_articles": 24,
+  "substitutes": 4,
+  "retained_for_pages_or_merges": 20,
+  "counts": {
+   "未返回": 78,
+   "量不足": 55,
+   "达标": 48,
+   "KD 高": 19
+  }
+ },
+ "link_codes": {
+  "A": "/embossing-debossing.html",
+  "B": "/inserts.html",
+  "C": "/collapsible-rigid-boxes.html",
+  "D": "/materials-and-finishes.html",
+  "E": "/shoes-packaging.html",
+  "F": "/custom-printing.html",
+  "G": "/perfume-packaging.html",
+  "H": "/rigid-boxes.html",
+  "I": "/hot-foil-stamping.html",
+  "J": "/hats-packaging.html",
+  "K": "/jewelry-packaging.html",
+  "L": "/magnetic-closure-rigid-boxes.html"
+ },
+ "items": [
+  {
+   "day": 1,
+   "seq": 1,
+   "id": "061",
+   "keyword": "embossing vs debossing",
+   "volume": 590,
+   "kd": 17,
+   "title": "Embossing vs Debossing: Which Fits Your Logo?",
+   "idea": "用同一标志对比凹凸、纸张背印和观看角度。",
+   "link_code": "A",
+   "primary_link": "/embossing-debossing.html",
+   "slug": "embossing-vs-debossing-logo.html",
+   "related_links": [
+    "/embossing-debossing.html",
+    "/hot-foil-stamping.html"
+   ],
+   "h1": "Embossing vs Debossing: Which Fits Your Logo?",
+   "meta_title": "Embossing vs Debossing: Which Fits Your Logo? | RigidLuxe",
+   "idea_en": "Compare embossed vs debossed versions of the same logo, checking the back of the paper and the viewing angle."
+  },
+  {
+   "day": 1,
+   "seq": 2,
+   "id": "189",
+   "keyword": "jewelry box inserts",
+   "volume": 590,
+   "kd": 2,
+   "title": "Jewelry Box Inserts: Slots for Rings, Studs and Chains",
+   "idea": "列出戒槽、耳钉孔与项链固定点的试装检查表。",
+   "link_code": "B",
+   "primary_link": "/inserts.html",
+   "slug": "jewelry-box-inserts-slots.html",
+   "related_links": [
+    "/jewelry-packaging.html",
+    "/inserts.html"
+   ],
+   "h1": "Jewelry Box Inserts: Slots for Rings, Studs and Chains",
+   "meta_title": "Jewelry Box Inserts: Slots for Rings, Studs and | RigidLuxe",
+   "idea_en": "Give a fit-test checklist for ring slots, stud holes and necklace fixing points."
+  },
+  {
+   "day": 1,
+   "seq": 3,
+   "id": "021",
+   "keyword": "collapsible rigid boxes",
+   "volume": 210,
+   "kd": 19,
+   "title": "Collapsible Rigid Boxes: When Does Flat Packing Pay Off?",
+   "idea": "对比成型与平铺装箱体积，计入组装工时。",
+   "link_code": "C",
+   "primary_link": "/collapsible-rigid-boxes.html",
+   "slug": "collapsible-rigid-boxes-flat-packing.html",
+   "related_links": [
+    "/collapsible-rigid-boxes.html",
+    "/rigid-boxes.html"
+   ],
+   "h1": "Collapsible Rigid Boxes: When Does Flat Packing Pay Off?",
+   "meta_title": "Collapsible Rigid Boxes: When Does Flat Packing | RigidLuxe",
+   "idea_en": "Compare assembled vs flat-packed carton volume, including assembly labor time."
+  },
+  {
+   "day": 2,
+   "seq": 4,
+   "id": "154",
+   "keyword": "greyboard",
+   "volume": 320,
+   "kd": 4,
+   "title": "Greyboard for Rigid Boxes: How to Specify It",
+   "idea": "区分克重、实测厚度和挺度，附询价规格示例。",
+   "link_code": "D",
+   "primary_link": "/materials-and-finishes.html",
+   "slug": "greyboard-for-rigid-boxes-specify.html",
+   "related_links": [
+    "/materials-and-finishes.html",
+    "/rigid-boxes.html"
+   ],
+   "h1": "Greyboard for Rigid Boxes: How to Specify It",
+   "meta_title": "Greyboard for Rigid Boxes: How to Specify It | RigidLuxe",
+   "idea_en": "Separate grammage, measured thickness and stiffness; include a sample RFQ spec."
+  },
+  {
+   "day": 2,
+   "seq": 5,
+   "id": "089",
+   "keyword": "shoe box dimensions",
+   "volume": 1600,
+   "kd": 10,
+   "title": "Shoe Box Dimensions: Fit Charts for Footwear Brands",
+   "idea": "按鞋型、摆放方向和衬纸量实测，区分内外径。",
+   "link_code": "E",
+   "primary_link": "/shoes-packaging.html",
+   "slug": "shoe-box-dimensions-fit-chart.html",
+   "related_links": [
+    "/shoes-packaging.html",
+    "/top-10-shoe-box-manufacturers.html"
+   ],
+   "h1": "Shoe Box Dimensions: Fit Charts for Footwear Brands",
+   "meta_title": "Shoe Box Dimensions: Fit Charts for Footwear | RigidLuxe",
+   "idea_en": "Measure by shoe type, placement orientation and tissue allowance; separate inside from outside dimensions."
+  },
+  {
+   "day": 2,
+   "seq": 6,
+   "id": "115",
+   "keyword": "custom gift boxes with logo",
+   "volume": 480,
+   "kd": 18,
+   "title": "Custom Gift Boxes With Logo: A Sample Approval Guide",
+   "idea": "给出图稿、定位、色样与成品签样清单。",
+   "link_code": "F",
+   "primary_link": "/custom-printing.html",
+   "slug": "custom-gift-boxes-with-logo-sample-approval.html",
+   "related_links": [
+    "/custom-printing.html",
+    "/custom-box-samples.html"
+   ],
+   "h1": "Custom Gift Boxes With Logo: A Sample Approval Guide",
+   "meta_title": "Custom Gift Boxes With Logo: A Sample Approval | RigidLuxe",
+   "idea_en": "Give a checklist for artwork, logo position, color proof and finished sample sign-off."
+  },
+  {
+   "day": 3,
+   "seq": 7,
+   "id": "174",
+   "keyword": "spot uv",
+   "volume": 480,
+   "kd": 8,
+   "title": "Spot UV on Gift Boxes: How to Prepare the Artwork",
+   "idea": "示意光油图层、套准风险和细线打样。",
+   "link_code": "F",
+   "primary_link": "/custom-printing.html",
+   "slug": "spot-uv-gift-box-artwork.html",
+   "related_links": [
+    "/custom-printing.html",
+    "/embossing-debossing.html"
+   ],
+   "h1": "Spot UV on Gift Boxes: How to Prepare the Artwork",
+   "meta_title": "Spot UV on Gift Boxes: How to Prepare the | RigidLuxe",
+   "idea_en": "Show the spot-UV artwork layer, registration risk and fine-line proofing."
+  },
+  {
+   "day": 3,
+   "seq": 8,
+   "id": "192",
+   "keyword": "perfume bottle sizes",
+   "volume": 390,
+   "kd": 5,
+   "title": "Perfume Bottle Sizes: How to Measure for a Fitted Box",
+   "idea": "容量不能确定尺寸，分别测泵头、瓶盖和瓶肩。",
+   "link_code": "G",
+   "primary_link": "/perfume-packaging.html",
+   "slug": "perfume-bottle-sizes-box-measure.html",
+   "related_links": [
+    "/perfume-packaging.html",
+    "/inserts.html"
+   ],
+   "h1": "Perfume Bottle Sizes: How to Measure for a Fitted Box",
+   "meta_title": "Perfume Bottle Sizes: How to Measure for a | RigidLuxe",
+   "idea_en": "Capacity does not set box size; measure the pump head, cap and shoulder separately."
+  },
+  {
+   "day": 3,
+   "seq": 9,
+   "id": "118",
+   "keyword": "rigid box manufacturers",
+   "volume": 170,
+   "kd": 18,
+   "title": "Rigid Box Manufacturers: How to Compare Three Quotes",
+   "idea": "统一数量、材料、内托、模具及运费口径。",
+   "link_code": "H",
+   "primary_link": "/rigid-boxes.html",
+   "slug": "rigid-box-manufacturers-compare-quotes.html",
+   "related_links": [
+    "/rigid-boxes.html",
+    "/rigid-box-cost-pricing.html"
+   ],
+   "h1": "Rigid Box Manufacturers: How to Compare Three Quotes",
+   "meta_title": "Rigid Box Manufacturers: How to Compare Three | RigidLuxe",
+   "idea_en": "Normalize quantity, materials, insert, tooling and freight terms before comparing quotes."
+  },
+  {
+   "day": 4,
+   "seq": 10,
+   "id": "066",
+   "keyword": "blind embossing",
+   "volume": 720,
+   "kd": 15,
+   "title": "Blind Embossing: How to Proof a Raised Logo",
+   "idea": "讨论凸起高度、背面痕迹和纤维开裂。",
+   "link_code": "A",
+   "primary_link": "/embossing-debossing.html",
+   "slug": "blind-embossing-proof-raised-logo.html",
+   "related_links": [
+    "/embossing-debossing.html",
+    "/materials-and-finishes.html"
+   ],
+   "h1": "Blind Embossing: How to Proof a Raised Logo",
+   "meta_title": "Blind Embossing: How to Proof a Raised Logo | RigidLuxe",
+   "idea_en": "Discuss relief height, bruising on the back and fibre cracking."
+  },
+  {
+   "day": 4,
+   "seq": 11,
+   "id": "186",
+   "keyword": "types of packaging foam",
+   "volume": 170,
+   "kd": 0,
+   "title": "Types of Packaging Foam for Luxury Gift Sets",
+   "idea": "结合重量、接触面和取放体验制作选型表。",
+   "link_code": "B",
+   "primary_link": "/inserts.html",
+   "slug": "types-of-packaging-foam-gift-sets.html",
+   "related_links": [
+    "/inserts.html",
+    "/foam-versus-paper-inserts.html"
+   ],
+   "h1": "Types of Packaging Foam for Luxury Gift Sets",
+   "meta_title": "Types of Packaging Foam for Luxury Gift Sets | RigidLuxe",
+   "idea_en": "Build a selection table from weight, contact area and lift-out experience."
+  },
+  {
+   "day": 4,
+   "seq": 12,
+   "id": "151",
+   "keyword": "minimalist packaging",
+   "volume": 110,
+   "kd": 0,
+   "title": "Minimalist Packaging: Where to Spend on a Simple Box",
+   "idea": "比较纸纹、留白和单一工艺的打样优先级。",
+   "link_code": "D",
+   "primary_link": "/materials-and-finishes.html",
+   "slug": "minimalist-packaging-simple-box.html",
+   "related_links": [
+    "/materials-and-finishes.html",
+    "/luxury-gift-packaging.html"
+   ],
+   "h1": "Minimalist Packaging: Where to Spend on a Simple Box",
+   "meta_title": "Minimalist Packaging: Where to Spend on a | RigidLuxe",
+   "idea_en": "Compare paper texture, white space and one finishing step; set proofing priorities."
+  },
+  {
+   "day": 5,
+   "seq": 13,
+   "id": "164",
+   "keyword": "foil stamping",
+   "volume": 1600,
+   "kd": 9,
+   "title": "Foil Stamping: How to Check Coverage on Textured Paper",
+   "idea": "用不同纹理试烫，记录漏底、边缘与附着情况。",
+   "link_code": "I",
+   "primary_link": "/hot-foil-stamping.html",
+   "slug": "foil-stamping-textured-paper-coverage.html",
+   "related_links": [
+    "/hot-foil-stamping.html",
+    "/custom-printing.html"
+   ],
+   "h1": "Foil Stamping: How to Check Coverage on Textured Paper",
+   "meta_title": "Foil Stamping: How to Check Coverage on | RigidLuxe",
+   "idea_en": "Test foil on different textures; record pinholes, edge sharpness and adhesion."
+  },
+  {
+   "day": 5,
+   "seq": 14,
+   "id": "196",
+   "keyword": "hat boxes",
+   "volume": 2900,
+   "kd": 14,
+   "title": "Hat Boxes: How to Fit the Crown and Protect the Brim",
+   "idea": "标出帽冠净空、帽檐通道和支撑位置。",
+   "link_code": "J",
+   "primary_link": "/hats-packaging.html",
+   "slug": "hat-boxes-crown-brim-fit.html",
+   "related_links": [
+    "/hats-packaging.html",
+    "/rigid-boxes.html"
+   ],
+   "h1": "Hat Boxes: How to Fit the Crown and Protect the Brim",
+   "meta_title": "Hat Boxes: How to Fit the Crown and Protect the | RigidLuxe",
+   "idea_en": "Mark crown clearance, brim channel and support positions."
+  },
+  {
+   "day": 5,
+   "seq": 15,
+   "id": "159",
+   "keyword": "paper thickness chart",
+   "volume": 480,
+   "kd": 19,
+   "title": "Paper Thickness Chart: Reading GSM, Caliper and Points",
+   "idea": "给换算示例，避免将克重与厚度固定对应。",
+   "link_code": "D",
+   "primary_link": "/materials-and-finishes.html",
+   "slug": "paper-thickness-chart-gsm-caliper.html",
+   "related_links": [
+    "/materials-and-finishes.html",
+    "/rigid-boxes.html"
+   ],
+   "h1": "Paper Thickness Chart: Reading GSM, Caliper and Points",
+   "meta_title": "Paper Thickness Chart: Reading GSM, Caliper and | RigidLuxe",
+   "idea_en": "Give conversion examples; do not force a fixed gsm-to-thickness mapping."
+  },
+  {
+   "day": 6,
+   "seq": 16,
+   "id": "067",
+   "keyword": "blind debossing",
+   "volume": 260,
+   "kd": 6,
+   "title": "Blind Debossing: How to Keep Fine Lettering Clear",
+   "idea": "聚焦压凹字腔、字距和包面纸压痕验收。",
+   "link_code": "A",
+   "primary_link": "/embossing-debossing.html",
+   "slug": "blind-debossing-fine-lettering.html",
+   "related_links": [
+    "/embossing-debossing.html",
+    "/materials-and-finishes.html"
+   ],
+   "h1": "Blind Debossing: How to Keep Fine Lettering Clear",
+   "meta_title": "Blind Debossing: How to Keep Fine Lettering | RigidLuxe",
+   "idea_en": "Focus on the deboss cavity, letter spacing and acceptance of the wrap-paper score line."
+  },
+  {
+   "day": 6,
+   "seq": 17,
+   "id": "193",
+   "keyword": "jewelry packaging ideas",
+   "volume": 140,
+   "kd": 3,
+   "title": "Jewelry Packaging Ideas for Coordinated Collections",
+   "idea": "用一套外盒搭配不同内托，比较库存与陈列。",
+   "link_code": "K",
+   "primary_link": "/jewelry-packaging.html",
+   "slug": "jewelry-packaging-ideas-coordinated-collections.html",
+   "related_links": [
+    "/jewelry-packaging.html",
+    "/inserts.html"
+   ],
+   "h1": "Jewelry Packaging Ideas for Coordinated Collections",
+   "meta_title": "Jewelry Packaging Ideas for Coordinated | RigidLuxe",
+   "idea_en": "Use one outer box with different inserts; compare inventory and shelf display."
+  },
+  {
+   "day": 6,
+   "seq": 18,
+   "id": "132",
+   "keyword": "custom magnetic boxes",
+   "volume": 210,
+   "kd": 14,
+   "title": "Custom Magnetic Boxes: Closure Checks Before Production",
+   "idea": "展示装入产品后的开合、回弹及错位测试。",
+   "link_code": "L",
+   "primary_link": "/magnetic-closure-rigid-boxes.html",
+   "slug": "custom-magnetic-boxes-closure-checks.html",
+   "related_links": [
+    "/magnetic-closure-rigid-boxes.html",
+    "/rigid-boxes.html"
+   ],
+   "h1": "Custom Magnetic Boxes: Closure Checks Before Production",
+   "meta_title": "Custom Magnetic Boxes: Closure Checks Before | RigidLuxe",
+   "idea_en": "Show lid lift, rebound and misalignment tests with the product loaded."
+  },
+  {
+   "day": 7,
+   "seq": 19,
+   "id": "171",
+   "keyword": "soft touch lamination",
+   "volume": 140,
+   "kd": 3,
+   "title": "Soft Touch Lamination: A Scuff Test for Dark Boxes",
+   "idea": "比较摩擦痕、指纹和运输防护，提供验样表。",
+   "link_code": "D",
+   "primary_link": "/materials-and-finishes.html",
+   "slug": "soft-touch-lamination-scuff-test.html",
+   "related_links": [
+    "/materials-and-finishes.html",
+    "/matte-gloss-lamination.html"
+   ],
+   "h1": "Soft Touch Lamination: A Scuff Test for Dark Boxes",
+   "meta_title": "Soft Touch Lamination: A Scuff Test for Dark | RigidLuxe",
+   "idea_en": "Compare scuff marks, fingerprints and transport protection; provide a proof checklist."
+  },
+  {
+   "day": 7,
+   "seq": 20,
+   "id": "187",
+   "keyword": "what is eva foam",
+   "volume": 4400,
+   "kd": 20,
+   "title": "What Is EVA Foam? A Guide for Box Insert Buyers",
+   "idea": "区分密度、硬度与切槽精度，说明如何试装。",
+   "link_code": "B",
+   "primary_link": "/inserts.html",
+   "slug": "what-is-eva-foam-insert-buyers.html",
+   "related_links": [
+    "/inserts.html",
+    "/foam-versus-paper-inserts.html"
+   ],
+   "h1": "What Is EVA Foam? A Guide for Box Insert Buyers",
+   "meta_title": "What Is EVA Foam? A Guide for Box Insert Buyers | RigidLuxe",
+   "idea_en": "Separate density, hardness and cut accuracy; explain how to test-fit."
+  },
+  {
+   "day": 7,
+   "seq": 21,
+   "id": "100",
+   "keyword": "high end packaging",
+   "volume": 260,
+   "kd": 8,
+   "title": "High End Packaging: Design a Better Unboxing Sequence",
+   "idea": "拆解开盖、取物和复位，说明检查方法。",
+   "link_code": "H",
+   "primary_link": "/rigid-boxes.html",
+   "slug": "high-end-packaging-unboxing-sequence.html",
+   "related_links": [
+    "/rigid-boxes.html",
+    "/luxury-gift-packaging.html"
+   ],
+   "h1": "High End Packaging: Design a Better Unboxing Sequence",
+   "meta_title": "High End Packaging: Design a Better Unboxing | RigidLuxe",
+   "idea_en": "Break down lid open, product lift and return; explain how to check each step."
+  },
+  {
+   "day": 8,
+   "seq": 22,
+   "id": "172",
+   "keyword": "matte lamination",
+   "volume": 320,
+   "kd": 5,
+   "title": "Matte Lamination vs Gloss: How to Compare Printed Proofs",
+   "idea": "用同版图稿比较反光、深色细节和色差。",
+   "link_code": "D",
+   "primary_link": "/materials-and-finishes.html",
+   "slug": "matte-lamination-vs-gloss-proofs.html",
+   "related_links": [
+    "/materials-and-finishes.html",
+    "/matte-gloss-lamination.html"
+   ],
+   "h1": "Matte Lamination vs Gloss: How to Compare Printed Proofs",
+   "meta_title": "Matte Lamination vs Gloss: How to Compare | RigidLuxe",
+   "idea_en": "Compare reflection, dark-area detail and color shift with the same printed artwork."
+  },
+  {
+   "day": 8,
+   "seq": 23,
+   "id": "145",
+   "keyword": "box styles",
+   "volume": 170,
+   "kd": 13,
+   "title": "Box Styles: Match the Opening to the Product",
+   "idea": "按重量、取物方向和展示角度比较四种盒型。",
+   "link_code": "H",
+   "primary_link": "/rigid-boxes.html",
+   "slug": "box-styles-match-opening-product.html",
+   "related_links": [
+    "/rigid-boxes.html",
+    "/drawer-rigid-boxes.html"
+   ],
+   "h1": "Box Styles: Match the Opening to the Product",
+   "meta_title": "Box Styles: Match the Opening to the Product | RigidLuxe",
+   "idea_en": "Compare four box styles by weight, lift-out direction and display angle."
+  },
+  {
+   "day": 8,
+   "seq": 24,
+   "id": "179",
+   "keyword": "custom foam inserts",
+   "volume": 880,
+   "kd": 18,
+   "title": "Custom Foam Inserts: From Product Drawing to Fit Sample",
+   "idea": "列出图纸、开槽、手指位和样品验收要求。",
+   "link_code": "B",
+   "primary_link": "/inserts.html",
+   "slug": "custom-foam-inserts-drawing-fit-sample.html",
+   "related_links": [
+    "/inserts.html",
+    "/custom-box-samples.html"
+   ],
+   "h1": "Custom Foam Inserts: From Product Drawing to Fit Sample",
+   "meta_title": "Custom Foam Inserts: From Product Drawing to | RigidLuxe",
+   "idea_en": "List drawing, slot-cut, finger access and sample acceptance requirements."
+  }
+ ],
+ "substitutes": [
+  {
+   "keyword": "chipboard vs cardboard",
+   "volume": 170,
+   "kd": 0,
+   "angle": "灰板与瓦楞纸板的切面和用途",
+   "angle_en": "Cut-edge and use comparison: greyboard vs corrugated board"
+  },
+  {
+   "keyword": "specialty paper",
+   "volume": 720,
+   "kd": 18,
+   "angle": "特种纸裱盒前的折边试验",
+   "angle_en": "Fold test for specialty paper before wrapping a box"
+  },
+  {
+   "keyword": "how to measure a box",
+   "volume": 2400,
+   "kd": 9,
+   "angle": "定制硬盒内外尺寸与内托净空",
+   "angle_en": "Inside vs outside dimensions and insert clearance for rigid boxes"
+  },
+  {
+   "keyword": "custom box inserts",
+   "volume": 320,
+   "kd": 12,
+   "angle": "纸托、吸塑与泡棉的成本比较",
+   "angle_en": "Cost comparison: paper, molded pulp and foam inserts"
+  }
+ ],
+ "retained_keywords": [
+  {
+   "keyword": "rigid boxes",
+   "volume": 1300,
+   "kd": 17,
+   "use": "已有硬盒入门指南"
+  },
+  {
+   "keyword": "rigid gift boxes",
+   "volume": 390,
+   "kd": 10,
+   "use": "礼品硬盒产品页"
+  },
+  {
+   "keyword": "luxury gift boxes",
+   "volume": 720,
+   "kd": 20,
+   "use": "礼品盒产品页"
+  },
+  {
+   "keyword": "magnetic closure boxes",
+   "volume": 260,
+   "kd": 6,
+   "use": "磁吸盒产品页"
+  },
+  {
+   "keyword": "magnetic boxes",
+   "volume": 720,
+   "kd": 6,
+   "use": "磁吸盒产品页"
+  },
+  {
+   "keyword": "collapsible gift boxes",
+   "volume": 390,
+   "kd": 13,
+   "use": "并入 021 折叠盒"
+  },
+  {
+   "keyword": "luxury packaging",
+   "volume": 880,
+   "kd": 15,
+   "use": "高端礼品包装产品页"
+  },
+  {
+   "keyword": "luxury product packaging",
+   "volume": 170,
+   "kd": 18,
+   "use": "并入 100 开箱体验"
+  },
+  {
+   "keyword": "paperboard vs cardboard",
+   "volume": 260,
+   "kd": 4,
+   "use": "与 157 材料对比去重"
+  },
+  {
+   "keyword": "hot foil stamping",
+   "volume": 480,
+   "kd": 13,
+   "use": "并入 164 烫印"
+  },
+  {
+   "keyword": "embossed vs debossed",
+   "volume": 2400,
+   "kd": 16,
+   "use": "并入 061 工艺对比"
+  },
+  {
+   "keyword": "what is embossing",
+   "volume": 880,
+   "kd": 17,
+   "use": "并入 061 凸印定义"
+  },
+  {
+   "keyword": "what is debossing",
+   "volume": 590,
+   "kd": 18,
+   "use": "并入 061 压凹定义"
+  },
+  {
+   "keyword": "gloss lamination",
+   "volume": 140,
+   "kd": 5,
+   "use": "并入 172 覆膜对比"
+  },
+  {
+   "keyword": "spot uv printing",
+   "volume": 260,
+   "kd": 5,
+   "use": "并入 174 局部光油"
+  },
+  {
+   "keyword": "box inserts",
+   "volume": 260,
+   "kd": 16,
+   "use": "内托产品页"
+  },
+  {
+   "keyword": "foam inserts for boxes",
+   "volume": 260,
+   "kd": 15,
+   "use": "并入 179 定制泡棉"
+  },
+  {
+   "keyword": "perfume packaging",
+   "volume": 390,
+   "kd": 5,
+   "use": "香水行业页"
+  },
+  {
+   "keyword": "perfume boxes",
+   "volume": 720,
+   "kd": 15,
+   "use": "香水行业页"
+  },
+  {
+   "keyword": "shoe box size",
+   "volume": 1000,
+   "kd": 3,
+   "use": "并入 089 鞋盒尺寸"
+  }
+ ],
+ "appendix": {
+  "001": {
+   "keyword": "rigid boxes vs folding cartons",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "002": {
+   "keyword": "rigid boxes vs corrugated boxes",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "003": {
+   "keyword": "what are rigid boxes made of",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "004": {
+   "keyword": "why are rigid boxes so expensive",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "005": {
+   "keyword": "how are rigid boxes made",
+   "volume_raw": "0",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "006": {
+   "keyword": "are rigid boxes recyclable",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "007": {
+   "keyword": "rigid box strength",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "008": {
+   "keyword": "types of rigid boxes",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "009": {
+   "keyword": "rigid boxes vs paperboard boxes",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "010": {
+   "keyword": "how to choose a rigid box",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "011": {
+   "keyword": "how do magnetic boxes work",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "012": {
+   "keyword": "magnets for gift boxes",
+   "volume_raw": "0",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "013": {
+   "keyword": "are magnetic boxes recyclable",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "014": {
+   "keyword": "magnetic boxes vs gift boxes",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "015": {
+   "keyword": "custom magnetic boxes cost",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "016": {
+   "keyword": "magnetic box thickness",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "017": {
+   "keyword": "magnetic gift boxes with logo",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "018": {
+   "keyword": "magnetic box not closing",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "019": {
+   "keyword": "magnetic gift boxes with ribbon",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "020": {
+   "keyword": "magnetic boxes for clothing",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "021": {
+   "keyword": "collapsible rigid boxes",
+   "volume_raw": "210",
+   "kd_raw": "19",
+   "verdict": "达标"
+  },
+  "022": {
+   "keyword": "foldable vs rigid boxes",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "023": {
+   "keyword": "foldable gift boxes shipping costs",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "024": {
+   "keyword": "collapsible box strength",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "025": {
+   "keyword": "how to assemble a magnetic gift box",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "026": {
+   "keyword": "adhesive for foldable gift boxes",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "027": {
+   "keyword": "collapsible gift boxes cost",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "028": {
+   "keyword": "reusable magnetic gift boxes",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "029": {
+   "keyword": "foldable clothing boxes",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "030": {
+   "keyword": "foldable boxes per container",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "031": {
+   "keyword": "magnetic vs two piece boxes",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "032": {
+   "keyword": "drawer boxes vs magnetic boxes",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "033": {
+   "keyword": "shoulder neck vs two piece boxes",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "034": {
+   "keyword": "book style vs magnetic boxes",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "035": {
+   "keyword": "drawer boxes vs lift off lid boxes",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "036": {
+   "keyword": "hinged lid vs removable lid",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "037": {
+   "keyword": "round vs square gift boxes",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "038": {
+   "keyword": "cheapest rigid box style",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "039": {
+   "keyword": "best luxury packaging boxes",
+   "volume_raw": "0",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "040": {
+   "keyword": "unboxing experience",
+   "volume_raw": "320",
+   "kd_raw": "27",
+   "verdict": "KD 高"
+  },
+  "041": {
+   "keyword": "custom rigid boxes cost",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "042": {
+   "keyword": "luxury gift boxes cost",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "043": {
+   "keyword": "500 custom gift boxes",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "044": {
+   "keyword": "1000 custom rigid boxes",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "045": {
+   "keyword": "foil stamping cost",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "046": {
+   "keyword": "embossing cost",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "047": {
+   "keyword": "custom foam inserts cost",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "048": {
+   "keyword": "packaging sample cost",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "049": {
+   "keyword": "how to reduce packaging costs",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "050": {
+   "keyword": "luxury packaging china",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "051": {
+   "keyword": "what is greyboard",
+   "volume_raw": "90",
+   "kd_raw": "2",
+   "verdict": "量不足"
+  },
+  "052": {
+   "keyword": "rigid box thickness",
+   "volume_raw": "0",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "053": {
+   "keyword": "1000 gsm vs 1200 gsm greyboard",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "054": {
+   "keyword": "1200 gsm vs 1500 gsm greyboard",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "055": {
+   "keyword": "1.5mm vs 2mm greyboard",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "056": {
+   "keyword": "rigid box wrapping paper",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "057": {
+   "keyword": "art paper vs specialty paper",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "058": {
+   "keyword": "black cardstock vs black printed paper",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "059": {
+   "keyword": "best paper for gift boxes",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "060": {
+   "keyword": "greyboard thickness",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "061": {
+   "keyword": "embossing vs debossing",
+   "volume_raw": "590",
+   "kd_raw": "17",
+   "verdict": "达标"
+  },
+  "062": {
+   "keyword": "gold foil vs gold ink",
+   "volume_raw": "0",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "063": {
+   "keyword": "matte vs gloss lamination",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "064": {
+   "keyword": "soft touch vs matte lamination",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "065": {
+   "keyword": "spot uv vs foil stamping",
+   "volume_raw": "0",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "066": {
+   "keyword": "blind embossing",
+   "volume_raw": "720",
+   "kd_raw": "15",
+   "verdict": "达标"
+  },
+  "067": {
+   "keyword": "blind debossing",
+   "volume_raw": "260",
+   "kd_raw": "6",
+   "verdict": "达标"
+  },
+  "068": {
+   "keyword": "foil stamping on textured paper",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "069": {
+   "keyword": "white printing on black paper",
+   "volume_raw": "10",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "070": {
+   "keyword": "luxury packaging printing methods",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "071": {
+   "keyword": "eva foam vs pe foam",
+   "volume_raw": "30",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "072": {
+   "keyword": "eva foam vs xpe foam",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "073": {
+   "keyword": "foam inserts vs cardboard inserts",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "074": {
+   "keyword": "velvet vs satin inserts",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "075": {
+   "keyword": "packaging foam density",
+   "volume_raw": "0",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "076": {
+   "keyword": "foam insert thickness",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "077": {
+   "keyword": "how to measure for foam inserts",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "078": {
+   "keyword": "custom box insert design",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "079": {
+   "keyword": "perfume box inserts",
+   "volume_raw": "0",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "080": {
+   "keyword": "eco friendly packaging inserts",
+   "volume_raw": "0",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "081": {
+   "keyword": "50ml perfume box dimensions",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "082": {
+   "keyword": "100ml perfume box dimensions",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "083": {
+   "keyword": "jewelry box sizes",
+   "volume_raw": "50",
+   "kd_raw": "23",
+   "verdict": "量不足"
+  },
+  "084": {
+   "keyword": "necklace box dimensions",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "085": {
+   "keyword": "watch box dimensions",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "086": {
+   "keyword": "gift box size for hoodie",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "087": {
+   "keyword": "t shirt gift box size",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "088": {
+   "keyword": "baseball cap box dimensions",
+   "volume_raw": "0",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "089": {
+   "keyword": "shoe box dimensions",
+   "volume_raw": "1,600",
+   "kd_raw": "10",
+   "verdict": "达标"
+  },
+  "090": {
+   "keyword": "wine bottle gift box dimensions",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "091": {
+   "keyword": "what makes packaging luxurious",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "092": {
+   "keyword": "how to make packaging look expensive",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "093": {
+   "keyword": "luxury packaging colors",
+   "volume_raw": "0",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "094": {
+   "keyword": "black luxury packaging",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "095": {
+   "keyword": "minimalist vs luxury packaging",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "096": {
+   "keyword": "luxury unboxing experience",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "097": {
+   "keyword": "how to design luxury packaging",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "098": {
+   "keyword": "luxury packaging materials",
+   "volume_raw": "30",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "099": {
+   "keyword": "luxury packaging on a budget",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "100": {
+   "keyword": "high end packaging",
+   "volume_raw": "260",
+   "kd_raw": "8",
+   "verdict": "达标"
+  },
+  "101": {
+   "keyword": "rigid box warping",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "102": {
+   "keyword": "rigid box air bubbles",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "103": {
+   "keyword": "black box scratches",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "104": {
+   "keyword": "white edges on black boxes",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "105": {
+   "keyword": "foil stamping peeling",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "106": {
+   "keyword": "paper cracking when folding",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "107": {
+   "keyword": "rigid box lid too tight",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "108": {
+   "keyword": "magnetic box popping open",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "109": {
+   "keyword": "shipping luxury gift boxes",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "110": {
+   "keyword": "rigid box quality control",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "111": {
+   "keyword": "rigid box manufacturer china",
+   "volume_raw": "0",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "112": {
+   "keyword": "import gift boxes from china",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "113": {
+   "keyword": "custom rigid boxes moq",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "114": {
+   "keyword": "rigid box production time",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "115": {
+   "keyword": "custom gift boxes with logo",
+   "volume_raw": "480",
+   "kd_raw": "18",
+   "verdict": "达标"
+  },
+  "116": {
+   "keyword": "packaging artwork requirements",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "117": {
+   "keyword": "packaging quotation",
+   "volume_raw": "30",
+   "kd_raw": "0",
+   "verdict": "量不足"
+  },
+  "118": {
+   "keyword": "rigid box manufacturers",
+   "volume_raw": "170",
+   "kd_raw": "18",
+   "verdict": "达标"
+  },
+  "119": {
+   "keyword": "packaging sample approval",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "120": {
+   "keyword": "rigid box shipping cost",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "121": {
+   "keyword": "rigid boxes",
+   "volume_raw": "1,300",
+   "kd_raw": "17",
+   "verdict": "达标"
+  },
+  "122": {
+   "keyword": "rigid box packaging",
+   "volume_raw": "260",
+   "kd_raw": "40",
+   "verdict": "KD 高"
+  },
+  "123": {
+   "keyword": "what is a rigid box",
+   "volume_raw": "40",
+   "kd_raw": "5",
+   "verdict": "量不足"
+  },
+  "124": {
+   "keyword": "rigid vs folding cartons",
+   "volume_raw": "—",
+   "kd_raw": "—",
+   "verdict": "未返回"
+  },
+  "125": {
+   "keyword": "folding carton vs rigid box",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "126": {
+   "keyword": "rigid gift boxes",
+   "volume_raw": "390",
+   "kd_raw": "10",
+   "verdict": "达标"
+  },
+  "127": {
+   "keyword": "custom rigid boxes",
+   "volume_raw": "1,600",
+   "kd_raw": "28",
+   "verdict": "KD 高"
+  },
+  "128": {
+   "keyword": "luxury gift boxes",
+   "volume_raw": "720",
+   "kd_raw": "20",
+   "verdict": "达标"
+  },
+  "129": {
+   "keyword": "magnetic gift boxes",
+   "volume_raw": "1,300",
+   "kd_raw": "27",
+   "verdict": "KD 高"
+  },
+  "130": {
+   "keyword": "magnetic closure boxes",
+   "volume_raw": "260",
+   "kd_raw": "6",
+   "verdict": "达标"
+  },
+  "131": {
+   "keyword": "magnetic boxes",
+   "volume_raw": "720",
+   "kd_raw": "6",
+   "verdict": "达标"
+  },
+  "132": {
+   "keyword": "custom magnetic boxes",
+   "volume_raw": "210",
+   "kd_raw": "14",
+   "verdict": "达标"
+  },
+  "133": {
+   "keyword": "foldable gift boxes",
+   "volume_raw": "260",
+   "kd_raw": "25",
+   "verdict": "KD 高"
+  },
+  "134": {
+   "keyword": "collapsible gift boxes",
+   "volume_raw": "390",
+   "kd_raw": "13",
+   "verdict": "达标"
+  },
+  "135": {
+   "keyword": "foldable magnetic gift boxes",
+   "volume_raw": "0",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "136": {
+   "keyword": "collapsible boxes",
+   "volume_raw": "320",
+   "kd_raw": "29",
+   "verdict": "KD 高"
+  },
+  "137": {
+   "keyword": "two piece boxes",
+   "volume_raw": "50",
+   "kd_raw": "0",
+   "verdict": "量不足"
+  },
+  "138": {
+   "keyword": "two piece rigid boxes",
+   "volume_raw": "70",
+   "kd_raw": "0",
+   "verdict": "量不足"
+  },
+  "139": {
+   "keyword": "drawer gift boxes",
+   "volume_raw": "10",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "140": {
+   "keyword": "slide out boxes",
+   "volume_raw": "10",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "141": {
+   "keyword": "shoulder neck rigid box",
+   "volume_raw": "10",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "142": {
+   "keyword": "book style boxes",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "143": {
+   "keyword": "hinged lid boxes",
+   "volume_raw": "40",
+   "kd_raw": "6",
+   "verdict": "量不足"
+  },
+  "144": {
+   "keyword": "round gift boxes",
+   "volume_raw": "320",
+   "kd_raw": "28",
+   "verdict": "KD 高"
+  },
+  "145": {
+   "keyword": "box styles",
+   "volume_raw": "170",
+   "kd_raw": "13",
+   "verdict": "达标"
+  },
+  "146": {
+   "keyword": "luxury packaging",
+   "volume_raw": "880",
+   "kd_raw": "15",
+   "verdict": "达标"
+  },
+  "147": {
+   "keyword": "luxury packaging design",
+   "volume_raw": "210",
+   "kd_raw": "26",
+   "verdict": "KD 高"
+  },
+  "148": {
+   "keyword": "luxury packaging ideas",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "149": {
+   "keyword": "luxury product packaging",
+   "volume_raw": "170",
+   "kd_raw": "18",
+   "verdict": "达标"
+  },
+  "150": {
+   "keyword": "premium packaging",
+   "volume_raw": "720",
+   "kd_raw": "59",
+   "verdict": "KD 高"
+  },
+  "151": {
+   "keyword": "minimalist packaging",
+   "volume_raw": "110",
+   "kd_raw": "0",
+   "verdict": "达标"
+  },
+  "152": {
+   "keyword": "custom packaging cost",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "153": {
+   "keyword": "packaging design cost",
+   "volume_raw": "90",
+   "kd_raw": "8",
+   "verdict": "量不足"
+  },
+  "154": {
+   "keyword": "greyboard",
+   "volume_raw": "320",
+   "kd_raw": "4",
+   "verdict": "达标"
+  },
+  "155": {
+   "keyword": "gray board",
+   "volume_raw": "110",
+   "kd_raw": "23",
+   "verdict": "KD 高"
+  },
+  "156": {
+   "keyword": "chipboard thickness",
+   "volume_raw": "110",
+   "kd_raw": "24",
+   "verdict": "KD 高"
+  },
+  "157": {
+   "keyword": "chipboard vs cardboard",
+   "volume_raw": "170",
+   "kd_raw": "0",
+   "verdict": "达标"
+  },
+  "158": {
+   "keyword": "paperboard vs cardboard",
+   "volume_raw": "260",
+   "kd_raw": "4",
+   "verdict": "达标"
+  },
+  "159": {
+   "keyword": "paper thickness chart",
+   "volume_raw": "480",
+   "kd_raw": "19",
+   "verdict": "达标"
+  },
+  "160": {
+   "keyword": "gsm to mm",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "161": {
+   "keyword": "what is gsm in paper",
+   "volume_raw": "590",
+   "kd_raw": "21",
+   "verdict": "KD 高"
+  },
+  "162": {
+   "keyword": "specialty paper",
+   "volume_raw": "720",
+   "kd_raw": "18",
+   "verdict": "达标"
+  },
+  "163": {
+   "keyword": "black cardstock",
+   "volume_raw": "1,300",
+   "kd_raw": "27",
+   "verdict": "KD 高"
+  },
+  "164": {
+   "keyword": "foil stamping",
+   "volume_raw": "1,600",
+   "kd_raw": "9",
+   "verdict": "达标"
+  },
+  "165": {
+   "keyword": "hot foil stamping",
+   "volume_raw": "480",
+   "kd_raw": "13",
+   "verdict": "达标"
+  },
+  "166": {
+   "keyword": "gold foil printing",
+   "volume_raw": "590",
+   "kd_raw": "28",
+   "verdict": "KD 高"
+  },
+  "167": {
+   "keyword": "embossed vs debossed",
+   "volume_raw": "2,400",
+   "kd_raw": "16",
+   "verdict": "达标"
+  },
+  "168": {
+   "keyword": "debossing",
+   "volume_raw": "1,600",
+   "kd_raw": "23",
+   "verdict": "KD 高"
+  },
+  "169": {
+   "keyword": "what is embossing",
+   "volume_raw": "880",
+   "kd_raw": "17",
+   "verdict": "达标"
+  },
+  "170": {
+   "keyword": "what is debossing",
+   "volume_raw": "590",
+   "kd_raw": "18",
+   "verdict": "达标"
+  },
+  "171": {
+   "keyword": "soft touch lamination",
+   "volume_raw": "140",
+   "kd_raw": "3",
+   "verdict": "达标"
+  },
+  "172": {
+   "keyword": "matte lamination",
+   "volume_raw": "320",
+   "kd_raw": "5",
+   "verdict": "达标"
+  },
+  "173": {
+   "keyword": "gloss lamination",
+   "volume_raw": "140",
+   "kd_raw": "5",
+   "verdict": "达标"
+  },
+  "174": {
+   "keyword": "spot uv",
+   "volume_raw": "480",
+   "kd_raw": "8",
+   "verdict": "达标"
+  },
+  "175": {
+   "keyword": "spot uv printing",
+   "volume_raw": "260",
+   "kd_raw": "5",
+   "verdict": "达标"
+  },
+  "176": {
+   "keyword": "uv coating vs lamination",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "177": {
+   "keyword": "embossing vs foil stamping",
+   "volume_raw": "20",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "178": {
+   "keyword": "printing white on black paper",
+   "volume_raw": "10",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "179": {
+   "keyword": "custom foam inserts",
+   "volume_raw": "880",
+   "kd_raw": "18",
+   "verdict": "达标"
+  },
+  "180": {
+   "keyword": "box inserts",
+   "volume_raw": "260",
+   "kd_raw": "16",
+   "verdict": "达标"
+  },
+  "181": {
+   "keyword": "foam inserts for boxes",
+   "volume_raw": "260",
+   "kd_raw": "15",
+   "verdict": "达标"
+  },
+  "182": {
+   "keyword": "packaging inserts",
+   "volume_raw": "720",
+   "kd_raw": "23",
+   "verdict": "KD 高"
+  },
+  "183": {
+   "keyword": "custom box inserts",
+   "volume_raw": "320",
+   "kd_raw": "12",
+   "verdict": "达标"
+  },
+  "184": {
+   "keyword": "eva foam inserts",
+   "volume_raw": "70",
+   "kd_raw": "1",
+   "verdict": "量不足"
+  },
+  "185": {
+   "keyword": "foam packaging",
+   "volume_raw": "1,000",
+   "kd_raw": "21",
+   "verdict": "KD 高"
+  },
+  "186": {
+   "keyword": "types of packaging foam",
+   "volume_raw": "170",
+   "kd_raw": "0",
+   "verdict": "达标"
+  },
+  "187": {
+   "keyword": "what is eva foam",
+   "volume_raw": "4,400",
+   "kd_raw": "20",
+   "verdict": "达标"
+  },
+  "188": {
+   "keyword": "eva vs pe foam",
+   "volume_raw": "30",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "189": {
+   "keyword": "jewelry box inserts",
+   "volume_raw": "590",
+   "kd_raw": "2",
+   "verdict": "达标"
+  },
+  "190": {
+   "keyword": "perfume packaging",
+   "volume_raw": "390",
+   "kd_raw": "5",
+   "verdict": "达标"
+  },
+  "191": {
+   "keyword": "perfume boxes",
+   "volume_raw": "720",
+   "kd_raw": "15",
+   "verdict": "达标"
+  },
+  "192": {
+   "keyword": "perfume bottle sizes",
+   "volume_raw": "390",
+   "kd_raw": "5",
+   "verdict": "达标"
+  },
+  "193": {
+   "keyword": "jewelry packaging ideas",
+   "volume_raw": "140",
+   "kd_raw": "3",
+   "verdict": "达标"
+  },
+  "194": {
+   "keyword": "necklace boxes",
+   "volume_raw": "1,000",
+   "kd_raw": "21",
+   "verdict": "KD 高"
+  },
+  "195": {
+   "keyword": "watch packaging",
+   "volume_raw": "90",
+   "kd_raw": "3",
+   "verdict": "量不足"
+  },
+  "196": {
+   "keyword": "hat boxes",
+   "volume_raw": "2,900",
+   "kd_raw": "14",
+   "verdict": "达标"
+  },
+  "197": {
+   "keyword": "shoe box size",
+   "volume_raw": "1,000",
+   "kd_raw": "3",
+   "verdict": "达标"
+  },
+  "198": {
+   "keyword": "wine gift boxes",
+   "volume_raw": "880",
+   "kd_raw": "22",
+   "verdict": "KD 高"
+  },
+  "199": {
+   "keyword": "clothing packaging ideas",
+   "volume_raw": "30",
+   "kd_raw": "—",
+   "verdict": "量不足"
+  },
+  "200": {
+   "keyword": "how to measure a box",
+   "volume_raw": "2,400",
+   "kd_raw": "9",
+   "verdict": "达标"
+  }
+ }
+}
