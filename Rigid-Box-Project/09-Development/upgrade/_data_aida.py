@@ -27,6 +27,9 @@ ranges to be confirmed for the specific project, never as a fixed promise.
 AIDA = {}
 
 AIDA["magnetic-closure-rigid-boxes.html"] = {
+    "hero_image": "assets/images/ref/js-1-4.webp",
+    "hero_alt": "Magnetic closure rigid gift box with a hinged cover opened to show the fitted insert",
+    "hero_caption": "Structure reference: hinged cover with hidden magnet and fitted insert.",
     "answer_short": "A magnetic closure rigid box is a hinged, book-style rigid box with hidden magnets set into the front flap, so the lid closes with a soft snap and opens flat to about 180 degrees.",
     "at_a_glance": ["Hidden magnet closure", "Opens flat to ~180°", "Fits gift, tech and cosmetic sets", "Board thickness chosen around your product"],
     "meta_title": "Magnetic Closure Rigid Boxes | Hidden-Magnet Gift Boxes | RigidLuxe",
@@ -102,6 +105,9 @@ AIDA["magnetic-closure-rigid-boxes.html"] = {
 }
 
 AIDA["two-piece-rigid-boxes.html"] = {
+    "hero_image": "assets/images/ref/js-lid-and-base-box.webp",
+    "hero_alt": "Two-piece rigid box with a separate lid lifted to show the product inside",
+    "hero_caption": "Structure reference: separate lid and base with a fitted insert.",
     "answer_short": "A two-piece rigid box is a separate lid and base: the lid drops over a neck on the base, so it reads as one solid block on the shelf and comes apart for stacking, filling and wrapping.",
     "at_a_glance": ["Separate lid and base", "Stacks in a warehouse or on shelf", "Simplest rigid structure to sample", "Wide choice of lid fillets and rims"],
     "meta_title": "Two-Piece Rigid Boxes | Separate Lid & Base Gift Boxes | RigidLuxe",
@@ -176,6 +182,9 @@ AIDA["two-piece-rigid-boxes.html"] = {
 }
 
 AIDA["drawer-rigid-boxes.html"] = {
+    "hero_image": "assets/images/ref/js-drawer-box-for-perfume.webp",
+    "hero_alt": "Drawer rigid box in a gold sleeve with the inner tray sliding out to reveal a perfume bottle",
+    "hero_caption": "Structure reference: sleeve-and-tray drawer box with a premium foil-stamped finish.",
     "answer_short": "A drawer rigid box is a rigid outer sleeve with a sliding inner tray, usually fitted with a ribbon pull, so the product is revealed in one smooth outward movement.",
     "at_a_glance": ["Outer sleeve + sliding tray", "Ribbon pull or thumb notch", "Sequenced reveal for kits and accessories", "Sleeve artwork wraps all four sides"],
     "meta_title": "Drawer Rigid Boxes | Sliding Tray & Ribbon Pull Gift Boxes | RigidLuxe",
@@ -250,6 +259,9 @@ AIDA["drawer-rigid-boxes.html"] = {
 }
 
 AIDA["book-style-rigid-boxes.html"] = {
+    "hero_image": "assets/images/ref/js-flip-top-box-for-skincare.webp",
+    "hero_alt": "Book-style rigid box opened to show multiple product compartments",
+    "hero_caption": "Structure reference: spine-hinged cover that opens like a book.",
     "answer_short": "A book-style rigid box opens on a hinged spine like a hardback book, with a cover panel that can carry your brand while the inside reads like a printed spread.",
     "at_a_glance": ["Hinged spine like a hardback", "Cover panel doubles as a print canvas", "Inside spread for story or artwork", "Opens flat for a display-style reveal"],
     "meta_title": "Book-Style Rigid Boxes | Hinged Cover Presentation Boxes | RigidLuxe",
@@ -324,6 +336,9 @@ AIDA["book-style-rigid-boxes.html"] = {
 }
 
 AIDA["collapsible-rigid-boxes.html"] = {
+    "hero_image": "assets/images/ref/js-foldable-lid-and-base-box.webp",
+    "hero_alt": "Collapsible rigid box shown assembled next to its folded flat board",
+    "hero_caption": "Structure reference: flat-folded board that assembles into a rigid two-piece box.",
     "answer_short": "A collapsible rigid box is a rigid box that ships flat and folds or assembles into shape, so the board is rigid but the freight volume is a fraction of an assembled box.",
     "at_a_glance": ["Ships flat, assembles in seconds", "Cuts freight volume on large orders", "Same rigid look when assembled", "Suitable for repeat programs"],
     "meta_title": "Collapsible Rigid Boxes | Flat-Pack Rigid Boxes for Export | RigidLuxe",
@@ -398,6 +413,9 @@ AIDA["collapsible-rigid-boxes.html"] = {
 }
 
 AIDA["shoulder-neck-rigid-boxes.html"] = {
+    "hero_image": "assets/images/ref/js-4-8.webp",
+    "hero_alt": "Shoulder-neck rigid box with a lid lifted to reveal the stepped base and insert",
+    "hero_caption": "Structure reference: lid sits over a shoulder reveal on the base.",
     "answer_short": "A shoulder-neck rigid box sits the lid on a stepped-in neck of the base, leaving a narrow, even reveal line where the two parts meet — the classic premium presentation for perfume, spirits and gift sets.",
     "at_a_glance": ["Stepped neck creates a reveal line", "Lid locates itself when closed", "Premium look for perfume and bottles", "Thicker double wall at the gap"],
     "meta_title": "Shoulder-Neck Rigid Boxes | Stepped Lid Reveal Gift Boxes | RigidLuxe",
@@ -472,6 +490,9 @@ AIDA["shoulder-neck-rigid-boxes.html"] = {
 }
 
 AIDA["hinged-lid-rigid-boxes.html"] = {
+    "hero_image": "assets/images/ref/js-custom-gift-box-with-2-bottles-for-wine.webp",
+    "hero_alt": "Hinged-lid rigid box opened to show two bottles held in a fitted insert",
+    "hero_caption": "Structure reference: one-piece hinged lid connected to the base.",
     "answer_short": "A hinged-lid rigid box has a cover attached along one edge of the base, so it never comes off and the box can be opened and closed repeatedly with one hand.",
     "at_a_glance": ["Cover stays attached", "Opens and closes with one hand", "Suits repeated presentation", "Simple, easy-to-sample structure"],
     "meta_title": "Hinged-Lid Rigid Boxes | Attached Cover Presentation Boxes | RigidLuxe",
@@ -548,6 +569,9 @@ AIDA["hinged-lid-rigid-boxes.html"] = {
 # 2026-12 additions: the three newer structures rendered by _new_pages.py
 # ---------------------------------------------------------------------------
 AIDA["round-rigid-boxes.html"] = {
+    "hero_image": "assets/images/ref/js-luxury-cosmetic-box.webp",
+    "hero_alt": "Round rigid box reference with a lift-off lid and premium wrap finish",
+    "hero_caption": "Structure reference: cylindrical rigid box with a lift-off lid.",
     "answer_short": "A round rigid box is a cylindrical rigid box with a rolled wall, a lift-off lid and a circular base, built for candles, tumblers, hats and round gift sets.",
     "at_a_glance": ["Rolled cylindrical wall", "Lift-off lid or telescoping lid", "Ring insert holds the product upright", "Print wraps the full circumference"],
     "meta_title": "Round Rigid Boxes | Cylindrical Candle & Hat Boxes | RigidLuxe",
@@ -621,6 +645,9 @@ AIDA["round-rigid-boxes.html"] = {
 }
 
 AIDA["rigid-gift-boxes.html"] = {
+    "hero_image": "assets/images/ref/js-custom-gift-box-with-pvc-window.webp",
+    "hero_alt": "Rigid gift box with a clear PVC window showing the product inside",
+    "hero_caption": "Structure reference: gift box with a clear window and printed wrap.",
     "answer_short": "A rigid gift box is a presentation-first rigid box built on the same board, wrap and insert system as any rigid box — the gift brief decides the structure, the wrap and the ribbon.",
     "at_a_glance": ["Any core structure, gift-led", "Ribbon, foil and emboss combined", "Fitted insert for gift sets", "Reusable wrap across seasons"],
     "meta_title": "Rigid Gift Boxes | Custom Presentation & Corporate Gift Boxes | RigidLuxe",
@@ -693,6 +720,9 @@ AIDA["rigid-gift-boxes.html"] = {
 }
 
 AIDA["custom-shaped-boxes.html"] = {
+    "hero_image": "assets/images/ref/js-3-2.webp",
+    "hero_alt": "Custom shaped rigid box with a gradient wrap and ribbon closure shown folded flat",
+    "hero_caption": "Structure reference: non-rectangular rigid box with a soft-close ribbon.",
     "answer_short": "A custom shaped rigid box is a die-cut rigid box whose outline goes beyond the rectangle — a shaped lid, a silhouette or a cut-out profile that follows the product or the brand.",
     "at_a_glance": ["Die-cut silhouette", "Shape echoes product or logo", "Shaped lid, window or insert", "Dedicated die per outline"],
     "meta_title": "Custom Shaped Rigid Boxes | Die-Cut Silhouette Packaging | RigidLuxe",
@@ -765,13 +795,3 @@ AIDA["custom-shaped-boxes.html"] = {
     "cta_copy": "Send a sketch, a vector file or a reference photo with the product size. We will confirm whether the outline can be die-cut and wrapped, and what the die involves.",
 }
 
-# Hero images for the three newer structures (the original data re-used generic images).
-AIDA["round-rigid-boxes.html"]["hero_image"] = "assets/images/ref/js-lid-and-bottom-box-with-candle.webp"
-AIDA["round-rigid-boxes.html"]["hero_alt"] = "Round rigid box with a rolled wall and a candle jar in a ring insert"
-AIDA["round-rigid-boxes.html"]["hero_caption"] = "Round rigid box reference. Final diameter, lid fit and insert are confirmed on a physical sample."
-AIDA["rigid-gift-boxes.html"]["hero_image"] = "assets/images/ref/js-3-1.webp"
-AIDA["rigid-gift-boxes.html"]["hero_alt"] = "Rigid gift box with a fitted insert presenting a gift set"
-AIDA["rigid-gift-boxes.html"]["hero_caption"] = "Rigid gift box reference. Final structure, wrap and insert are confirmed on a physical sample."
-AIDA["custom-shaped-boxes.html"]["hero_image"] = "assets/images/ref/js-3-2.webp"
-AIDA["custom-shaped-boxes.html"]["hero_alt"] = "Custom shaped rigid box with a die-cut outline and a printed wrap"
-AIDA["custom-shaped-boxes.html"]["hero_caption"] = "Shaped rigid box reference. Final outline, die and wrap are confirmed on a drawing and sample."
