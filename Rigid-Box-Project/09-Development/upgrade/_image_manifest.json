@@ -2554,6 +2554,25 @@
    }
   ]
  },
+ "assets/images/ref/js-round-rigid-box.webp": {
+  "w": 1000,
+  "h": 1000,
+  "src": "assets/images/ref/js-round-rigid-box.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 800,
+    "webp": "assets/images/resp/js-round-rigid-box-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 480,
+    "webp": "assets/images/resp/js-round-rigid-box-480w.webp",
+    "avif": null
+   }
+  ]
+ },
  "assets/images/ref/js-sample-or-bulk-order.webp": {
   "w": 700,
   "h": 500,

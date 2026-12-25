@@ -569,8 +569,8 @@ AIDA["hinged-lid-rigid-boxes.html"] = {
 # 2026-12 additions: the three newer structures rendered by _new_pages.py
 # ---------------------------------------------------------------------------
 AIDA["round-rigid-boxes.html"] = {
-    "hero_image": "assets/images/ref/js-luxury-cosmetic-box.webp",
-    "hero_alt": "Round rigid box reference with a lift-off lid and premium wrap finish",
+    "hero_image": "assets/images/ref/js-round-rigid-box.webp",
+    "hero_alt": "Cylindrical round rigid box with a lift-off lid and cream interior on a white background",
     "hero_caption": "Structure reference: cylindrical rigid box with a lift-off lid.",
     "answer_short": "A round rigid box is a cylindrical rigid box with a rolled wall, a lift-off lid and a circular base, built for candles, tumblers, hats and round gift sets.",
     "at_a_glance": ["Rolled cylindrical wall", "Lift-off lid or telescoping lid", "Ring insert holds the product upright", "Print wraps the full circumference"],
