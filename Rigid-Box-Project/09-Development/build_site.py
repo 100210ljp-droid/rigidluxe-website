@@ -2255,6 +2255,18 @@ def write_page(filename, content):
     print(f"{filename} written:", path)
 
 
+# ---- RigidLuxe daily auto-publish: merge auto-written articles into the blog list ----
+try:
+    import _auto_blog as _AUTO_BLOG
+    _auto_rows = _AUTO_BLOG.auto_blog_posts()
+    if _auto_rows:
+        _existing_slugs = {s for s, _, _, _ in BLOG_POSTS}
+        _auto_entries = [(s, t, su, "auto") for s, t, su in _auto_rows if s not in _existing_slugs]
+        BLOG_POSTS = _auto_entries + list(BLOG_POSTS)
+        print(f"auto-blog: {len(_auto_entries)} auto-published articles merged into BLOG_POSTS")
+except Exception as _e:
+    print("auto-blog merge skipped:", _e)
+
 # Homepage is now rendered by the AIDA home renderer (original copy + SEO/GEO schema).
 import _data_home as _HOME_DATA
 import _aida_home as _HOME_AIDA
@@ -2289,6 +2301,10 @@ for slug, title, summary, _ in BLOG_POSTS:
         write_page(slug, dry_fruit_box_manufacturers_article_html())
     elif slug == "top-10-wine-box-manufacturers.html":
         write_page(slug, wine_box_manufacturers_article_html())
+    elif _AUTO_BLOG.is_auto_slug(slug):
+        _meta = _AUTO_BLOG.get_meta(slug)
+        _frag = _AUTO_BLOG.get_frag(slug)
+        write_page(slug, _AUTO_BLOG.article_page_html(_ctx, slug, _meta, _frag))
     else:
         write_page(slug, guide_article_html(slug, title, summary))
 

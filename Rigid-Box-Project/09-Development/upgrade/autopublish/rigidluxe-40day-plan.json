@@ -1,0 +1,1089 @@
+{
+ "site": "https://rigidluxe.com",
+ "plan_file": "upgrade/autopublish/rigidluxe-40day-plan.json",
+ "total_days": 40,
+ "per_day": 3,
+ "total_target": 120,
+ "items": [
+  {
+   "day": 1,
+   "id": "001",
+   "cluster": "硬盒基础",
+   "title": "Rigid Boxes vs Folding Cartons: What Is the Difference?",
+   "primary_link": "/rigid-boxes.html",
+   "slug": "rigid-boxes-vs-folding-cartons.html",
+   "cluster_code": "rigid-base"
+  },
+  {
+   "day": 1,
+   "id": "061",
+   "cluster": "表面处理",
+   "title": "Embossing vs Debossing: What Is the Difference?",
+   "primary_link": "/embossing-debossing.html",
+   "slug": "embossing-vs-debossing.html",
+   "cluster_code": "surface-finish"
+  },
+  {
+   "day": 1,
+   "id": "041",
+   "cluster": "价格成本",
+   "title": "How Much Do Custom Rigid Boxes Cost?",
+   "primary_link": "/rigid-box-cost-pricing.html",
+   "slug": "custom-rigid-box-cost.html",
+   "cluster_code": "cost-pricing"
+  },
+  {
+   "day": 2,
+   "id": "011",
+   "cluster": "磁吸盒",
+   "title": "How Do Magnetic Closure Boxes Work?",
+   "primary_link": "/magnetic-closure-rigid-boxes.html",
+   "slug": "how-magnetic-closure-boxes-work.html",
+   "cluster_code": "magnetic"
+  },
+  {
+   "day": 2,
+   "id": "071",
+   "cluster": "内托保护",
+   "title": "EVA Foam vs PE Foam for Packaging Inserts",
+   "primary_link": "/inserts.html",
+   "slug": "eva-foam-vs-pe-foam-inserts.html",
+   "cluster_code": "inserts"
+  },
+  {
+   "day": 2,
+   "id": "081",
+   "cluster": "行业尺寸",
+   "title": "What Size Box Do I Need for a 50ml Perfume Bottle?",
+   "primary_link": "/industries.html",
+   "slug": "box-size-for-50ml-perfume-bottle.html",
+   "cluster_code": "industry-sizing"
+  },
+  {
+   "day": 3,
+   "id": "021",
+   "cluster": "折叠礼盒",
+   "title": "What Is a Collapsible Rigid Box?",
+   "primary_link": "/collapsible-rigid-boxes.html",
+   "slug": "what-is-a-collapsible-rigid-box.html",
+   "cluster_code": "collapsible"
+  },
+  {
+   "day": 3,
+   "id": "051",
+   "cluster": "灰板厚度",
+   "title": "What Is Greyboard in Packaging?",
+   "primary_link": "/materials-and-finishes.html",
+   "slug": "what-is-greyboard-in-packaging.html",
+   "cluster_code": "greyboard"
+  },
+  {
+   "day": 3,
+   "id": "111",
+   "cluster": "定制采购",
+   "title": "How to Find a Reliable Rigid Box Manufacturer in China",
+   "primary_link": "/custom-box-samples.html",
+   "slug": "reliable-rigid-box-manufacturer-china.html",
+   "cluster_code": "custom-sourcing"
+  },
+  {
+   "day": 4,
+   "id": "091",
+   "cluster": "品牌包装",
+   "title": "What Makes Packaging Look Luxurious?",
+   "primary_link": "/luxury-gift-packaging.html",
+   "slug": "what-makes-packaging-look-luxurious.html",
+   "cluster_code": "brand-packaging"
+  },
+  {
+   "day": 4,
+   "id": "101",
+   "cluster": "质量排查",
+   "title": "Why Do Rigid Boxes Warp?",
+   "primary_link": "/quality-control.html",
+   "slug": "why-do-rigid-boxes-warp.html",
+   "cluster_code": "quality-control"
+  },
+  {
+   "day": 4,
+   "id": "031",
+   "cluster": "结构对比",
+   "title": "Magnetic Boxes vs Two-Piece Boxes",
+   "primary_link": "/drawer-rigid-boxes.html",
+   "slug": "magnetic-boxes-vs-two-piece-boxes.html",
+   "cluster_code": "structure-compare"
+  },
+  {
+   "day": 5,
+   "id": "002",
+   "cluster": "硬盒基础",
+   "title": "Rigid Boxes vs Corrugated Boxes: Which Is Better?",
+   "primary_link": "/rigid-boxes.html",
+   "slug": "rigid-boxes-vs-corrugated-boxes.html",
+   "cluster_code": "rigid-base"
+  },
+  {
+   "day": 5,
+   "id": "062",
+   "cluster": "印刷烫印",
+   "title": "Gold Foil vs Gold Ink: Which Looks More Premium?",
+   "primary_link": "/hot-foil-stamping.html",
+   "slug": "gold-foil-vs-gold-ink.html",
+   "cluster_code": "printing-foil"
+  },
+  {
+   "day": 5,
+   "id": "042",
+   "cluster": "价格成本",
+   "title": "How Much Do Luxury Gift Boxes Cost?",
+   "primary_link": "/rigid-box-cost-pricing.html",
+   "slug": "luxury-gift-box-cost.html",
+   "cluster_code": "cost-pricing"
+  },
+  {
+   "day": 6,
+   "id": "012",
+   "cluster": "磁吸盒",
+   "title": "How Strong Should Magnets Be in Gift Boxes?",
+   "primary_link": "/magnetic-closure-rigid-boxes.html",
+   "slug": "magnet-strength-gift-boxes.html",
+   "cluster_code": "magnetic"
+  },
+  {
+   "day": 6,
+   "id": "072",
+   "cluster": "内托保护",
+   "title": "EVA Foam vs XPE Foam: Which Is Better?",
+   "primary_link": "/inserts.html",
+   "slug": "eva-foam-vs-xpe-foam.html",
+   "cluster_code": "inserts"
+  },
+  {
+   "day": 6,
+   "id": "082",
+   "cluster": "行业尺寸",
+   "title": "What Size Box Do I Need for a 100ml Perfume Bottle?",
+   "primary_link": "/industries.html",
+   "slug": "box-size-for-100ml-perfume-bottle.html",
+   "cluster_code": "industry-sizing"
+  },
+  {
+   "day": 7,
+   "id": "022",
+   "cluster": "折叠礼盒",
+   "title": "Foldable vs Non-Foldable Rigid Boxes",
+   "primary_link": "/collapsible-rigid-boxes.html",
+   "slug": "foldable-vs-non-foldable-rigid-boxes.html",
+   "cluster_code": "collapsible"
+  },
+  {
+   "day": 7,
+   "id": "052",
+   "cluster": "灰板厚度",
+   "title": "What Is the Best Thickness for Rigid Boxes?",
+   "primary_link": "/materials-and-finishes.html",
+   "slug": "best-greyboard-thickness-rigid-boxes.html",
+   "cluster_code": "greyboard"
+  },
+  {
+   "day": 7,
+   "id": "112",
+   "cluster": "定制采购",
+   "title": "How to Import Luxury Gift Boxes From China",
+   "primary_link": "/custom-box-samples.html",
+   "slug": "import-luxury-gift-boxes-from-china.html",
+   "cluster_code": "custom-sourcing"
+  },
+  {
+   "day": 8,
+   "id": "092",
+   "cluster": "品牌包装",
+   "title": "How to Make Packaging Look Expensive",
+   "primary_link": "/luxury-gift-packaging.html",
+   "slug": "how-to-make-packaging-look-expensive.html",
+   "cluster_code": "brand-packaging"
+  },
+  {
+   "day": 8,
+   "id": "102",
+   "cluster": "质量排查",
+   "title": "How to Prevent Air Bubbles in Rigid Boxes",
+   "primary_link": "/quality-control.html",
+   "slug": "prevent-air-bubbles-rigid-boxes.html",
+   "cluster_code": "quality-control"
+  },
+  {
+   "day": 8,
+   "id": "032",
+   "cluster": "结构对比",
+   "title": "Drawer Boxes vs Magnetic Boxes",
+   "primary_link": "/drawer-rigid-boxes.html",
+   "slug": "drawer-boxes-vs-magnetic-boxes.html",
+   "cluster_code": "structure-compare"
+  },
+  {
+   "day": 9,
+   "id": "003",
+   "cluster": "硬盒基础",
+   "title": "What Are Rigid Boxes Made Of?",
+   "primary_link": "/rigid-boxes.html",
+   "slug": "what-are-rigid-boxes-made-of.html",
+   "cluster_code": "rigid-base"
+  },
+  {
+   "day": 9,
+   "id": "063",
+   "cluster": "表面处理",
+   "title": "Matte Lamination vs Gloss Lamination",
+   "primary_link": "/embossing-debossing.html",
+   "slug": "matte-vs-gloss-lamination.html",
+   "cluster_code": "surface-finish"
+  },
+  {
+   "day": 9,
+   "id": "043",
+   "cluster": "价格成本",
+   "title": "How Much Do 500 Custom Gift Boxes Cost?",
+   "primary_link": "/rigid-box-cost-pricing.html",
+   "slug": "cost-of-500-custom-gift-boxes.html",
+   "cluster_code": "cost-pricing"
+  },
+  {
+   "day": 10,
+   "id": "013",
+   "cluster": "磁吸盒",
+   "title": "Can Magnetic Gift Boxes Be Recycled?",
+   "primary_link": "/magnetic-closure-rigid-boxes.html",
+   "slug": "can-magnetic-gift-boxes-be-recycled.html",
+   "cluster_code": "magnetic"
+  },
+  {
+   "day": 10,
+   "id": "073",
+   "cluster": "内托保护",
+   "title": "Foam Inserts vs Cardboard Inserts",
+   "primary_link": "/inserts.html",
+   "slug": "foam-inserts-vs-cardboard-inserts.html",
+   "cluster_code": "inserts"
+  },
+  {
+   "day": 10,
+   "id": "083",
+   "cluster": "行业尺寸",
+   "title": "What Are Standard Jewelry Box Sizes?",
+   "primary_link": "/industries.html",
+   "slug": "standard-jewelry-box-sizes.html",
+   "cluster_code": "industry-sizing"
+  },
+  {
+   "day": 11,
+   "id": "023",
+   "cluster": "折叠礼盒",
+   "title": "How Much Shipping Space Do Collapsible Boxes Save?",
+   "primary_link": "/collapsible-rigid-boxes.html",
+   "slug": "collapsible-box-shipping-space-savings.html",
+   "cluster_code": "collapsible"
+  },
+  {
+   "day": 11,
+   "id": "053",
+   "cluster": "灰板厚度",
+   "title": "1000 GSM vs 1200 GSM Greyboard",
+   "primary_link": "/materials-and-finishes.html",
+   "slug": "1000-gsm-vs-1200-gsm-greyboard.html",
+   "cluster_code": "greyboard"
+  },
+  {
+   "day": 11,
+   "id": "113",
+   "cluster": "定制采购",
+   "title": "What Is the MOQ for Custom Rigid Boxes?",
+   "primary_link": "/custom-box-samples.html",
+   "slug": "moq-custom-rigid-boxes.html",
+   "cluster_code": "custom-sourcing"
+  },
+  {
+   "day": 12,
+   "id": "093",
+   "cluster": "品牌包装",
+   "title": "What Colors Are Best for Luxury Packaging?",
+   "primary_link": "/luxury-gift-packaging.html",
+   "slug": "best-colors-luxury-packaging.html",
+   "cluster_code": "brand-packaging"
+  },
+  {
+   "day": 12,
+   "id": "103",
+   "cluster": "质量排查",
+   "title": "Why Do Black Gift Boxes Show Scratches?",
+   "primary_link": "/quality-control.html",
+   "slug": "why-black-gift-boxes-show-scratches.html",
+   "cluster_code": "quality-control"
+  },
+  {
+   "day": 12,
+   "id": "033",
+   "cluster": "结构对比",
+   "title": "Shoulder Neck Boxes vs Two-Piece Boxes",
+   "primary_link": "/drawer-rigid-boxes.html",
+   "slug": "shoulder-neck-vs-two-piece-boxes.html",
+   "cluster_code": "structure-compare"
+  },
+  {
+   "day": 13,
+   "id": "004",
+   "cluster": "硬盒基础",
+   "title": "Why Are Rigid Boxes So Expensive?",
+   "primary_link": "/rigid-boxes.html",
+   "slug": "why-rigid-boxes-are-expensive.html",
+   "cluster_code": "rigid-base"
+  },
+  {
+   "day": 13,
+   "id": "064",
+   "cluster": "表面处理",
+   "title": "Soft Touch Lamination vs Matte Lamination",
+   "primary_link": "/embossing-debossing.html",
+   "slug": "soft-touch-vs-matte-lamination.html",
+   "cluster_code": "surface-finish"
+  },
+  {
+   "day": 13,
+   "id": "044",
+   "cluster": "价格成本",
+   "title": "How Much Do 1,000 Custom Rigid Boxes Cost?",
+   "primary_link": "/rigid-box-cost-pricing.html",
+   "slug": "cost-of-1000-custom-rigid-boxes.html",
+   "cluster_code": "cost-pricing"
+  },
+  {
+   "day": 14,
+   "id": "014",
+   "cluster": "磁吸盒",
+   "title": "Magnetic Boxes vs Regular Gift Boxes: Which Is Better?",
+   "primary_link": "/magnetic-closure-rigid-boxes.html",
+   "slug": "magnetic-boxes-vs-regular-gift-boxes.html",
+   "cluster_code": "magnetic"
+  },
+  {
+   "day": 14,
+   "id": "074",
+   "cluster": "内托保护",
+   "title": "Velvet vs Satin Box Inserts",
+   "primary_link": "/inserts.html",
+   "slug": "velvet-vs-satin-box-inserts.html",
+   "cluster_code": "inserts"
+  },
+  {
+   "day": 14,
+   "id": "084",
+   "cluster": "行业尺寸",
+   "title": "What Are Standard Necklace Box Dimensions?",
+   "primary_link": "/industries.html",
+   "slug": "standard-necklace-box-dimensions.html",
+   "cluster_code": "industry-sizing"
+  },
+  {
+   "day": 15,
+   "id": "024",
+   "cluster": "折叠礼盒",
+   "title": "Are Collapsible Gift Boxes as Strong as Regular Rigid Boxes?",
+   "primary_link": "/collapsible-rigid-boxes.html",
+   "slug": "are-collapsible-boxes-as-strong-as-rigid-boxes.html",
+   "cluster_code": "collapsible"
+  },
+  {
+   "day": 15,
+   "id": "054",
+   "cluster": "灰板厚度",
+   "title": "1200 GSM vs 1500 GSM Greyboard",
+   "primary_link": "/materials-and-finishes.html",
+   "slug": "1200-gsm-vs-1500-gsm-greyboard.html",
+   "cluster_code": "greyboard"
+  },
+  {
+   "day": 15,
+   "id": "114",
+   "cluster": "定制采购",
+   "title": "How Long Does It Take to Manufacture Rigid Boxes?",
+   "primary_link": "/custom-box-samples.html",
+   "slug": "how-long-to-manufacture-rigid-boxes.html",
+   "cluster_code": "custom-sourcing"
+  },
+  {
+   "day": 16,
+   "id": "094",
+   "cluster": "品牌包装",
+   "title": "Why Do Luxury Brands Use Black Packaging?",
+   "primary_link": "/luxury-gift-packaging.html",
+   "slug": "why-luxury-brands-use-black-packaging.html",
+   "cluster_code": "brand-packaging"
+  },
+  {
+   "day": 16,
+   "id": "104",
+   "cluster": "质量排查",
+   "title": "How to Prevent White Edges on Black Rigid Boxes",
+   "primary_link": "/quality-control.html",
+   "slug": "prevent-white-edges-black-rigid-boxes.html",
+   "cluster_code": "quality-control"
+  },
+  {
+   "day": 16,
+   "id": "034",
+   "cluster": "结构对比",
+   "title": "Book Style Boxes vs Magnetic Closure Boxes",
+   "primary_link": "/drawer-rigid-boxes.html",
+   "slug": "book-style-vs-magnetic-closure-boxes.html",
+   "cluster_code": "structure-compare"
+  },
+  {
+   "day": 17,
+   "id": "005",
+   "cluster": "硬盒基础",
+   "title": "How Are Luxury Rigid Boxes Manufactured?",
+   "primary_link": "/rigid-boxes.html",
+   "slug": "how-are-luxury-rigid-boxes-manufactured.html",
+   "cluster_code": "rigid-base"
+  },
+  {
+   "day": 17,
+   "id": "065",
+   "cluster": "表面处理",
+   "title": "Spot UV vs Foil Stamping",
+   "primary_link": "/embossing-debossing.html",
+   "slug": "spot-uv-vs-foil-stamping.html",
+   "cluster_code": "surface-finish"
+  },
+  {
+   "day": 17,
+   "id": "045",
+   "cluster": "价格成本",
+   "title": "How Much Does Gold Foil Stamping Cost?",
+   "primary_link": "/rigid-box-cost-pricing.html",
+   "slug": "gold-foil-stamping-cost.html",
+   "cluster_code": "cost-pricing"
+  },
+  {
+   "day": 18,
+   "id": "015",
+   "cluster": "磁吸盒",
+   "title": "How Much Do Custom Magnetic Boxes Cost?",
+   "primary_link": "/magnetic-closure-rigid-boxes.html",
+   "slug": "custom-magnetic-box-cost.html",
+   "cluster_code": "magnetic"
+  },
+  {
+   "day": 18,
+   "id": "075",
+   "cluster": "内托保护",
+   "title": "What Is the Best Foam Density for Packaging?",
+   "primary_link": "/inserts.html",
+   "slug": "best-foam-density-packaging.html",
+   "cluster_code": "inserts"
+  },
+  {
+   "day": 18,
+   "id": "085",
+   "cluster": "行业尺寸",
+   "title": "What Is the Best Box Size for a Luxury Watch?",
+   "primary_link": "/industries.html",
+   "slug": "luxury-watch-box-size.html",
+   "cluster_code": "industry-sizing"
+  },
+  {
+   "day": 19,
+   "id": "025",
+   "cluster": "折叠礼盒",
+   "title": "How to Assemble a Foldable Magnetic Gift Box",
+   "primary_link": "/collapsible-rigid-boxes.html",
+   "slug": "assemble-foldable-magnetic-gift-box.html",
+   "cluster_code": "collapsible"
+  },
+  {
+   "day": 19,
+   "id": "055",
+   "cluster": "灰板厚度",
+   "title": "1.5 mm vs 2 mm Greyboard: Which Is Better?",
+   "primary_link": "/materials-and-finishes.html",
+   "slug": "1-5mm-vs-2mm-greyboard.html",
+   "cluster_code": "greyboard"
+  },
+  {
+   "day": 19,
+   "id": "115",
+   "cluster": "定制采购",
+   "title": "How to Order Custom Gift Boxes With Your Logo",
+   "primary_link": "/custom-box-samples.html",
+   "slug": "order-custom-gift-boxes-with-logo.html",
+   "cluster_code": "custom-sourcing"
+  },
+  {
+   "day": 20,
+   "id": "095",
+   "cluster": "品牌包装",
+   "title": "Minimalist Packaging vs Luxury Packaging",
+   "primary_link": "/luxury-gift-packaging.html",
+   "slug": "minimalist-vs-luxury-packaging.html",
+   "cluster_code": "brand-packaging"
+  },
+  {
+   "day": 20,
+   "id": "105",
+   "cluster": "质量排查",
+   "title": "Why Does Gold Foil Peel Off Packaging?",
+   "primary_link": "/quality-control.html",
+   "slug": "why-gold-foil-peels-off-packaging.html",
+   "cluster_code": "quality-control"
+  },
+  {
+   "day": 20,
+   "id": "035",
+   "cluster": "结构对比",
+   "title": "Drawer Boxes vs Lift-Off Lid Boxes",
+   "primary_link": "/drawer-rigid-boxes.html",
+   "slug": "drawer-boxes-vs-lift-off-lid-boxes.html",
+   "cluster_code": "structure-compare"
+  },
+  {
+   "day": 21,
+   "id": "006",
+   "cluster": "硬盒基础",
+   "title": "Are Rigid Boxes Recyclable?",
+   "primary_link": "/rigid-boxes.html",
+   "slug": "are-rigid-boxes-recyclable.html",
+   "cluster_code": "rigid-base"
+  },
+  {
+   "day": 21,
+   "id": "066",
+   "cluster": "表面处理",
+   "title": "What Is Blind Embossing in Packaging?",
+   "primary_link": "/embossing-debossing.html",
+   "slug": "what-is-blind-embossing.html",
+   "cluster_code": "surface-finish"
+  },
+  {
+   "day": 21,
+   "id": "046",
+   "cluster": "价格成本",
+   "title": "How Much Does It Cost to Emboss a Logo on Packaging?",
+   "primary_link": "/rigid-box-cost-pricing.html",
+   "slug": "emboss-logo-on-packaging-cost.html",
+   "cluster_code": "cost-pricing"
+  },
+  {
+   "day": 22,
+   "id": "016",
+   "cluster": "磁吸盒",
+   "title": "What Is the Best Thickness for Magnetic Gift Boxes?",
+   "primary_link": "/magnetic-closure-rigid-boxes.html",
+   "slug": "best-thickness-magnetic-gift-boxes.html",
+   "cluster_code": "magnetic"
+  },
+  {
+   "day": 22,
+   "id": "076",
+   "cluster": "内托保护",
+   "title": "How Thick Should Custom Foam Inserts Be?",
+   "primary_link": "/inserts.html",
+   "slug": "foam-insert-thickness.html",
+   "cluster_code": "inserts"
+  },
+  {
+   "day": 22,
+   "id": "086",
+   "cluster": "行业尺寸",
+   "title": "What Size Gift Box Fits a Hoodie?",
+   "primary_link": "/industries.html",
+   "slug": "gift-box-size-for-hoodie.html",
+   "cluster_code": "industry-sizing"
+  },
+  {
+   "day": 23,
+   "id": "026",
+   "cluster": "折叠礼盒",
+   "title": "Do Foldable Magnetic Boxes Require Adhesive Tape?",
+   "primary_link": "/collapsible-rigid-boxes.html",
+   "slug": "do-foldable-magnetic-boxes-need-tape.html",
+   "cluster_code": "collapsible"
+  },
+  {
+   "day": 23,
+   "id": "056",
+   "cluster": "面纸选材",
+   "title": "What Paper Is Used to Wrap Rigid Boxes?",
+   "primary_link": "/materials-and-finishes.html",
+   "slug": "paper-used-to-wrap-rigid-boxes.html",
+   "cluster_code": "wrap-paper"
+  },
+  {
+   "day": 23,
+   "id": "116",
+   "cluster": "定制采购",
+   "title": "What Files Are Required for Custom Packaging?",
+   "primary_link": "/custom-box-samples.html",
+   "slug": "files-required-for-custom-packaging.html",
+   "cluster_code": "custom-sourcing"
+  },
+  {
+   "day": 24,
+   "id": "096",
+   "cluster": "品牌包装",
+   "title": "How to Create a Luxury Unboxing Experience",
+   "primary_link": "/luxury-gift-packaging.html",
+   "slug": "create-luxury-unboxing-experience.html",
+   "cluster_code": "brand-packaging"
+  },
+  {
+   "day": 24,
+   "id": "106",
+   "cluster": "质量排查",
+   "title": "How to Prevent Paper Cracking on Box Corners",
+   "primary_link": "/quality-control.html",
+   "slug": "prevent-paper-cracking-box-corners.html",
+   "cluster_code": "quality-control"
+  },
+  {
+   "day": 24,
+   "id": "036",
+   "cluster": "结构对比",
+   "title": "Hinged Lid Boxes vs Removable Lid Boxes",
+   "primary_link": "/drawer-rigid-boxes.html",
+   "slug": "hinged-lid-vs-removable-lid-boxes.html",
+   "cluster_code": "structure-compare"
+  },
+  {
+   "day": 25,
+   "id": "007",
+   "cluster": "硬盒基础",
+   "title": "How Strong Are Rigid Cardboard Boxes?",
+   "primary_link": "/rigid-boxes.html",
+   "slug": "how-strong-are-rigid-cardboard-boxes.html",
+   "cluster_code": "rigid-base"
+  },
+  {
+   "day": 25,
+   "id": "067",
+   "cluster": "表面处理",
+   "title": "What Is Blind Debossing on Luxury Boxes?",
+   "primary_link": "/embossing-debossing.html",
+   "slug": "what-is-blind-debossing.html",
+   "cluster_code": "surface-finish"
+  },
+  {
+   "day": 25,
+   "id": "047",
+   "cluster": "价格成本",
+   "title": "How Much Do Custom Foam Inserts Cost?",
+   "primary_link": "/rigid-box-cost-pricing.html",
+   "slug": "custom-foam-insert-cost.html",
+   "cluster_code": "cost-pricing"
+  },
+  {
+   "day": 26,
+   "id": "017",
+   "cluster": "磁吸盒",
+   "title": "Can You Print a Logo on Magnetic Gift Boxes?",
+   "primary_link": "/magnetic-closure-rigid-boxes.html",
+   "slug": "print-logo-on-magnetic-gift-boxes.html",
+   "cluster_code": "magnetic"
+  },
+  {
+   "day": 26,
+   "id": "077",
+   "cluster": "内托保护",
+   "title": "How to Measure Products for Custom Foam Inserts",
+   "primary_link": "/inserts.html",
+   "slug": "measure-products-for-foam-inserts.html",
+   "cluster_code": "inserts"
+  },
+  {
+   "day": 26,
+   "id": "087",
+   "cluster": "行业尺寸",
+   "title": "What Size Gift Box Fits a T-Shirt?",
+   "primary_link": "/industries.html",
+   "slug": "gift-box-size-for-t-shirt.html",
+   "cluster_code": "industry-sizing"
+  },
+  {
+   "day": 27,
+   "id": "027",
+   "cluster": "折叠礼盒",
+   "title": "How Much Do Custom Collapsible Gift Boxes Cost?",
+   "primary_link": "/collapsible-rigid-boxes.html",
+   "slug": "custom-collapsible-gift-box-cost.html",
+   "cluster_code": "collapsible"
+  },
+  {
+   "day": 27,
+   "id": "057",
+   "cluster": "面纸选材",
+   "title": "Art Paper vs Specialty Paper for Luxury Packaging",
+   "primary_link": "/materials-and-finishes.html",
+   "slug": "art-paper-vs-specialty-paper-packaging.html",
+   "cluster_code": "wrap-paper"
+  },
+  {
+   "day": 27,
+   "id": "117",
+   "cluster": "定制采购",
+   "title": "How to Request a Luxury Packaging Quotation",
+   "primary_link": "/custom-box-samples.html",
+   "slug": "request-luxury-packaging-quotation.html",
+   "cluster_code": "custom-sourcing"
+  },
+  {
+   "day": 28,
+   "id": "097",
+   "cluster": "品牌包装",
+   "title": "How to Design Premium Packaging for a New Brand",
+   "primary_link": "/luxury-gift-packaging.html",
+   "slug": "design-premium-packaging-new-brand.html",
+   "cluster_code": "brand-packaging"
+  },
+  {
+   "day": 28,
+   "id": "107",
+   "cluster": "质量排查",
+   "title": "Why Is a Two-Piece Rigid Box Too Tight to Open?",
+   "primary_link": "/quality-control.html",
+   "slug": "why-two-piece-box-too-tight-to-open.html",
+   "cluster_code": "quality-control"
+  },
+  {
+   "day": 28,
+   "id": "037",
+   "cluster": "结构对比",
+   "title": "Round Boxes vs Square Boxes for Luxury Packaging",
+   "primary_link": "/drawer-rigid-boxes.html",
+   "slug": "round-boxes-vs-square-boxes.html",
+   "cluster_code": "structure-compare"
+  },
+  {
+   "day": 29,
+   "id": "008",
+   "cluster": "硬盒基础",
+   "title": "What Are the Different Types of Rigid Boxes?",
+   "primary_link": "/rigid-boxes.html",
+   "slug": "types-of-rigid-boxes.html",
+   "cluster_code": "rigid-base"
+  },
+  {
+   "day": 29,
+   "id": "068",
+   "cluster": "印刷烫印",
+   "title": "Can You Foil Stamp on Textured Paper?",
+   "primary_link": "/hot-foil-stamping.html",
+   "slug": "foil-stamping-on-textured-paper.html",
+   "cluster_code": "printing-foil"
+  },
+  {
+   "day": 29,
+   "id": "048",
+   "cluster": "价格成本",
+   "title": "How Much Does a Custom Rigid Box Sample Cost?",
+   "primary_link": "/rigid-box-cost-pricing.html",
+   "slug": "custom-rigid-box-sample-cost.html",
+   "cluster_code": "cost-pricing"
+  },
+  {
+   "day": 30,
+   "id": "018",
+   "cluster": "磁吸盒",
+   "title": "Why Do Magnetic Gift Boxes Fail to Close Properly?",
+   "primary_link": "/magnetic-closure-rigid-boxes.html",
+   "slug": "why-magnetic-gift-boxes-fail-to-close.html",
+   "cluster_code": "magnetic"
+  },
+  {
+   "day": 30,
+   "id": "078",
+   "cluster": "内托保护",
+   "title": "How to Design a Custom Insert for a Gift Box",
+   "primary_link": "/inserts.html",
+   "slug": "design-custom-insert-for-gift-box.html",
+   "cluster_code": "inserts"
+  },
+  {
+   "day": 30,
+   "id": "088",
+   "cluster": "行业尺寸",
+   "title": "What Size Box Do I Need for a Baseball Cap?",
+   "primary_link": "/industries.html",
+   "slug": "box-size-for-baseball-cap.html",
+   "cluster_code": "industry-sizing"
+  },
+  {
+   "day": 31,
+   "id": "028",
+   "cluster": "折叠礼盒",
+   "title": "Can Collapsible Rigid Boxes Be Reused?",
+   "primary_link": "/collapsible-rigid-boxes.html",
+   "slug": "can-collapsible-rigid-boxes-be-reused.html",
+   "cluster_code": "collapsible"
+  },
+  {
+   "day": 31,
+   "id": "058",
+   "cluster": "面纸选材",
+   "title": "Black Cardstock vs Black Printed Paper",
+   "primary_link": "/materials-and-finishes.html",
+   "slug": "black-cardstock-vs-black-printed-paper.html",
+   "cluster_code": "wrap-paper"
+  },
+  {
+   "day": 31,
+   "id": "118",
+   "cluster": "定制采购",
+   "title": "How to Compare Rigid Box Manufacturers",
+   "primary_link": "/custom-box-samples.html",
+   "slug": "compare-rigid-box-manufacturers.html",
+   "cluster_code": "custom-sourcing"
+  },
+  {
+   "day": 32,
+   "id": "098",
+   "cluster": "品牌包装",
+   "title": "What Materials Make Packaging Feel Premium?",
+   "primary_link": "/luxury-gift-packaging.html",
+   "slug": "materials-that-make-packaging-feel-premium.html",
+   "cluster_code": "brand-packaging"
+  },
+  {
+   "day": 32,
+   "id": "108",
+   "cluster": "质量排查",
+   "title": "How to Prevent Magnetic Boxes From Popping Open",
+   "primary_link": "/quality-control.html",
+   "slug": "prevent-magnetic-boxes-popping-open.html",
+   "cluster_code": "quality-control"
+  },
+  {
+   "day": 32,
+   "id": "038",
+   "cluster": "结构对比",
+   "title": "Which Rigid Box Style Is the Most Affordable?",
+   "primary_link": "/drawer-rigid-boxes.html",
+   "slug": "most-affordable-rigid-box-style.html",
+   "cluster_code": "structure-compare"
+  },
+  {
+   "day": 33,
+   "id": "009",
+   "cluster": "硬盒基础",
+   "title": "Rigid Boxes vs Paperboard Boxes: Which Should You Choose?",
+   "primary_link": "/rigid-boxes.html",
+   "slug": "rigid-boxes-vs-paperboard-boxes.html",
+   "cluster_code": "rigid-base"
+  },
+  {
+   "day": 33,
+   "id": "069",
+   "cluster": "印刷烫印",
+   "title": "How to Print White Logos on Black Gift Boxes",
+   "primary_link": "/hot-foil-stamping.html",
+   "slug": "print-white-logo-on-black-gift-box.html",
+   "cluster_code": "printing-foil"
+  },
+  {
+   "day": 33,
+   "id": "049",
+   "cluster": "价格成本",
+   "title": "How to Reduce Luxury Packaging Costs Without Losing Quality",
+   "primary_link": "/rigid-box-cost-pricing.html",
+   "slug": "reduce-luxury-packaging-costs.html",
+   "cluster_code": "cost-pricing"
+  },
+  {
+   "day": 34,
+   "id": "019",
+   "cluster": "磁吸盒",
+   "title": "Magnetic Boxes With Ribbon vs Without Ribbon",
+   "primary_link": "/magnetic-closure-rigid-boxes.html",
+   "slug": "magnetic-boxes-with-vs-without-ribbon.html",
+   "cluster_code": "magnetic"
+  },
+  {
+   "day": 34,
+   "id": "079",
+   "cluster": "内托保护",
+   "title": "What Is the Best Insert for Perfume Packaging?",
+   "primary_link": "/inserts.html",
+   "slug": "best-insert-for-perfume-packaging.html",
+   "cluster_code": "inserts"
+  },
+  {
+   "day": 34,
+   "id": "089",
+   "cluster": "行业尺寸",
+   "title": "What Are Standard Luxury Shoe Box Dimensions?",
+   "primary_link": "/industries.html",
+   "slug": "standard-luxury-shoe-box-dimensions.html",
+   "cluster_code": "industry-sizing"
+  },
+  {
+   "day": 35,
+   "id": "029",
+   "cluster": "折叠礼盒",
+   "title": "Why Do Luxury Clothing Brands Use Foldable Gift Boxes?",
+   "primary_link": "/collapsible-rigid-boxes.html",
+   "slug": "why-clothing-brands-use-foldable-gift-boxes.html",
+   "cluster_code": "collapsible"
+  },
+  {
+   "day": 35,
+   "id": "059",
+   "cluster": "面纸选材",
+   "title": "What Is the Best Paper for Luxury Gift Boxes?",
+   "primary_link": "/materials-and-finishes.html",
+   "slug": "best-paper-for-luxury-gift-boxes.html",
+   "cluster_code": "wrap-paper"
+  },
+  {
+   "day": 35,
+   "id": "119",
+   "cluster": "定制采购",
+   "title": "How to Approve a Custom Packaging Sample",
+   "primary_link": "/custom-box-samples.html",
+   "slug": "approve-custom-packaging-sample.html",
+   "cluster_code": "custom-sourcing"
+  },
+  {
+   "day": 36,
+   "id": "099",
+   "cluster": "品牌包装",
+   "title": "How to Create Luxury Packaging on a Budget",
+   "primary_link": "/luxury-gift-packaging.html",
+   "slug": "luxury-packaging-on-a-budget.html",
+   "cluster_code": "brand-packaging"
+  },
+  {
+   "day": 36,
+   "id": "109",
+   "cluster": "质量排查",
+   "title": "How to Protect Luxury Gift Boxes During Shipping",
+   "primary_link": "/quality-control.html",
+   "slug": "protect-gift-boxes-during-shipping.html",
+   "cluster_code": "quality-control"
+  },
+  {
+   "day": 36,
+   "id": "039",
+   "cluster": "结构对比",
+   "title": "Which Rigid Box Style Is Best for Luxury Products?",
+   "primary_link": "/drawer-rigid-boxes.html",
+   "slug": "best-rigid-box-style-for-luxury-products.html",
+   "cluster_code": "structure-compare"
+  },
+  {
+   "day": 37,
+   "id": "010",
+   "cluster": "硬盒基础",
+   "title": "How to Choose the Right Rigid Box for Your Product",
+   "primary_link": "/rigid-boxes.html",
+   "slug": "choose-right-rigid-box-for-your-product.html",
+   "cluster_code": "rigid-base"
+  },
+  {
+   "day": 37,
+   "id": "070",
+   "cluster": "印刷烫印",
+   "title": "What Is the Best Printing Method for Luxury Packaging?",
+   "primary_link": "/hot-foil-stamping.html",
+   "slug": "best-printing-method-luxury-packaging.html",
+   "cluster_code": "printing-foil"
+  },
+  {
+   "day": 37,
+   "id": "050",
+   "cluster": "价格成本",
+   "title": "Is It Cheaper to Manufacture Luxury Packaging in China?",
+   "primary_link": "/rigid-box-cost-pricing.html",
+   "slug": "is-it-cheaper-to-manufacture-packaging-in-china.html",
+   "cluster_code": "cost-pricing"
+  },
+  {
+   "day": 38,
+   "id": "020",
+   "cluster": "磁吸盒",
+   "title": "How to Choose Magnetic Gift Boxes for Clothing Brands",
+   "primary_link": "/magnetic-closure-rigid-boxes.html",
+   "slug": "magnetic-gift-boxes-for-clothing-brands.html",
+   "cluster_code": "magnetic"
+  },
+  {
+   "day": 38,
+   "id": "080",
+   "cluster": "内托保护",
+   "title": "How to Choose Eco-Friendly Packaging Inserts",
+   "primary_link": "/inserts.html",
+   "slug": "eco-friendly-packaging-inserts.html",
+   "cluster_code": "inserts"
+  },
+  {
+   "day": 38,
+   "id": "090",
+   "cluster": "行业尺寸",
+   "title": "What Size Gift Box Fits a Wine Bottle?",
+   "primary_link": "/industries.html",
+   "slug": "gift-box-size-for-wine-bottle.html",
+   "cluster_code": "industry-sizing"
+  },
+  {
+   "day": 39,
+   "id": "030",
+   "cluster": "折叠礼盒",
+   "title": "How Many Foldable Gift Boxes Fit in a 40HQ Container?",
+   "primary_link": "/collapsible-rigid-boxes.html",
+   "slug": "foldable-gift-boxes-40hq-container.html",
+   "cluster_code": "collapsible"
+  },
+  {
+   "day": 39,
+   "id": "060",
+   "cluster": "灰板厚度",
+   "title": "How to Choose Greyboard Thickness Based on Product Weight",
+   "primary_link": "/materials-and-finishes.html",
+   "slug": "greyboard-thickness-by-product-weight.html",
+   "cluster_code": "greyboard"
+  },
+  {
+   "day": 39,
+   "id": "120",
+   "cluster": "定制采购",
+   "title": "How to Calculate Shipping Costs for Rigid Boxes From China",
+   "primary_link": "/custom-box-samples.html",
+   "slug": "shipping-costs-rigid-boxes-from-china.html",
+   "cluster_code": "custom-sourcing"
+  },
+  {
+   "day": 40,
+   "id": "100",
+   "cluster": "品牌包装",
+   "title": "How to Choose Packaging for a High-End Brand",
+   "primary_link": "/luxury-gift-packaging.html",
+   "slug": "packaging-for-high-end-brand.html",
+   "cluster_code": "brand-packaging"
+  },
+  {
+   "day": 40,
+   "id": "110",
+   "cluster": "质量排查",
+   "title": "How to Inspect Rigid Boxes Before Shipment",
+   "primary_link": "/quality-control.html",
+   "slug": "inspect-rigid-boxes-before-shipment.html",
+   "cluster_code": "quality-control"
+  },
+  {
+   "day": 40,
+   "id": "040",
+   "cluster": "结构对比",
+   "title": "Which Gift Box Style Offers the Best Unboxing Experience?",
+   "primary_link": "/drawer-rigid-boxes.html",
+   "slug": "best-unboxing-experience-gift-box-style.html",
+   "cluster_code": "structure-compare"
+  }
+ ]
+}
