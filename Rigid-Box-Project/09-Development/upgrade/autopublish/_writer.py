@@ -66,9 +66,10 @@ def _today_beijing():
 
 
 def _day_from_date(d):
-    """Day number relative to plan start (2026-12-26 = day 1)."""
+    """Day number relative to plan start (2026-12-26 = day 1). Clamped to 1..40."""
     start = __import__("datetime").date(2026, 12, 26)
-    return (d - start).days + 1
+    day = (d - start).days + 1
+    return max(1, min(40, day))
 
 
 def plan_today(day=None):
@@ -175,4 +176,11 @@ def write_batch_for_today(day=None):
 
 
 if __name__ == "__main__":
-    write_batch_for_today()
+    import sys
+    _day = None
+    if len(sys.argv) > 1:
+        try:
+            _day = int(sys.argv[1])
+        except ValueError:
+            _day = None
+    write_batch_for_today(_day)
