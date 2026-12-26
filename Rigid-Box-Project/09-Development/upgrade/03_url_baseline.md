@@ -1,6 +1,6 @@
 # 现有 URL 基线（升级前快照，2026-12-24）
 
-- 页面总数：97 个 HTML（含 404.html）
+- 页面总数：100 个 HTML（含 404.html）
 - 数据来源：对 `site/*.html` 静态产物做正则解析（标题/描述/H1/canonical/robots/图片/内链/外链/CTA/词数）
 - 状态码：本地 `python -m http.server` 全部返回 200；线上 `https://rigidluxe.com/` 首页 200
 - 用途：作为升级前后对照基线；升级只新增页面与内部改造，**不删除任何有效 URL**
@@ -10,13 +10,14 @@
 | `404.html` | Page Not Found | RigidLuxe Packaging Co., Ltd. (46) | Page Not Found | 1 | 0 | 5 | 1 | 3 | 70 | 保留 |
 | `about.html` | About Us | RigidLuxe Packaging Co., Ltd. (40) | About Us | 23 | 0 | 116 | 8 | 11 | 1067 | 保留 |
 | `artwork-and-preflight.html` | Artwork &amp; Preflight Checklist | RigidLuxe (45) | Artwork &amp; Preflight Checklist | 4 | 0 | 29 | 7 | 12 | 283 | 保留 |
-| `blog.html` | Packaging Blog | RigidLuxe Packaging Co., Ltd. (46) | Packaging Notes for Global Buyers | 10 | 0 | 137 | 8 | 11 | 840 | 保留 |
+| `blog.html` | Packaging Blog | RigidLuxe Packaging Co., Ltd. (46) | Packaging Notes for Global Buyers | 13 | 0 | 146 | 8 | 11 | 944 | 保留 |
 | `board-paper-thickness.html` | Board &amp; Paper Thickness | RigidLuxe Packaging Co., Ltd. (59) | Board &amp; Paper Thickness | 4 | 0 | 29 | 7 | 12 | 290 | 保留 |
 | `book-style-rigid-boxes.html` | Book-Style Rigid Boxes | Hinged Cover Presentation Boxes ... (60) | Book-Style Rigid Boxes | 17 | 0 | 122 | 8 | 12 | 2172 | 保留 |
 | `bulk-orders.html` | Bulk Orders | RigidLuxe Packaging Co., Ltd. (43) | Bulk Orders | 4 | 0 | 118 | 8 | 12 | 852 | 保留 |
 | `candles-packaging.html` | Candle Packaging | Custom Rigid Box Packaging Solutions |... (60) | Candle Packaging | 8 | 0 | 117 | 7 | 9 | 1072 | 保留 |
 | `certificates.html` | Factory Certificates &amp; Compliance | RigidLuxe Packaging (59) | Certificates | 7 | 0 | 113 | 7 | 9 | 725 | 保留 |
 | `chocolate-packaging.html` | Chocolate Packaging | Custom Rigid Box Packaging Solution... (60) | Chocolate Packaging | 9 | 0 | 117 | 7 | 9 | 1062 | 保留 |
+| `collapsible-rigid-boxes-flat-packing.html` | Collapsible Rigid Boxes: When Does Flat Packing | RigidLuxe (59) | Collapsible Rigid Boxes: When Does Flat Packing  | 6 | 0 | 114 | 6 | 11 | 1227 | 保留 |
 | `collapsible-rigid-boxes.html` | Collapsible Rigid Boxes | Flat-Pack Rigid Boxes for Expor... (60) | Collapsible Rigid Boxes | 16 | 0 | 122 | 8 | 12 | 2180 | 保留 |
 | `consumer-goods-packaging.html` | Consumer Goods Packaging | RigidLuxe Packaging Co., Ltd. (56) | Consumer Goods Packaging | 5 | 0 | 114 | 7 | 9 | 880 | 保留 |
 | `contact.html` | Contact RigidLuxe Packaging | Get a Rigid Box Quote (51) | Contact RigidLuxe | 4 | 0 | 114 | 9 | 11 | 666 | 保留 |
@@ -33,6 +34,7 @@
 | `drawer-rigid-boxes.html` | Drawer Rigid Boxes | Sliding Tray &amp; Ribbon Pull Gift Box (64) | Drawer Rigid Boxes | 17 | 0 | 122 | 8 | 12 | 2190 | 保留 |
 | `electronics-packaging.html` | Electronics Packaging | RigidLuxe Packaging Co., Ltd. (53) | Electronics Packaging | 8 | 0 | 115 | 7 | 9 | 948 | 保留 |
 | `embossing-debossing.html` | Emboss &amp; Deboss | RigidLuxe Packaging Co., Ltd. (51) | Emboss &amp; Deboss | 5 | 0 | 116 | 7 | 9 | 900 | 保留 |
+| `embossing-vs-debossing-logo.html` | Embossing vs Debossing: Which Fits Your Logo? | RigidLuxe (57) | Embossing vs Debossing: Which Fits Your Logo? | 6 | 0 | 114 | 6 | 11 | 1307 | 保留 |
 | `equipment.html` | Factory Equipment &amp; Production Machines | RigidLuxe Pack (64) | Equipment &amp; Production Lines | 4 | 0 | 113 | 7 | 9 | 723 | 保留 |
 | `exhibitions.html` | Exhibitions | RigidLuxe Packaging (33) | Exhibitions | 4 | 0 | 113 | 7 | 9 | 620 | 保留 |
 | `export-documentation-guides.html` | Export Packing &amp; Documentation | RigidLuxe (46) | Export Packing &amp; Documentation | 14 | 0 | 116 | 8 | 11 | 1004 | 保留 |
@@ -56,6 +58,7 @@
 | `index.html` | Custom Rigid Box Manufacturer in China | RigidLuxe (50) | Custom Rigid Box Manufacturer in China | 17 | 0 | 143 | 7 | 10 | 1717 | 保留 |
 | `industries.html` | Rigid Box Packaging by Industry | RigidLuxe (43) | Rigid Box Packaging by Industry | 23 | 0 | 123 | 7 | 9 | 883 | 保留 |
 | `inserts.html` | Inserts &amp; Fit | RigidLuxe Packaging Co., Ltd. (49) | Inserts &amp; Fit | 8 | 0 | 114 | 7 | 9 | 928 | 保留 |
+| `jewelry-box-inserts-slots.html` | Jewelry Box Inserts: Slots for Rings, Studs and | RigidLuxe (59) | Jewelry Box Inserts: Slots for Rings, Studs and  | 6 | 0 | 114 | 6 | 11 | 1293 | 保留 |
 | `jewelry-packaging.html` | Jewelry Packaging | RigidLuxe Packaging Co., Ltd. (49) | Jewelry Packaging | 8 | 0 | 115 | 7 | 9 | 959 | 保留 |
 | `logistics-planning.html` | Export Packing &amp; Shipping | RigidLuxe Packaging Co., Ltd (61) | Export Packing &amp; Shipping | 4 | 0 | 118 | 8 | 12 | 842 | 保留 |
 | `luxury-gift-packaging.html` | Luxury Gift Packaging | RigidLuxe Packaging Co., Ltd. (53) | Luxury Gift Packaging | 10 | 0 | 115 | 7 | 9 | 966 | 保留 |

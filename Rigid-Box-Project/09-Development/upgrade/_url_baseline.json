@@ -52,12 +52,12 @@
   "h1": "Packaging Notes for Global Buyers",
   "canonical": "https://rigidluxe.com/blog.html",
   "robots": "index,follow",
-  "images": 10,
+  "images": 13,
   "missing_alt": 0,
-  "internal_links": 137,
+  "internal_links": 146,
   "external_links": 8,
   "cta": 11,
-  "words": 840
+  "words": 944
  },
  {
   "url": "board-paper-thickness.html",
@@ -148,6 +148,21 @@
   "external_links": 7,
   "cta": 9,
   "words": 1062
+ },
+ {
+  "url": "collapsible-rigid-boxes-flat-packing.html",
+  "title": "Collapsible Rigid Boxes: When Does Flat Packing | RigidLuxe",
+  "desc_len": 127,
+  "h1_count": 1,
+  "h1": "Collapsible Rigid Boxes: When Does Flat Packing Pay Off?",
+  "canonical": "https://rigidluxe.com/collapsible-rigid-boxes-flat-packing.html",
+  "robots": "index,follow",
+  "images": 6,
+  "missing_alt": 0,
+  "internal_links": 114,
+  "external_links": 6,
+  "cta": 11,
+  "words": 1227
  },
  {
   "url": "collapsible-rigid-boxes.html",
@@ -388,6 +403,21 @@
   "external_links": 7,
   "cta": 9,
   "words": 900
+ },
+ {
+  "url": "embossing-vs-debossing-logo.html",
+  "title": "Embossing vs Debossing: Which Fits Your Logo? | RigidLuxe",
+  "desc_len": 129,
+  "h1_count": 1,
+  "h1": "Embossing vs Debossing: Which Fits Your Logo?",
+  "canonical": "https://rigidluxe.com/embossing-vs-debossing-logo.html",
+  "robots": "index,follow",
+  "images": 6,
+  "missing_alt": 0,
+  "internal_links": 114,
+  "external_links": 6,
+  "cta": 11,
+  "words": 1307
  },
  {
   "url": "equipment.html",
@@ -733,6 +763,21 @@
   "external_links": 7,
   "cta": 9,
   "words": 928
+ },
+ {
+  "url": "jewelry-box-inserts-slots.html",
+  "title": "Jewelry Box Inserts: Slots for Rings, Studs and | RigidLuxe",
+  "desc_len": 124,
+  "h1_count": 1,
+  "h1": "Jewelry Box Inserts: Slots for Rings, Studs and Chains",
+  "canonical": "https://rigidluxe.com/jewelry-box-inserts-slots.html",
+  "robots": "index,follow",
+  "images": 6,
+  "missing_alt": 0,
+  "internal_links": 114,
+  "external_links": 6,
+  "cta": 11,
+  "words": 1293
  },
  {
   "url": "jewelry-packaging.html",
