@@ -2676,5 +2676,62 @@
     "avif": null
    }
   ]
+ },
+ "assets/images/auto/collapsible-rigid-boxes-flat-packing-hero.webp": {
+  "w": 1536,
+  "h": 1024,
+  "src": "assets/images/auto/collapsible-rigid-boxes-flat-packing-hero.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/collapsible-rigid-boxes-flat-packing-hero-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/collapsible-rigid-boxes-flat-packing-hero-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/auto/embossing-vs-debossing-logo-hero.webp": {
+  "w": 1536,
+  "h": 1024,
+  "src": "assets/images/auto/embossing-vs-debossing-logo-hero.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/embossing-vs-debossing-logo-hero-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/embossing-vs-debossing-logo-hero-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/auto/jewelry-box-inserts-slots-hero.webp": {
+  "w": 1536,
+  "h": 1024,
+  "src": "assets/images/auto/jewelry-box-inserts-slots-hero.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/jewelry-box-inserts-slots-hero-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/jewelry-box-inserts-slots-hero-480w.webp",
+    "avif": null
+   }
+  ]
  }
 }

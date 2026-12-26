@@ -5,10 +5,53 @@
  "total_target": 24,
  "per_day": 3,
  "total_days": 8,
- "last_completed_day": 0,
- "published_count": 0,
- "remaining_count": 24,
- "last_run_at": null,
- "history": [],
+ "last_completed_day": 1,
+ "published_count": 3,
+ "remaining_count": 21,
+ "last_run_at": "2026-12-26T10:20+08:00",
+ "history": [
+  {
+   "day": 1,
+   "id": "061",
+   "slug": "embossing-vs-debossing-logo.html",
+   "title": "Embossing vs Debossing: Which Fits Your Logo? | RigidLuxe",
+   "url": "https://rigidluxe.com/embossing-vs-debossing-logo",
+   "keyword": "embossing vs debossing",
+   "volume": 590,
+   "kd": 17,
+   "primary_link": "/embossing-debossing.html",
+   "status": "verified",
+   "notes": "Published and live on Cloudflare Pages; progress file push pending due to network",
+   "published_at": "2026-12-26T10:18+08:00"
+  },
+  {
+   "day": 1,
+   "id": "189",
+   "slug": "jewelry-box-inserts-slots.html",
+   "title": "Jewelry Box Inserts: Slots for Rings, Studs and | RigidLuxe",
+   "url": "https://rigidluxe.com/jewelry-box-inserts-slots",
+   "keyword": "jewelry box inserts",
+   "volume": 590,
+   "kd": 2,
+   "primary_link": "/inserts.html",
+   "status": "verified",
+   "notes": "Published and live on Cloudflare Pages; progress file push pending due to network",
+   "published_at": "2026-12-26T10:18+08:00"
+  },
+  {
+   "day": 1,
+   "id": "021",
+   "slug": "collapsible-rigid-boxes-flat-packing.html",
+   "title": "Collapsible Rigid Boxes: When Does Flat Packing | RigidLuxe",
+   "url": "https://rigidluxe.com/collapsible-rigid-boxes-flat-packing",
+   "keyword": "collapsible rigid boxes",
+   "volume": 210,
+   "kd": 19,
+   "primary_link": "/collapsible-rigid-boxes.html",
+   "status": "verified",
+   "notes": "Published and live on Cloudflare Pages; progress file push pending due to network",
+   "published_at": "2026-12-26T10:18+08:00"
+  }
+ ],
  "created_at": "2026-12-25T17:30:00+08:00"
 }
