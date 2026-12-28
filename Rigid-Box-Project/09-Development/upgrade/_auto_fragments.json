@@ -178,5 +178,197 @@
   ],
   "cta_title": "Ready to specify collapsible rigid boxes?",
   "cta_copy": "Send your product size, quantity, finish and destination. We reply with the next practical step."
+ },
+ "greyboard-for-rigid-boxes-specify.html": {
+  "meta": {
+   "id": "154",
+   "slug": "greyboard-for-rigid-boxes-specify.html",
+   "cluster": "D",
+   "keyword": "greyboard",
+   "title": "Greyboard for Rigid Boxes: How to Specify It | RigidLuxe",
+   "h1": "Greyboard for Rigid Boxes: How to Specify It",
+   "meta_desc": "Greyboard is not defined by gsm alone. Learn how to specify grammage, caliper and stiffness for a rigid box.",
+   "summary": "How to specify greyboard for rigid boxes so you describe grammage, measured thickness and stiffness consistently.",
+   "read_time": "7 min read",
+   "hero_image": "assets/images/auto/greyboard-for-rigid-boxes-specify-hero.webp",
+   "hero_alt": "Greyboard for Rigid Boxes: How to Specify It — custom rigid box reference",
+   "hero_caption": "AI-generated illustration of the box structure discussed in this guide.",
+   "links": [
+    {
+     "href": "/materials-and-finishes.html",
+     "anchor": "materials and finishes"
+    },
+    {
+     "href": "/rigid-boxes.html",
+     "anchor": "rigid box"
+    },
+    {
+     "href": "/paper-and-board.html",
+     "anchor": "paperboard and board"
+    },
+    {
+     "href": "/quote.html",
+     "anchor": "Request a quote"
+    }
+   ],
+   "related": [
+    {
+     "href": "/paper-and-board.html",
+     "title": "Paperboard & Board: Choose Grade and Thickness"
+    },
+    {
+     "href": "/materials-and-finishes.html",
+     "title": "Materials & Finishes: Plan Board, Wrap and Insert Together"
+    }
+   ],
+   "primary_link": "/materials-and-finishes.html",
+   "volume": 320,
+   "kd": 4
+  },
+  "body": "<section class=\"section white\"><div class=\"wrap article-grid article-grid-single\"><div class=\"article-main article-column\"><p class=\"eyebrow\">Buyer guide</p><h2>Direct answer</h2><p class=\"direct-answer\">Greyboard is specified by grammage, measured thickness and stiffness, and the three do not map one-to-one. A 1,200 gsm board can measure 1.8 mm or 2.5 mm depending on density and finish. Send your box maker the caliper you want in millimeters and the load the board must carry, not the gsm alone.</p><h2>Why gsm alone is not a specification</h2>\n<p>Greyboard is a recycled-content board used as the core of most <a href=\"/rigid-boxes.html\">rigid box</a>es. Factories often describe it by grammage (grams per square meter) because it is easy to weigh. But a higher gsm does not always mean a thicker wall, and thickness does not always mean a stiffer wall.</p>\n<p>Density, fiber length and the pressing process all change the relationship. Two 1,200 gsm boards from different mills can measure 1.8 mm and 2.5 mm, and the thinner one can be stiffer if it is denser. That is why a <a href=\"/rigid-boxes.html\">rigid box</a> RFQ should ask for caliper in millimeters and a stiffness check, not only gsm.</p>\n<figure class=\"article-figure\"><img src=\"assets/images/paperboard-board-samples.webp\" alt=\"Stacked paperboard and greyboard samples showing different calipers.\" width=\"1200\" height=\"800\" loading=\"lazy\"><figcaption>Board samples of different calipers. The right grade is confirmed with a physical sample.</figcaption></figure>\n<h2>Grammage, caliper and stiffness as a system</h2>\n<p>Use all three numbers together. Grammage controls raw-material cost and sheet weight. Caliper controls wall thickness, which affects inside clearance and how the box feels. Stiffness controls how much the wall bends under load or pressure.</p>\n<p>If you change one, check the other two. A thicker board increases outside dimensions and can change lid fit. A denser board at the same thickness may feel harder but can be harder to wrap cleanly at sharp corners.</p>\n<div class=\"table-scroll\"><table class=\"article-table\"><thead><tr><th>Property</th><th>What it measures</th><th>Boxing implication</th></tr></thead><tbody><tr><td>Gsm (g/m²)</td><td>Mass per unit area</td><td>Cost, sheet handling, approximate stiffness</td></tr><tr><td>Caliper (mm)</td><td>Measured thickness</td><td>Wall build, inside vs outside dimensions</td></tr><tr><td>Taber stiffness</td><td>Resistance to bending</td><td>Stacking strength and lid feel</td></tr></tbody></table></div><p class=\"table-note\">How greyboard properties map to box performance. Values are typical ranges; confirm with your supplier.</p>\n<h2>A sample RFQ line you can copy</h2>\n<p>When you send a brief, include the box size, product weight and the wall thickness you expect. Then ask the factory to confirm the board grade, measured caliper and whether the stiffness is adequate for your stacking and shipping plan.</p>\n<p>Example: <a href=\"/rigid-boxes.html\">rigid box</a> 120 × 80 × 45 mm, product weight 0.4 kg, expected wall caliper 2.0 ± 0.2 mm, to be stacked 6 high in export carton. Please specify gsm, measured caliper and confirm board stiffness is suitable for 6-high stacking.</p>\n<p class=\"article-inline-cta\"><a class=\"btn\" href=\"/quote.html#rfq-form\" data-cta-event=\"article_inline_quote\">Request a greyboard sample specification</a></p>\n<h2>How to inspect a greyboard sample</h2>\n<p>Hold a cut edge to the light and look for voids or delamination between layers. Press a corner and then the flat panel: a good board springs back without a permanent dent. Check the caliper with a micrometer at three points, not one, because board thickness can vary across the sheet.</p>\n<p>If the box will be laminated or foil-stamped, test the board with the same wrap paper and finish sequence. The board can change how the wrap creases at corners and how the foil releases across the surface.</p></div><aside class=\"blog-sidebar\" aria-label=\"Author and contact\"><div class=\"sidebar-card blog-contact-card\"><span class=\"blog-side-label\">Talk to the factory</span><h3>Have a packaging question?</h3><p>Send your product size, box structure, quantity and destination. We reply with the next practical step.</p><a class=\"btn gold\" href=\"/quote.html\" data-cta-event=\"blog_sidebar_quote\">Request a Quote</a><div class=\"blog-side-block blog-side-related\"><h3>More articles</h3><ul class=\"blog-side-links\"><li><a href=\"/paper-and-board.html\">Paperboard &amp; Board: Choose Grade and Thickness</a></li><li><a href=\"/materials-and-finishes.html\">Materials &amp; Finishes: Plan Board, Wrap and Insert Together</a></li></ul></div></div></aside></div></section><section class=\"article-column\"><h2>Frequently asked questions</h2><div class=\"faq-list\"><details class=\"faq-item\"><summary>Is chipboard the same as greyboard?</summary><p>Chipboard and greyboard are similar recycled-content boards. Some factories use the names interchangeably. Ask for the measured caliper and stiffness to compare them directly.</p></details><details class=\"faq-item\"><summary>Can I use gsm to calculate wall thickness?</summary><p>No. Gsm and thickness are related by density, which changes by mill and grade. Always request the measured caliper in millimeters.</p></details><details class=\"faq-item\"><summary>Does a thicker board always mean a stronger box?</summary><p>Not always. Stiffness also depends on board density and construction. A dense, thinner board can outperform a thick, low-density board.</p></details></div></section>",
+  "faqs": [
+   [
+    "Is chipboard the same as greyboard?",
+    "Chipboard and greyboard are similar recycled-content boards. Some factories use the names interchangeably. Ask for the measured caliper and stiffness to compare them directly."
+   ],
+   [
+    "Can I use gsm to calculate wall thickness?",
+    "No. Gsm and thickness are related by density, which changes by mill and grade. Always request the measured caliper in millimeters."
+   ],
+   [
+    "Does a thicker board always mean a stronger box?",
+    "Not always. Stiffness also depends on board density and construction. A dense, thinner board can outperform a thick, low-density board."
+   ]
+  ],
+  "cta_title": "Ready to specify greyboard?",
+  "cta_copy": "Send your product size, quantity, finish and destination. We reply with the next practical step."
+ },
+ "shoe-box-dimensions-fit-chart.html": {
+  "meta": {
+   "id": "089",
+   "slug": "shoe-box-dimensions-fit-chart.html",
+   "cluster": "E",
+   "keyword": "shoe box dimensions",
+   "title": "Shoe Box Dimensions: Fit Charts for Footwear | RigidLuxe",
+   "h1": "Shoe Box Dimensions: Fit Charts for Footwear Brands",
+   "meta_desc": "Shoe box dimensions come from the shoe, not a size chart. See how to add tissue, clearance and board thickness.",
+   "summary": "A fit-chart approach to shoe box dimensions: measure the shoe, add allowance, then derive inside and outside sizes.",
+   "read_time": "7 min read",
+   "hero_image": "assets/images/auto/shoe-box-dimensions-fit-chart-hero.webp",
+   "hero_alt": "Shoe Box Dimensions: Fit Charts for Footwear Brands — custom rigid box reference",
+   "hero_caption": "AI-generated illustration of the box structure discussed in this guide.",
+   "links": [
+    {
+     "href": "/shoes-packaging.html",
+     "anchor": "shoes packaging"
+    },
+    {
+     "href": "/two-piece-rigid-boxes.html",
+     "anchor": "two-piece rigid boxes"
+    },
+    {
+     "href": "/top-10-shoe-box-manufacturers.html",
+     "anchor": "shoe box manufacturers"
+    },
+    {
+     "href": "/quote.html",
+     "anchor": "Request a quote"
+    }
+   ],
+   "related": [
+    {
+     "href": "/shoes-packaging.html",
+     "title": "Shoes Packaging: Rigid Shoeboxes for Premium Footwear"
+    },
+    {
+     "href": "/top-10-shoe-box-manufacturers.html",
+     "title": "Top 10 Shoe Box Manufacturers: A Buyer's Shortlist"
+    }
+   ],
+   "primary_link": "/shoes-packaging.html",
+   "volume": 1600,
+   "kd": 10
+  },
+  "body": "<section class=\"section white\"><div class=\"wrap article-grid article-grid-single\"><div class=\"article-main article-column\"><p class=\"eyebrow\">Buyer guide</p><h2>Direct answer</h2><p class=\"direct-answer\">Shoe box dimensions come from the shoe, not from a size chart. Measure the shoe in the orientation it will sit in the box, add tissue and dust-bag allowance, then add board thickness on every side. A men&#x27;s size 10 runner and a size 10 heel need different boxes even though the size label matches.</p><h2>Start with the shoe, not with a size label</h2>\n<p>A men's size 10 running shoe and a men's size 10 dress shoe do not share the same outline. One is wider at the toe and one is higher at the heel. The box length, width and height must come from the actual shoe in the orientation it will sit.</p>\n<p>The most common orientation is sole-down with the toe pointing to the front wall. Some limited-edition boxes place the shoe on its side for a reveal, which changes which dimension is width and which is height. Confirm the orientation before the dieline is drawn.</p>\n<figure class=\"article-figure\"><img src=\"assets/images/article-shoe-box-two-piece.webp\" alt=\"A two-piece rigid shoebox with the lid lifted, showing the interior fit.\" width=\"1200\" height=\"800\" loading=\"lazy\"><figcaption>Two-piece rigid shoebox layout. The right box size is confirmed with the actual shoe and accessories.</figcaption></figure>\n<h2>Add allowance for tissue, dust bag and air gap</h2>\n<p>After measuring the shoe, add clearance on all six sides. A dust bag adds 2-5 mm depending on fabric. Tissue adds 1-3 mm per layer. A small air gap stops the shoe from pressing the lid when the box is closed.</p>\n<p>Do not round up to the nearest standard size until the allowance is included. Rounding first and then adding tissue is a common reason a shoe box ends up too large or the lid bows.</p>\n<div class=\"table-scroll\"><table class=\"article-table\"><thead><tr><th>Dimension</th><th>Shoe measure</th><th>Allowance</th><th>Inside box size</th><th>Outside box size</th></tr></thead><tbody><tr><td>Length</td><td>280 mm</td><td>+ 6 mm tissue/dust bag</td><td>286 mm</td><td>≈ 292 mm (add 6 mm wall)</td></tr><tr><td>Width</td><td>110 mm</td><td>+ 5 mm air + tissue</td><td>115 mm</td><td>≈ 121 mm (add 6 mm wall)</td></tr><tr><td>Height</td><td>100 mm</td><td>+ 8 mm tissue/lid gap</td><td>108 mm</td><td>≈ 114 mm (add 6 mm wall)</td></tr></tbody></table></div><p class=\"table-note\">Shoe box inside-dimension build-up (example: one low-top sneaker, sole-down, with tissue and dust bag). All values in millimeters; convert by dividing by 25.4 for inches.</p>\n<h2>From inside size to outside size</h2>\n<p>The inside box size is the product envelope plus allowance. The outside size adds board and wrap thickness on every side. For a two-piece box, add twice the wall thickness to both length and width, and add the base wall plus the lid wall plus clearance to the height.</p>\n<p>If the base uses 2.0 mm greyboard plus 0.15 mm wrap on each face, the wall build is roughly 2.3 mm per side. A lid with a 1.5 mm board plus wrap adds roughly 1.8 mm. These numbers change with board grade and wrap weight; always confirm with the factory sample.</p>\n<p class=\"article-inline-cta\"><a class=\"btn\" href=\"/quote.html#rfq-form\" data-cta-event=\"article_inline_quote\">Send your shoe size range for a box brief</a></p>\n<h2>Test the finished box, not the drawing</h2>\n<p>Put the shoe, dust bag and tissue inside the sample box. Close the lid, lift it, shake it gently, then open it again. The shoe should return to the same position and the lid should close without force.</p>\n<p>If the lid bows outward, either the insert is too tall or the clearance is too small. If the shoe slides, add a paper insert or tissue nest to hold the heel.</p>\n<ul><li>Measure the largest shoe in the size range, not only the average.</li><li>Record whether the shoe sits sole-down or on its side.</li><li>Add dust-bag and tissue thickness to the shoe envelope.</li><li>Add board and wrap thickness to every side to get outside dimensions.</li><li>Test the sample with the shoe inserted and the box shaken.</li></ul></div><aside class=\"blog-sidebar\" aria-label=\"Author and contact\"><div class=\"sidebar-card blog-contact-card\"><span class=\"blog-side-label\">Talk to the factory</span><h3>Have a packaging question?</h3><p>Send your product size, box structure, quantity and destination. We reply with the next practical step.</p><a class=\"btn gold\" href=\"/quote.html\" data-cta-event=\"blog_sidebar_quote\">Request a Quote</a><div class=\"blog-side-block blog-side-related\"><h3>More articles</h3><ul class=\"blog-side-links\"><li><a href=\"/shoes-packaging.html\">Shoes Packaging: Rigid Shoeboxes for Premium Footwear</a></li><li><a href=\"/top-10-shoe-box-manufacturers.html\">Top 10 Shoe Box Manufacturers: A Buyer&#x27;s Shortlist</a></li></ul></div></div></aside></div></section><section class=\"article-column\"><h2>Frequently asked questions</h2><div class=\"faq-list\"><details class=\"faq-item\"><summary>Can one shoe box fit a whole size run?</summary><p>Usually no. A box sized for the largest shoe will leave too much air for the smallest. If one box must cover a range, size for the largest and add a filler for smaller sizes.</p></details><details class=\"faq-item\"><summary>Should I specify inside or outside dimensions?</summary><p>State inside dimensions as the product fit requirement and ask the factory to confirm outside dimensions. This prevents confusion over wall thickness.</p></details><details class=\"faq-item\"><summary>Is a rigid shoe box strong enough to ship as an outer carton?</summary><p>No. A rigid shoe box is a presentation pack. Plan a separate tested outer carton for parcel shipping.</p></details></div></section>",
+  "faqs": [
+   [
+    "Can one shoe box fit a whole size run?",
+    "Usually no. A box sized for the largest shoe will leave too much air for the smallest. If one box must cover a range, size for the largest and add a filler for smaller sizes."
+   ],
+   [
+    "Should I specify inside or outside dimensions?",
+    "State inside dimensions as the product fit requirement and ask the factory to confirm outside dimensions. This prevents confusion over wall thickness."
+   ],
+   [
+    "Is a rigid shoe box strong enough to ship as an outer carton?",
+    "No. A rigid shoe box is a presentation pack. Plan a separate tested outer carton for parcel shipping."
+   ]
+  ],
+  "cta_title": "Ready to specify shoe box dimensions?",
+  "cta_copy": "Send your product size, quantity, finish and destination. We reply with the next practical step."
+ },
+ "custom-gift-boxes-with-logo-sample-approval.html": {
+  "meta": {
+   "id": "115",
+   "slug": "custom-gift-boxes-with-logo-sample-approval.html",
+   "cluster": "F",
+   "keyword": "custom gift boxes with logo",
+   "title": "Custom Gift Boxes With Logo: A Sample Approval | RigidLuxe",
+   "h1": "Custom Gift Boxes With Logo: A Sample Approval Guide",
+   "meta_desc": "Custom gift boxes with a logo need artwork, dieline, color proof and signed sample approvals. Read the full guide.",
+   "summary": "A four-checkpoint sample approval guide for custom gift boxes with a printed or stamped logo.",
+   "read_time": "7 min read",
+   "hero_image": "assets/images/auto/custom-gift-boxes-with-logo-sample-approval-hero.webp",
+   "hero_alt": "Custom Gift Boxes With Logo: A Sample Approval Guide — custom rigid box reference",
+   "hero_caption": "AI-generated illustration of the box structure discussed in this guide.",
+   "links": [
+    {
+     "href": "/custom-printing.html",
+     "anchor": "custom printing"
+    },
+    {
+     "href": "/custom-box-samples.html",
+     "anchor": "custom box samples"
+    },
+    {
+     "href": "/sampling-and-production-approval.html",
+     "anchor": "sample approval"
+    },
+    {
+     "href": "/quote.html",
+     "anchor": "Request a quote"
+    }
+   ],
+   "related": [
+    {
+     "href": "/custom-printing.html",
+     "title": "Custom Printing: Artwork, Color and Finish"
+    },
+    {
+     "href": "/custom-box-samples.html",
+     "title": "Custom Box Samples: Structure, Finish, Insert, Approval"
+    }
+   ],
+   "primary_link": "/custom-printing.html",
+   "volume": 480,
+   "kd": 18
+  },
+  "body": "<section class=\"section white\"><div class=\"wrap article-grid article-grid-single\"><div class=\"article-main article-column\"><p class=\"eyebrow\">Buyer guide</p><h2>Direct answer</h2><p class=\"direct-answer\">A custom gift box with a logo is approved in four checkpoints: artwork file, logo position on the dieline, color proof, and the finished signed sample. Skipping the third or fourth checkpoint is what produces boxes that look right on screen and wrong in the hand. Approve each in writing before production.</p><h2>Four checkpoints, not one</h2>\n<p>A custom gift box with a logo is approved in four stages: the artwork file, the logo position on the dieline, the color proof, and the finished signed sample. Each stage catches a different class of error. Skipping one is what turns a good screen design into a bad box.</p>\n<p>The artwork file confirms vector quality, color references and minimum line weights. The dieline proof confirms the logo will sit where you expect after the box is wrapped. The color proof confirms how the print or foil reads on the actual paper. The signed sample confirms everything together.</p>\n<figure class=\"article-figure\"><img src=\"assets/images/sample-flat-print-rigidluxe.webp\" alt=\"A flat printed proof sample next to a finished rigid box for comparison.\" width=\"1200\" height=\"800\" loading=\"lazy\"><figcaption>Flat print proof sample next to a finished rigid box. Production is confirmed against an approved sample.</figcaption></figure>\n<h2>Artwork file checklist</h2>\n<p>Send vector logos in AI, PDF or EPS format with fonts outlined. Include Pantone or CMYK color references and note any metallic or spot-color requirements. Raster images should be at least 300 dpi at final print size.</p>\n<p>Check that thin lines and small type meet the printer's minimums. A 0.25 mm hairline can fill in or break up on textured paper. If the logo will be embossed or foil-stamped, ask for a separate die-line layer.</p>\n<div class=\"table-scroll\"><table class=\"article-table\"><thead><tr><th>Element</th><th>Requirement</th><th>Why it matters</th></tr></thead><tbody><tr><td>Logo file</td><td>Vector, fonts outlined</td><td>Scales cleanly to die size without pixelation</td></tr><tr><td>Color reference</td><td>Pantone or CMYK values</td><td>Controls how the factory mixes ink or chooses foil</td></tr><tr><td>Minimum line weight</td><td>≥ 0.25 mm for print; ≥ 0.35 mm for foil/emboss</td><td>Prevents fill-in or weak edges</td></tr><tr><td>Dieline layer</td><td>Separate layer showing logo position</td><td>Prevents centering errors after wrapping</td></tr></tbody></table></div><p class=\"table-note\">Artwork requirements for logo production on a rigid gift box.</p>\n<h2>Dieline, color proof and signed sample</h2>\n<p>The dieline proof is a flat drawing of the box net with the logo position marked. Check it against the actual box size, not the render. A logo that looks centered on screen can drift once the paper wraps around the corner.</p>\n<p>The color proof is made on the production wrap paper. It is the only way to see how ink, foil or lamination interact with the paper texture. Approve it in writing with the paper batch noted. The signed sample is the production reference. Keep it sealed and labeled with the artwork version, date and any exceptions.</p>\n<p class=\"article-inline-cta\"><a class=\"btn\" href=\"/quote.html#rfq-form\" data-cta-event=\"article_inline_quote\">Request a logo sample approval plan</a></p>\n<h2>What to record in your approval log</h2>\n<p>Keep one record per order. Note the artwork file name and version, the approved dieline date, the color proof paper batch, and the signed sample ID. If production drifts, this log is the reference that gets you back on target.</p>\n<p>Send the approval log to the factory before mass production starts. A factory that knows exactly which sample to match is far less likely to produce a mismatch.</p>\n<ul><li>Artwork file name and version number</li><li>Approved dieline with logo position and dimensions</li><li>Color proof signed off with paper batch</li><li>Finished signed sample with date and exceptions noted</li></ul></div><aside class=\"blog-sidebar\" aria-label=\"Author and contact\"><div class=\"sidebar-card blog-contact-card\"><span class=\"blog-side-label\">Talk to the factory</span><h3>Have a packaging question?</h3><p>Send your product size, box structure, quantity and destination. We reply with the next practical step.</p><a class=\"btn gold\" href=\"/quote.html\" data-cta-event=\"blog_sidebar_quote\">Request a Quote</a><div class=\"blog-side-block blog-side-related\"><h3>More articles</h3><ul class=\"blog-side-links\"><li><a href=\"/custom-printing.html\">Custom Printing: Artwork, Color and Finish</a></li><li><a href=\"/custom-box-samples.html\">Custom Box Samples: Structure, Finish, Insert, Approval</a></li></ul></div></div></aside></div></section><section class=\"article-column\"><h2>Frequently asked questions</h2><div class=\"faq-list\"><details class=\"faq-item\"><summary>Can I approve a logo box by photo only?</summary><p>A photo is useful for a quick check, but color, texture, depth and fit need a physical sample. Always sign a finished sample before production.</p></details><details class=\"faq-item\"><summary>What if the logo wraps around a corner?</summary><p>Mark the wrap point on the dieline and ask for a folded proof. Logos that cross corners need extra clearance so they do not distort.</p></details><details class=\"faq-item\"><summary>Who keeps the signed sample?</summary><p>Both you and the factory should keep a sealed, labeled sample. The factory sample is the production target; your sample is the receipt.</p></details></div></section>",
+  "faqs": [
+   [
+    "Can I approve a logo box by photo only?",
+    "A photo is useful for a quick check, but color, texture, depth and fit need a physical sample. Always sign a finished sample before production."
+   ],
+   [
+    "What if the logo wraps around a corner?",
+    "Mark the wrap point on the dieline and ask for a folded proof. Logos that cross corners need extra clearance so they do not distort."
+   ],
+   [
+    "Who keeps the signed sample?",
+    "Both you and the factory should keep a sealed, labeled sample. The factory sample is the production target; your sample is the receipt."
+   ]
+  ],
+  "cta_title": "Ready to specify custom gift boxes with logo?",
+  "cta_copy": "Send your product size, quantity, finish and destination. We reply with the next practical step."
  }
 }

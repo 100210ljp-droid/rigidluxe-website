@@ -1,6 +1,6 @@
 # 现有 URL 基线（升级前快照，2026-12-24）
 
-- 页面总数：100 个 HTML（含 404.html）
+- 页面总数：103 个 HTML（含 404.html）
 - 数据来源：对 `site/*.html` 静态产物做正则解析（标题/描述/H1/canonical/robots/图片/内链/外链/CTA/词数）
 - 状态码：本地 `python -m http.server` 全部返回 200；线上 `https://rigidluxe.com/` 首页 200
 - 用途：作为升级前后对照基线；升级只新增页面与内部改造，**不删除任何有效 URL**
@@ -10,7 +10,7 @@
 | `404.html` | Page Not Found | RigidLuxe Packaging Co., Ltd. (46) | Page Not Found | 1 | 0 | 5 | 1 | 3 | 70 | 保留 |
 | `about.html` | About Us | RigidLuxe Packaging Co., Ltd. (40) | About Us | 23 | 0 | 116 | 8 | 11 | 1067 | 保留 |
 | `artwork-and-preflight.html` | Artwork &amp; Preflight Checklist | RigidLuxe (45) | Artwork &amp; Preflight Checklist | 4 | 0 | 29 | 7 | 12 | 283 | 保留 |
-| `blog.html` | Packaging Blog | RigidLuxe Packaging Co., Ltd. (46) | Packaging Notes for Global Buyers | 13 | 0 | 146 | 8 | 11 | 944 | 保留 |
+| `blog.html` | Packaging Blog | RigidLuxe Packaging Co., Ltd. (46) | Packaging Notes for Global Buyers | 16 | 0 | 155 | 8 | 11 | 1036 | 保留 |
 | `board-paper-thickness.html` | Board &amp; Paper Thickness | RigidLuxe Packaging Co., Ltd. (59) | Board &amp; Paper Thickness | 4 | 0 | 29 | 7 | 12 | 290 | 保留 |
 | `book-style-rigid-boxes.html` | Book-Style Rigid Boxes | Hinged Cover Presentation Boxes ... (60) | Book-Style Rigid Boxes | 17 | 0 | 122 | 8 | 12 | 2172 | 保留 |
 | `bulk-orders.html` | Bulk Orders | RigidLuxe Packaging Co., Ltd. (43) | Bulk Orders | 4 | 0 | 118 | 8 | 12 | 852 | 保留 |
@@ -24,6 +24,7 @@
 | `corporate-gift-packaging.html` | Corporate Gift Packaging | RigidLuxe Packaging Co., Ltd. (56) | Corporate Gift Packaging | 9 | 0 | 115 | 7 | 9 | 960 | 保留 |
 | `cosmetic-packaging.html` | Cosmetic Packaging | RigidLuxe Packaging Co., Ltd. (50) | Cosmetic Packaging | 8 | 0 | 115 | 7 | 9 | 956 | 保留 |
 | `custom-box-samples.html` | Custom Box Samples | RigidLuxe Packaging Co., Ltd. (50) | Custom Box Samples | 7 | 0 | 117 | 8 | 12 | 867 | 保留 |
+| `custom-gift-boxes-with-logo-sample-approval.html` | Custom Gift Boxes With Logo: A Sample Approval | RigidLuxe (58) | Custom Gift Boxes With Logo: A Sample Approval G | 6 | 0 | 114 | 6 | 11 | 1303 | 保留 |
 | `custom-printing.html` | Custom Printing | RigidLuxe Packaging Co., Ltd. (47) | Custom Printing | 6 | 0 | 117 | 8 | 12 | 869 | 保留 |
 | `custom-process.html` | Custom Rigid Box Process: From Brief to Shipment | RigidLuxe (60) | Custom Process | 10 | 0 | 113 | 7 | 9 | 698 | 保留 |
 | `custom-rigid-box-design.html` | Custom Rigid Box Design | RigidLuxe Packaging Co., Ltd. (55) | Custom Rigid Box Design | 8 | 0 | 118 | 8 | 12 | 910 | 保留 |
@@ -47,6 +48,7 @@
 | `foam-versus-paper-inserts.html` | Paper vs Foam Inserts | RigidLuxe Packaging Co., Ltd. (53) | Paper vs Foam Inserts | 4 | 0 | 29 | 7 | 12 | 284 | 保留 |
 | `gallery.html` | Product &amp; Factory Gallery | RigidLuxe Packaging Co., Ltd (61) | Product &amp; Factory Gallery | 49 | 0 | 113 | 7 | 9 | 873 | 保留 |
 | `global-packaging-solutions.html` | Global Packaging Solutions | RigidLuxe Packaging Co., Ltd. (58) | Global Packaging Solutions | 14 | 0 | 117 | 8 | 11 | 1027 | 保留 |
+| `greyboard-for-rigid-boxes-specify.html` | Greyboard for Rigid Boxes: How to Specify It | RigidLuxe (56) | Greyboard for Rigid Boxes: How to Specify It | 6 | 0 | 114 | 6 | 11 | 1270 | 保留 |
 | `guides.html` | Rigid Box Buying Guides | RigidLuxe Packaging Co., Ltd. (55) | Rigid Box Buying Guides | 4 | 0 | 123 | 7 | 9 | 753 | 保留 |
 | `hair-extensions-packaging.html` | Hair Extensions Packaging | Custom Rigid Box Packaging So... (60) | Hair Extensions Packaging | 8 | 0 | 117 | 7 | 9 | 1022 | 保留 |
 | `hats-packaging.html` | Hat Packaging | Custom Rigid Box Packaging Solutions | Ri... (60) | Hat Packaging | 7 | 0 | 117 | 7 | 9 | 1052 | 保留 |
@@ -90,6 +92,7 @@
 | `search.html` | Search RigidLuxe Packaging | Boxes, Materials &amp; Guides (58) | Search results | 4 | 0 | 109 | 5 | 4 | 525 | 保留 |
 | `services.html` | Custom Packaging Services: OEM, ODM &amp; Design | RigidLuxe (60) | Packaging Services | 4 | 0 | 120 | 7 | 9 | 687 | 保留 |
 | `shipping-delivery.html` | Shipping &amp; Delivery: 40HQ Loading, CBM &amp; Incoterms | (68) | Shipping &amp; Delivery | 4 | 0 | 114 | 7 | 9 | 1031 | 保留 |
+| `shoe-box-dimensions-fit-chart.html` | Shoe Box Dimensions: Fit Charts for Footwear | RigidLuxe (56) | Shoe Box Dimensions: Fit Charts for Footwear Bra | 6 | 0 | 114 | 6 | 11 | 1375 | 保留 |
 | `shoes-packaging.html` | Shoes Packaging | Custom Rigid Box Packaging Solutions | ... (60) | Shoes Packaging | 9 | 0 | 117 | 7 | 9 | 1043 | 保留 |
 | `shoulder-neck-rigid-boxes.html` | Shoulder-Neck Rigid Boxes | Stepped Lid Reveal Gift Boxes... (60) | Shoulder-Neck Rigid Boxes | 17 | 0 | 122 | 8 | 12 | 2163 | 保留 |
 | `skincare-packaging.html` | Skincare Packaging | RigidLuxe Packaging Co., Ltd. (50) | Skincare Packaging | 10 | 0 | 115 | 7 | 9 | 959 | 保留 |

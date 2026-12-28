@@ -124,5 +124,143 @@
     "anchor": "Request a quote"
    }
   ]
+ },
+ "greyboard-for-rigid-boxes-specify.html": {
+  "id": "154",
+  "slug": "greyboard-for-rigid-boxes-specify.html",
+  "cluster": "D",
+  "keyword": "greyboard",
+  "title": "Greyboard for Rigid Boxes: How to Specify It | RigidLuxe",
+  "h1": "Greyboard for Rigid Boxes: How to Specify It",
+  "meta_desc": "Greyboard is not defined by gsm alone. Learn how to specify grammage, caliper and stiffness for a rigid box.",
+  "summary": "How to specify greyboard for rigid boxes so you describe grammage, measured thickness and stiffness consistently.",
+  "read_time": "7 min read",
+  "hero_image": "assets/images/auto/greyboard-for-rigid-boxes-specify-hero.webp",
+  "hero_alt": "Greyboard for Rigid Boxes: How to Specify It — custom rigid box reference",
+  "hero_caption": "AI-generated illustration of the box structure discussed in this guide.",
+  "date": "2026-12-28",
+  "related": [
+   {
+    "href": "/paper-and-board.html",
+    "title": "Paperboard & Board: Choose Grade and Thickness"
+   },
+   {
+    "href": "/materials-and-finishes.html",
+    "title": "Materials & Finishes: Plan Board, Wrap and Insert Together"
+   }
+  ],
+  "primary_link": "/materials-and-finishes.html",
+  "volume": 320,
+  "kd": 4,
+  "links": [
+   {
+    "href": "/materials-and-finishes.html",
+    "anchor": "materials and finishes"
+   },
+   {
+    "href": "/rigid-boxes.html",
+    "anchor": "rigid box"
+   },
+   {
+    "href": "/paper-and-board.html",
+    "anchor": "paperboard and board"
+   },
+   {
+    "href": "/quote.html",
+    "anchor": "Request a quote"
+   }
+  ]
+ },
+ "shoe-box-dimensions-fit-chart.html": {
+  "id": "089",
+  "slug": "shoe-box-dimensions-fit-chart.html",
+  "cluster": "E",
+  "keyword": "shoe box dimensions",
+  "title": "Shoe Box Dimensions: Fit Charts for Footwear | RigidLuxe",
+  "h1": "Shoe Box Dimensions: Fit Charts for Footwear Brands",
+  "meta_desc": "Shoe box dimensions come from the shoe, not a size chart. See how to add tissue, clearance and board thickness.",
+  "summary": "A fit-chart approach to shoe box dimensions: measure the shoe, add allowance, then derive inside and outside sizes.",
+  "read_time": "7 min read",
+  "hero_image": "assets/images/auto/shoe-box-dimensions-fit-chart-hero.webp",
+  "hero_alt": "Shoe Box Dimensions: Fit Charts for Footwear Brands — custom rigid box reference",
+  "hero_caption": "AI-generated illustration of the box structure discussed in this guide.",
+  "date": "2026-12-28",
+  "related": [
+   {
+    "href": "/shoes-packaging.html",
+    "title": "Shoes Packaging: Rigid Shoeboxes for Premium Footwear"
+   },
+   {
+    "href": "/top-10-shoe-box-manufacturers.html",
+    "title": "Top 10 Shoe Box Manufacturers: A Buyer's Shortlist"
+   }
+  ],
+  "primary_link": "/shoes-packaging.html",
+  "volume": 1600,
+  "kd": 10,
+  "links": [
+   {
+    "href": "/shoes-packaging.html",
+    "anchor": "shoes packaging"
+   },
+   {
+    "href": "/two-piece-rigid-boxes.html",
+    "anchor": "two-piece rigid boxes"
+   },
+   {
+    "href": "/top-10-shoe-box-manufacturers.html",
+    "anchor": "shoe box manufacturers"
+   },
+   {
+    "href": "/quote.html",
+    "anchor": "Request a quote"
+   }
+  ]
+ },
+ "custom-gift-boxes-with-logo-sample-approval.html": {
+  "id": "115",
+  "slug": "custom-gift-boxes-with-logo-sample-approval.html",
+  "cluster": "F",
+  "keyword": "custom gift boxes with logo",
+  "title": "Custom Gift Boxes With Logo: A Sample Approval | RigidLuxe",
+  "h1": "Custom Gift Boxes With Logo: A Sample Approval Guide",
+  "meta_desc": "Custom gift boxes with a logo need artwork, dieline, color proof and signed sample approvals. Read the full guide.",
+  "summary": "A four-checkpoint sample approval guide for custom gift boxes with a printed or stamped logo.",
+  "read_time": "7 min read",
+  "hero_image": "assets/images/auto/custom-gift-boxes-with-logo-sample-approval-hero.webp",
+  "hero_alt": "Custom Gift Boxes With Logo: A Sample Approval Guide — custom rigid box reference",
+  "hero_caption": "AI-generated illustration of the box structure discussed in this guide.",
+  "date": "2026-12-28",
+  "related": [
+   {
+    "href": "/custom-printing.html",
+    "title": "Custom Printing: Artwork, Color and Finish"
+   },
+   {
+    "href": "/custom-box-samples.html",
+    "title": "Custom Box Samples: Structure, Finish, Insert, Approval"
+   }
+  ],
+  "primary_link": "/custom-printing.html",
+  "volume": 480,
+  "kd": 18,
+  "links": [
+   {
+    "href": "/custom-printing.html",
+    "anchor": "custom printing"
+   },
+   {
+    "href": "/custom-box-samples.html",
+    "anchor": "custom box samples"
+   },
+   {
+    "href": "/sampling-and-production-approval.html",
+    "anchor": "sample approval"
+   },
+   {
+    "href": "/quote.html",
+    "anchor": "Request a quote"
+   }
+  ]
  }
 }

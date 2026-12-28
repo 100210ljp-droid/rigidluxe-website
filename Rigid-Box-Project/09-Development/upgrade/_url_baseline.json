@@ -52,12 +52,12 @@
   "h1": "Packaging Notes for Global Buyers",
   "canonical": "https://rigidluxe.com/blog.html",
   "robots": "index,follow",
-  "images": 13,
+  "images": 16,
   "missing_alt": 0,
-  "internal_links": 146,
+  "internal_links": 155,
   "external_links": 8,
   "cta": 11,
-  "words": 944
+  "words": 1036
  },
  {
   "url": "board-paper-thickness.html",
@@ -253,6 +253,21 @@
   "external_links": 8,
   "cta": 12,
   "words": 867
+ },
+ {
+  "url": "custom-gift-boxes-with-logo-sample-approval.html",
+  "title": "Custom Gift Boxes With Logo: A Sample Approval | RigidLuxe",
+  "desc_len": 114,
+  "h1_count": 1,
+  "h1": "Custom Gift Boxes With Logo: A Sample Approval Guide",
+  "canonical": "https://rigidluxe.com/custom-gift-boxes-with-logo-sample-approval.html",
+  "robots": "index,follow",
+  "images": 6,
+  "missing_alt": 0,
+  "internal_links": 114,
+  "external_links": 6,
+  "cta": 11,
+  "words": 1303
  },
  {
   "url": "custom-printing.html",
@@ -598,6 +613,21 @@
   "external_links": 8,
   "cta": 11,
   "words": 1027
+ },
+ {
+  "url": "greyboard-for-rigid-boxes-specify.html",
+  "title": "Greyboard for Rigid Boxes: How to Specify It | RigidLuxe",
+  "desc_len": 108,
+  "h1_count": 1,
+  "h1": "Greyboard for Rigid Boxes: How to Specify It",
+  "canonical": "https://rigidluxe.com/greyboard-for-rigid-boxes-specify.html",
+  "robots": "index,follow",
+  "images": 6,
+  "missing_alt": 0,
+  "internal_links": 114,
+  "external_links": 6,
+  "cta": 11,
+  "words": 1270
  },
  {
   "url": "guides.html",
@@ -1243,6 +1273,21 @@
   "external_links": 7,
   "cta": 9,
   "words": 1031
+ },
+ {
+  "url": "shoe-box-dimensions-fit-chart.html",
+  "title": "Shoe Box Dimensions: Fit Charts for Footwear | RigidLuxe",
+  "desc_len": 111,
+  "h1_count": 1,
+  "h1": "Shoe Box Dimensions: Fit Charts for Footwear Brands",
+  "canonical": "https://rigidluxe.com/shoe-box-dimensions-fit-chart.html",
+  "robots": "index,follow",
+  "images": 6,
+  "missing_alt": 0,
+  "internal_links": 114,
+  "external_links": 6,
+  "cta": 11,
+  "words": 1375
  },
  {
   "url": "shoes-packaging.html",
