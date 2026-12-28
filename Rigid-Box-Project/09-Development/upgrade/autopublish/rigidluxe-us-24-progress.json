@@ -5,10 +5,10 @@
  "total_target": 24,
  "per_day": 3,
  "total_days": 8,
- "last_completed_day": 1,
- "published_count": 3,
- "remaining_count": 21,
- "last_run_at": "2026-12-26T10:20+08:00",
+ "last_completed_day": 2,
+ "published_count": 6,
+ "remaining_count": 18,
+ "last_run_at": "2026-12-28T09:18+08:00",
  "history": [
   {
    "day": 1,
@@ -51,6 +51,48 @@
    "status": "verified",
    "notes": "Published and live on Cloudflare Pages; progress file push pending due to network",
    "published_at": "2026-12-26T10:18+08:00"
+  },
+  {
+   "day": 2,
+   "id": "154",
+   "slug": "greyboard-for-rigid-boxes-specify.html",
+   "title": "Greyboard for Rigid Boxes: How to Specify It | RigidLuxe",
+   "keyword": "greyboard",
+   "volume": 320,
+   "kd": 4,
+   "primary_link": "/materials-and-finishes.html",
+   "url": "https://rigidluxe.com/greyboard-for-rigid-boxes-specify",
+   "status": "verified",
+   "notes": "Local build passed; QA passed desktop+mobile; git push failed due to network (connection reset). HTML committed locally.",
+   "published_at": "2026-12-28T09:18+08:00"
+  },
+  {
+   "day": 2,
+   "id": "089",
+   "slug": "shoe-box-dimensions-fit-chart.html",
+   "title": "Shoe Box Dimensions: Fit Charts for Footwear | RigidLuxe",
+   "keyword": "shoe box dimensions",
+   "volume": 1600,
+   "kd": 10,
+   "primary_link": "/shoes-packaging.html",
+   "url": "https://rigidluxe.com/shoe-box-dimensions-fit-chart",
+   "status": "verified",
+   "notes": "Local build passed; QA passed desktop+mobile; git push failed due to network (connection reset). HTML committed locally.",
+   "published_at": "2026-12-28T09:18+08:00"
+  },
+  {
+   "day": 2,
+   "id": "115",
+   "slug": "custom-gift-boxes-with-logo-sample-approval.html",
+   "title": "Custom Gift Boxes With Logo: A Sample Approval | RigidLuxe",
+   "keyword": "custom gift boxes with logo",
+   "volume": 480,
+   "kd": 18,
+   "primary_link": "/custom-printing.html",
+   "url": "https://rigidluxe.com/custom-gift-boxes-with-logo-sample-approval",
+   "status": "verified",
+   "notes": "Local build passed; QA passed desktop+mobile; git push failed due to network (connection reset). HTML committed locally.",
+   "published_at": "2026-12-28T09:18+08:00"
   }
  ],
  "created_at": "2026-12-25T17:30:00+08:00"
