@@ -21,7 +21,7 @@
    "kd": 17,
    "primary_link": "/embossing-debossing.html",
    "status": "verified",
-   "notes": "Published and live on Cloudflare Pages; progress file push pending due to network",
+   "notes": "Published and live on Cloudflare Pages; synced to origin during Day 2 rebase.",
    "published_at": "2026-12-26T10:18+08:00"
   },
   {
@@ -35,7 +35,7 @@
    "kd": 2,
    "primary_link": "/inserts.html",
    "status": "verified",
-   "notes": "Published and live on Cloudflare Pages; progress file push pending due to network",
+   "notes": "Published and live on Cloudflare Pages; synced to origin during Day 2 rebase.",
    "published_at": "2026-12-26T10:18+08:00"
   },
   {
@@ -49,7 +49,7 @@
    "kd": 19,
    "primary_link": "/collapsible-rigid-boxes.html",
    "status": "verified",
-   "notes": "Published and live on Cloudflare Pages; progress file push pending due to network",
+   "notes": "Published and live on Cloudflare Pages; synced to origin during Day 2 rebase.",
    "published_at": "2026-12-26T10:18+08:00"
   },
   {
@@ -63,7 +63,7 @@
    "primary_link": "/materials-and-finishes.html",
    "url": "https://rigidluxe.com/greyboard-for-rigid-boxes-specify",
    "status": "verified",
-   "notes": "Local build passed; QA passed desktop+mobile; git push failed due to network (connection reset). HTML committed locally.",
+   "notes": "Local build passed; QA passed desktop+mobile; push initially failed (network), rebased onto origin and pushed successfully; live HTTP 200 and listed on /blog.html.",
    "published_at": "2026-12-28T09:18+08:00"
   },
   {
@@ -77,7 +77,7 @@
    "primary_link": "/shoes-packaging.html",
    "url": "https://rigidluxe.com/shoe-box-dimensions-fit-chart",
    "status": "verified",
-   "notes": "Local build passed; QA passed desktop+mobile; git push failed due to network (connection reset). HTML committed locally.",
+   "notes": "Local build passed; QA passed desktop+mobile; push initially failed (network), rebased onto origin and pushed successfully; live HTTP 200 and listed on /blog.html.",
    "published_at": "2026-12-28T09:18+08:00"
   },
   {
@@ -91,7 +91,7 @@
    "primary_link": "/custom-printing.html",
    "url": "https://rigidluxe.com/custom-gift-boxes-with-logo-sample-approval",
    "status": "verified",
-   "notes": "Local build passed; QA passed desktop+mobile; git push failed due to network (connection reset). HTML committed locally.",
+   "notes": "Local build passed; QA passed desktop+mobile; push initially failed (network), rebased onto origin and pushed successfully; live HTTP 200 and listed on /blog.html.",
    "published_at": "2026-12-28T09:18+08:00"
   }
  ],
