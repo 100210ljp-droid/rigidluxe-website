@@ -2678,8 +2678,8 @@
   ]
  },
  "assets/images/auto/collapsible-rigid-boxes-flat-packing-hero.webp": {
-  "w": 1536,
-  "h": 1024,
+  "w": 1200,
+  "h": 800,
   "src": "assets/images/auto/collapsible-rigid-boxes-flat-packing-hero.webp",
   "variants": [
    {
@@ -2696,9 +2696,28 @@
    }
   ]
  },
+ "assets/images/auto/custom-gift-boxes-with-logo-sample-approval-hero.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/auto/custom-gift-boxes-with-logo-sample-approval-hero.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/custom-gift-boxes-with-logo-sample-approval-hero-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/custom-gift-boxes-with-logo-sample-approval-hero-480w.webp",
+    "avif": null
+   }
+  ]
+ },
  "assets/images/auto/embossing-vs-debossing-logo-hero.webp": {
-  "w": 1536,
-  "h": 1024,
+  "w": 1200,
+  "h": 800,
   "src": "assets/images/auto/embossing-vs-debossing-logo-hero.webp",
   "variants": [
    {
@@ -2715,9 +2734,28 @@
    }
   ]
  },
+ "assets/images/auto/greyboard-for-rigid-boxes-specify-hero.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/auto/greyboard-for-rigid-boxes-specify-hero.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/greyboard-for-rigid-boxes-specify-hero-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/greyboard-for-rigid-boxes-specify-hero-480w.webp",
+    "avif": null
+   }
+  ]
+ },
  "assets/images/auto/jewelry-box-inserts-slots-hero.webp": {
-  "w": 1536,
-  "h": 1024,
+  "w": 1200,
+  "h": 800,
   "src": "assets/images/auto/jewelry-box-inserts-slots-hero.webp",
   "variants": [
    {
@@ -2730,6 +2768,25 @@
     "w": 480,
     "h": 320,
     "webp": "assets/images/resp/jewelry-box-inserts-slots-hero-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/auto/shoe-box-dimensions-fit-chart-hero.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/auto/shoe-box-dimensions-fit-chart-hero.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/shoe-box-dimensions-fit-chart-hero-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/shoe-box-dimensions-fit-chart-hero-480w.webp",
     "avif": null
    }
   ]
