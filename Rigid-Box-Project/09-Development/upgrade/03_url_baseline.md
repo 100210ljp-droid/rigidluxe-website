@@ -1,6 +1,6 @@
 # 现有 URL 基线（升级前快照，2026-12-24）
 
-- 页面总数：103 个 HTML（含 404.html）
+- 页面总数：106 个 HTML（含 404.html）
 - 数据来源：对 `site/*.html` 静态产物做正则解析（标题/描述/H1/canonical/robots/图片/内链/外链/CTA/词数）
 - 状态码：本地 `python -m http.server` 全部返回 200；线上 `https://rigidluxe.com/` 首页 200
 - 用途：作为升级前后对照基线；升级只新增页面与内部改造，**不删除任何有效 URL**
@@ -10,7 +10,7 @@
 | `404.html` | Page Not Found | RigidLuxe Packaging Co., Ltd. (46) | Page Not Found | 1 | 0 | 5 | 1 | 3 | 70 | 保留 |
 | `about.html` | About Us | RigidLuxe Packaging Co., Ltd. (40) | About Us | 23 | 0 | 116 | 8 | 11 | 1067 | 保留 |
 | `artwork-and-preflight.html` | Artwork &amp; Preflight Checklist | RigidLuxe (45) | Artwork &amp; Preflight Checklist | 4 | 0 | 29 | 7 | 12 | 283 | 保留 |
-| `blog.html` | Packaging Blog | RigidLuxe Packaging Co., Ltd. (46) | Packaging Notes for Global Buyers | 16 | 0 | 155 | 8 | 11 | 1036 | 保留 |
+| `blog.html` | Packaging Blog | RigidLuxe Packaging Co., Ltd. (46) | Packaging Notes for Global Buyers | 19 | 0 | 164 | 8 | 11 | 1141 | 保留 |
 | `board-paper-thickness.html` | Board &amp; Paper Thickness | RigidLuxe Packaging Co., Ltd. (59) | Board &amp; Paper Thickness | 4 | 0 | 29 | 7 | 12 | 290 | 保留 |
 | `book-style-rigid-boxes.html` | Book-Style Rigid Boxes | Hinged Cover Presentation Boxes ... (60) | Book-Style Rigid Boxes | 17 | 0 | 122 | 8 | 12 | 2172 | 保留 |
 | `bulk-orders.html` | Bulk Orders | RigidLuxe Packaging Co., Ltd. (43) | Bulk Orders | 4 | 0 | 118 | 8 | 12 | 852 | 保留 |
@@ -75,6 +75,7 @@
 | `packaging-knowledge.html` | Packaging Knowledge Base: Rigid Box Terms | RigidLuxe (53) | Packaging Knowledge Base | 4 | 0 | 113 | 7 | 9 | 867 | 保留 |
 | `packaging-shipping-tools.html` | Shipping Tools &amp; CBM Calculator | RigidLuxe (47) | Shipping Tools &amp; CBM Calculator | 4 | 0 | 115 | 7 | 9 | 824 | 保留 |
 | `paper-and-board.html` | Paperboard &amp; Board | RigidLuxe Packaging Co., Ltd. (54) | Paperboard &amp; Board | 7 | 0 | 116 | 7 | 9 | 953 | 保留 |
+| `perfume-bottle-sizes-box-measure.html` | Perfume Bottle Sizes: How to Measure for a | RigidLuxe (54) | Perfume Bottle Sizes: How to Measure for a Fitte | 6 | 0 | 114 | 6 | 11 | 1290 | 保留 |
 | `perfume-packaging.html` | Perfume Packaging | RigidLuxe Packaging Co., Ltd. (49) | Perfume Packaging | 9 | 0 | 115 | 7 | 9 | 952 | 保留 |
 | `premium-retail-packaging.html` | Premium Retail Packaging | RigidLuxe Packaging Co., Ltd. (56) | Premium Retail Packaging | 5 | 0 | 115 | 7 | 9 | 915 | 保留 |
 | `quality-control.html` | Quality Control | RigidLuxe Packaging Co., Ltd. (47) | Quality Control | 17 | 0 | 116 | 8 | 11 | 1101 | 保留 |
@@ -83,6 +84,7 @@
 | `rigid-box-cost-factors.html` | Rigid Box Cost Factors | RigidLuxe Packaging Co., Ltd. (54) | Rigid Box Cost Factors | 4 | 0 | 29 | 7 | 12 | 284 | 保留 |
 | `rigid-box-cost-pricing.html` | Rigid Box Cost &amp; Pricing | RigidLuxe (40) | Rigid Box Cost &amp; Pricing | 4 | 0 | 113 | 7 | 9 | 1592 | 保留 |
 | `rigid-box-dfm-rfq.html` | How to Prepare a Rigid Box RFQ | RigidLuxe (42) | How to Prepare a Rigid Box RFQ | 4 | 0 | 117 | 9 | 14 | 785 | 保留 |
+| `rigid-box-manufacturers-compare-quotes.html` | Rigid Box Manufacturers: How to Compare Three | RigidLuxe (57) | Rigid Box Manufacturers: How to Compare Three Qu | 6 | 0 | 114 | 6 | 11 | 1211 | 保留 |
 | `rigid-box-moq.html` | Rigid Box MOQ | RigidLuxe Packaging Co., Ltd. (45) | Rigid Box MOQ | 4 | 0 | 117 | 8 | 12 | 843 | 保留 |
 | `rigid-box-structure-selector.html` | Rigid Box Structure Selector | RigidLuxe Packaging Co., Ltd. (60) | Rigid Box Structure Selector | 4 | 0 | 29 | 7 | 12 | 284 | 保留 |
 | `rigid-boxes.html` | Custom Rigid Box Structures | RigidLuxe Packaging Co., Ltd. (59) | Custom Rigid Box Structures | 29 | 0 | 120 | 7 | 9 | 914 | 保留 |
@@ -97,6 +99,7 @@
 | `shoulder-neck-rigid-boxes.html` | Shoulder-Neck Rigid Boxes | Stepped Lid Reveal Gift Boxes... (60) | Shoulder-Neck Rigid Boxes | 17 | 0 | 122 | 8 | 12 | 2163 | 保留 |
 | `skincare-packaging.html` | Skincare Packaging | RigidLuxe Packaging Co., Ltd. (50) | Skincare Packaging | 10 | 0 | 115 | 7 | 9 | 959 | 保留 |
 | `spot-uv-and-varnish.html` | Spot UV &amp; Varnish | RigidLuxe Packaging Co., Ltd. (53) | Spot UV &amp; Varnish | 5 | 0 | 115 | 7 | 9 | 897 | 保留 |
+| `spot-uv-gift-box-artwork.html` | Spot UV on Gift Boxes: How to Prepare the | RigidLuxe (53) | Spot UV on Gift Boxes: How to Prepare the Artwor | 6 | 0 | 114 | 6 | 11 | 1340 | 保留 |
 | `surface-finishes.html` | Surface Finishes | RigidLuxe Packaging Co., Ltd. (48) | Surface Finishes | 5 | 0 | 119 | 7 | 9 | 901 | 保留 |
 | `sustainable-packaging.html` | Sustainable Packaging | RigidLuxe Packaging (43) | Sustainable Packaging | 4 | 0 | 113 | 7 | 9 | 836 | 保留 |
 | `team.html` | Our Team | RigidLuxe Packaging (30) | Our Team | 4 | 0 | 113 | 7 | 9 | 628 | 保留 |

@@ -5,10 +5,10 @@
  "total_target": 24,
  "per_day": 3,
  "total_days": 8,
- "last_completed_day": 2,
- "published_count": 6,
- "remaining_count": 18,
- "last_run_at": "2026-12-28T09:18+08:00",
+ "last_completed_day": 3,
+ "published_count": 9,
+ "remaining_count": 15,
+ "last_run_at": "2026-12-29T09:58+08:00",
  "history": [
   {
    "day": 1,
@@ -93,6 +93,48 @@
    "status": "verified",
    "notes": "Local build passed; QA passed desktop+mobile; push initially failed (network), rebased onto origin and pushed successfully; live HTTP 200 and listed on /blog.html.",
    "published_at": "2026-12-28T09:18+08:00"
+  },
+  {
+   "day": 3,
+   "id": "174",
+   "slug": "spot-uv-gift-box-artwork.html",
+   "title": "Spot UV on Gift Boxes: How to Prepare the | RigidLuxe",
+   "url": "https://rigidluxe.com/spot-uv-gift-box-artwork",
+   "keyword": "spot uv",
+   "volume": 480,
+   "kd": 8,
+   "primary_link": "/custom-printing.html",
+   "status": "pending_push",
+   "notes": "Local build passed; QA article passed desktop+mobile; HTML has no Chinese characters; blog.html and sitemap.xml updated. Git push to origin/main failed due to GitHub network timeout (connection reset / could not connect to server) after multiple retries. Article committed locally but not deployed.",
+   "published_at": "2026-12-29T09:58+08:00"
+  },
+  {
+   "day": 3,
+   "id": "192",
+   "slug": "perfume-bottle-sizes-box-measure.html",
+   "title": "Perfume Bottle Sizes: How to Measure for a | RigidLuxe",
+   "url": "https://rigidluxe.com/perfume-bottle-sizes-box-measure",
+   "keyword": "perfume bottle sizes",
+   "volume": 390,
+   "kd": 5,
+   "primary_link": "/perfume-packaging.html",
+   "status": "pending_push",
+   "notes": "Local build passed; QA article passed desktop+mobile; HTML has no Chinese characters; blog.html and sitemap.xml updated. Git push to origin/main failed due to GitHub network timeout after multiple retries. Article committed locally but not deployed.",
+   "published_at": "2026-12-29T09:58+08:00"
+  },
+  {
+   "day": 3,
+   "id": "118",
+   "slug": "rigid-box-manufacturers-compare-quotes.html",
+   "title": "Rigid Box Manufacturers: How to Compare Three | RigidLuxe",
+   "url": "https://rigidluxe.com/rigid-box-manufacturers-compare-quotes",
+   "keyword": "rigid box manufacturers",
+   "volume": 170,
+   "kd": 18,
+   "primary_link": "/rigid-boxes.html",
+   "status": "pending_push",
+   "notes": "Local build passed; QA article passed desktop+mobile; HTML has no Chinese characters; blog.html and sitemap.xml updated. Git push to origin/main failed due to GitHub network timeout after multiple retries. Article committed locally but not deployed.",
+   "published_at": "2026-12-29T09:58+08:00"
   }
  ],
  "created_at": "2026-12-25T17:30:00+08:00"

@@ -262,5 +262,131 @@
     "anchor": "Request a quote"
    }
   ]
+ },
+ "spot-uv-gift-box-artwork.html": {
+  "id": "174",
+  "slug": "spot-uv-gift-box-artwork.html",
+  "cluster": "F",
+  "keyword": "spot uv",
+  "title": "Spot UV on Gift Boxes: How to Prepare the | RigidLuxe",
+  "h1": "Spot UV on Gift Boxes: How to Prepare the Artwork",
+  "meta_desc": "Spot UV artwork must be a separate vector layer with safe margins. Learn how to set up files, proof on wrap paper and avoid registration failures.",
+  "summary": "How to prepare spot UV artwork for a rigid gift box so the gloss layer aligns with the printed art and small details do not fill in.",
+  "read_time": "7 min read",
+  "hero_image": "assets/images/auto/spot-uv-gift-box-artwork-hero.webp",
+  "hero_alt": "Spot UV on Gift Boxes: How to Prepare the Artwork — custom rigid box reference",
+  "hero_caption": "AI-generated illustration of the box structure discussed in this guide.",
+  "date": "2026-12-29",
+  "related": [
+   {
+    "href": "/custom-printing.html",
+    "title": "Custom Printing: Artwork, Color and Finish"
+   },
+   {
+    "href": "/embossing-debossing.html",
+    "title": "Embossing & Debossing for Rigid Boxes"
+   }
+  ],
+  "primary_link": "/custom-printing.html",
+  "volume": 480,
+  "kd": 8,
+  "links": [
+   {
+    "href": "/custom-printing.html",
+    "anchor": "custom printing"
+   },
+   {
+    "href": "/embossing-debossing.html",
+    "anchor": "embossing and debossing"
+   },
+   {
+    "href": "/quote.html",
+    "anchor": "Request a quote"
+   }
+  ]
+ },
+ "perfume-bottle-sizes-box-measure.html": {
+  "id": "192",
+  "slug": "perfume-bottle-sizes-box-measure.html",
+  "cluster": "G",
+  "keyword": "perfume bottle sizes",
+  "title": "Perfume Bottle Sizes: How to Measure for a | RigidLuxe",
+  "h1": "Perfume Bottle Sizes: How to Measure for a Fitted Box",
+  "meta_desc": "Perfume bottle capacity does not determine box size. Measure the cap, shoulder and base, then build the insert clearance from the actual bottle.",
+  "summary": "A measuring guide that turns perfume bottle dimensions into a fitted rigid box size with insert clearance and sample checks.",
+  "read_time": "7 min read",
+  "hero_image": "assets/images/auto/perfume-bottle-sizes-box-measure-hero.webp",
+  "hero_alt": "Perfume Bottle Sizes: How to Measure for a Fitted Box — custom rigid box reference",
+  "hero_caption": "AI-generated illustration of the box structure discussed in this guide.",
+  "date": "2026-12-29",
+  "related": [
+   {
+    "href": "/perfume-packaging.html",
+    "title": "Perfume Packaging: Rigid Boxes for Fragrance Brands"
+   },
+   {
+    "href": "/inserts.html",
+    "title": "Inserts: EVA, Paperboard, XPE and Trays"
+   }
+  ],
+  "primary_link": "/perfume-packaging.html",
+  "volume": 390,
+  "kd": 5,
+  "links": [
+   {
+    "href": "/perfume-packaging.html",
+    "anchor": "perfume packaging"
+   },
+   {
+    "href": "/inserts.html",
+    "anchor": "inserts"
+   },
+   {
+    "href": "/quote.html",
+    "anchor": "Request a quote"
+   }
+  ]
+ },
+ "rigid-box-manufacturers-compare-quotes.html": {
+  "id": "118",
+  "slug": "rigid-box-manufacturers-compare-quotes.html",
+  "cluster": "H",
+  "keyword": "rigid box manufacturers",
+  "title": "Rigid Box Manufacturers: How to Compare Three | RigidLuxe",
+  "h1": "Rigid Box Manufacturers: How to Compare Three Quotes",
+  "meta_desc": "Three rigid box quotes can hide different specs. Normalize board, wrap, insert, tooling and freight terms before comparing totals.",
+  "summary": "A line-item method for comparing rigid box manufacturer quotes on the same quantity, materials, insert and Incoterm.",
+  "read_time": "7 min read",
+  "hero_image": "assets/images/auto/rigid-box-manufacturers-compare-quotes-hero.webp",
+  "hero_alt": "Rigid Box Manufacturers: How to Compare Three Quotes — custom rigid box reference",
+  "hero_caption": "AI-generated illustration of the box structure discussed in this guide.",
+  "date": "2026-12-29",
+  "related": [
+   {
+    "href": "/rigid-boxes.html",
+    "title": "Rigid Boxes: Structures and Specifications"
+   },
+   {
+    "href": "/custom-box-samples.html",
+    "title": "Custom Box Samples: Structure, Finish, Insert, Approval"
+   }
+  ],
+  "primary_link": "/rigid-boxes.html",
+  "volume": 170,
+  "kd": 18,
+  "links": [
+   {
+    "href": "/rigid-boxes.html",
+    "anchor": "rigid boxes"
+   },
+   {
+    "href": "/custom-box-samples.html",
+    "anchor": "custom box samples"
+   },
+   {
+    "href": "/quote.html",
+    "anchor": "Request a quote"
+   }
+  ]
  }
 }

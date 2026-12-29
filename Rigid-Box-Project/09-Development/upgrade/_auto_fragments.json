@@ -370,5 +370,185 @@
   ],
   "cta_title": "Ready to specify custom gift boxes with logo?",
   "cta_copy": "Send your product size, quantity, finish and destination. We reply with the next practical step."
+ },
+ "spot-uv-gift-box-artwork.html": {
+  "meta": {
+   "id": "174",
+   "slug": "spot-uv-gift-box-artwork.html",
+   "cluster": "F",
+   "keyword": "spot uv",
+   "title": "Spot UV on Gift Boxes: How to Prepare the | RigidLuxe",
+   "h1": "Spot UV on Gift Boxes: How to Prepare the Artwork",
+   "meta_desc": "Spot UV artwork must be a separate vector layer with safe margins. Learn how to set up files, proof on wrap paper and avoid registration failures.",
+   "summary": "How to prepare spot UV artwork for a rigid gift box so the gloss layer aligns with the printed art and small details do not fill in.",
+   "read_time": "7 min read",
+   "hero_image": "assets/images/auto/spot-uv-gift-box-artwork-hero.webp",
+   "hero_alt": "Spot UV on Gift Boxes: How to Prepare the Artwork — custom rigid box reference",
+   "hero_caption": "AI-generated illustration of the box structure discussed in this guide.",
+   "links": [
+    {
+     "href": "/custom-printing.html",
+     "anchor": "custom printing"
+    },
+    {
+     "href": "/embossing-debossing.html",
+     "anchor": "embossing and debossing"
+    },
+    {
+     "href": "/quote.html",
+     "anchor": "Request a quote"
+    }
+   ],
+   "related": [
+    {
+     "href": "/custom-printing.html",
+     "title": "Custom Printing: Artwork, Color and Finish"
+    },
+    {
+     "href": "/embossing-debossing.html",
+     "title": "Embossing & Debossing for Rigid Boxes"
+    }
+   ],
+   "primary_link": "/custom-printing.html",
+   "volume": 480,
+   "kd": 8
+  },
+  "body": "<section class=\"section white\"><div class=\"wrap article-grid article-grid-single\"><div class=\"article-main article-column\"><p class=\"eyebrow\">Buyer guide</p><h2>Direct answer</h2><p class=\"direct-answer\">Spot UV works best when the artwork is built for it. Keep the spot layer a separate vector, give it at least 0.5 mm of space from thin rules and small type, and ask for a proof on the actual wrap paper. Lines thinner than 0.25 mm fill in, and light spot UV on dark stock barely shows.</p><h2>Why spot UV needs its own artwork layer</h2>\n<p>Spot UV is a clear, glossy coating that is printed on top of the paper. It is not a color; it is a varnish that catches light. On the production file, the printer needs a separate layer that shows exactly where the varnish goes and, just as importantly, where it does not.</p>\n<p>If the spot layer is left in the same channel as the CMYK art, the printer has to select it by hand. That selection can drift by a fraction of a millimeter, especially on a textured wrap paper. A separate layer eliminates that guesswork and gives the pre-press team a clean mask to work from.</p>\n<figure class=\"article-figure\"><img src=\"assets/images/finish-spot-uv.webp\" alt=\"Rigid box lid showing a glossy spot-UV pattern on matte black wrap paper.\" width=\"1200\" height=\"800\" loading=\"lazy\"><figcaption>Spot UV creates contrast by leaving surrounding areas matte. Mask accuracy is checked on the physical proof.</figcaption></figure>\n<h2>Minimum sizes and safe margins</h2>\n<p>Spot UV looks sharpest when the coated area is at least 0.5 mm away from thin printed rules and small type. When varnish touches a hairline, the wet film can wick sideways and make the line look thicker. On dark paper, light spot UV is almost invisible unless it catches a strong highlight, so large solid shapes work better than hairline details.</p>\n<p>A safe rule is to keep spot UV areas at least 1.0 mm from folded edges. The varnish layer is slightly harder than the paper and can craze if it crosses a sharp bend. For best results, mark these margins on a separate layer and send it as a locked PDF.</p>\n<div class=\"table-scroll\"><table class=\"article-table\"><thead><tr><th>Element</th><th>Minimum / guideline</th><th>Why it matters</th></tr></thead><tbody><tr><td>Spot layer format</td><td>Vector shapes on separate layer</td><td>Clean mask, easy registration</td></tr><tr><td>Gap to thin rules</td><td>≥ 0.5 mm</td><td>Prevents wicking and thickening</td></tr><tr><td>Gap to fold edge</td><td>≥ 1.0 mm</td><td>Reduces varnish cracking</td></tr><tr><td>Fine detail</td><td>Avoid lines &lt; 0.25 mm</td><td>May fill in or look faint</td></tr><tr><td>Dark stock coverage</td><td>Use large solid shapes</td><td>Light gloss is hard to see on dark paper</td></tr></tbody></table></div><p class=\"table-note\">Spot UV file and production limits for rigid box wrapping paper. Values are guidelines; confirm with your printer.</p>\n<p class=\"article-inline-cta\"><a class=\"btn\" href=\"/quote.html#rfq-form\" data-cta-event=\"article_inline_quote\">Request a spot-UV proof plan</a></p>\n<h2>Registration and proofing before production</h2>\n<p>Spot UV is the last printing step. It is laid down after the four-color image and after any lamination, but before the box is formed. Because the paper is flat when the UV is applied, registration is normally good. The risk appears after wrapping, when the paper is stretched around corners and pressed into place.</p>\n<p>Always proof on the actual wrap paper, not on a plain coated sheet. Texture changes how the varnish sits, and a proof on smooth stock will not show you the real gloss level. Check the proof under raking light, soft overhead light and straight on to make sure the spot layer reads in every condition.</p>\n<ul><li>Build the spot UV as a separate vector layer in your artwork file.</li><li>Add at least 0.5 mm clearance around thin rules and small type.</li><li>Keep spot UV at least 1.0 mm away from scored fold lines.</li><li>Request a proof on the production wrap paper, not a substitute.</li><li>Inspect the proof under raking, overhead and straight-on light.</li></ul></div><aside class=\"blog-sidebar\" aria-label=\"Author and contact\"><div class=\"sidebar-card blog-contact-card\"><span class=\"blog-side-label\">Talk to the factory</span><h3>Have a packaging question?</h3><p>Send your product size, box structure, quantity and destination. We reply with the next practical step.</p><a class=\"btn gold\" href=\"/quote.html\" data-cta-event=\"blog_sidebar_quote\">Request a Quote</a><div class=\"blog-side-block blog-side-related\"><h3>More articles</h3><ul class=\"blog-side-links\"><li><a href=\"/custom-printing.html\">Custom Printing: Artwork, Color and Finish</a></li><li><a href=\"/embossing-debossing.html\">Embossing &amp; Debossing for Rigid Boxes</a></li></ul></div></div></aside></div></section><section class=\"article-column\"><h2>Frequently asked questions</h2><div class=\"faq-list\"><details class=\"faq-item\"><summary>Can spot UV be applied over foil stamping?</summary><p>Yes, but the foil surface is non-porous. Test adhesion first; some foil finishes repel UV varnish.</p></details><details class=\"faq-item\"><summary>Does spot UV change the color underneath?</summary><p>It deepens and enriches the printed color slightly, especially on dark areas. Always compare a varnished proof to an unvarnished one.</p></details><details class=\"faq-item\"><summary>Is spot UV the same as high-gloss lamination?</summary><p>No. Spot UV is a raised varnish applied only to selected areas. Gloss lamination covers the whole surface with a thin film.</p></details></div></section>",
+  "faqs": [
+   [
+    "Can spot UV be applied over foil stamping?",
+    "Yes, but the foil surface is non-porous. Test adhesion first; some foil finishes repel UV varnish."
+   ],
+   [
+    "Does spot UV change the color underneath?",
+    "It deepens and enriches the printed color slightly, especially on dark areas. Always compare a varnished proof to an unvarnished one."
+   ],
+   [
+    "Is spot UV the same as high-gloss lamination?",
+    "No. Spot UV is a raised varnish applied only to selected areas. Gloss lamination covers the whole surface with a thin film."
+   ]
+  ],
+  "cta_title": "Ready to specify spot uv?",
+  "cta_copy": "Send your product size, quantity, finish and destination. We reply with the next practical step."
+ },
+ "perfume-bottle-sizes-box-measure.html": {
+  "meta": {
+   "id": "192",
+   "slug": "perfume-bottle-sizes-box-measure.html",
+   "cluster": "G",
+   "keyword": "perfume bottle sizes",
+   "title": "Perfume Bottle Sizes: How to Measure for a | RigidLuxe",
+   "h1": "Perfume Bottle Sizes: How to Measure for a Fitted Box",
+   "meta_desc": "Perfume bottle capacity does not determine box size. Measure the cap, shoulder and base, then build the insert clearance from the actual bottle.",
+   "summary": "A measuring guide that turns perfume bottle dimensions into a fitted rigid box size with insert clearance and sample checks.",
+   "read_time": "7 min read",
+   "hero_image": "assets/images/auto/perfume-bottle-sizes-box-measure-hero.webp",
+   "hero_alt": "Perfume Bottle Sizes: How to Measure for a Fitted Box — custom rigid box reference",
+   "hero_caption": "AI-generated illustration of the box structure discussed in this guide.",
+   "links": [
+    {
+     "href": "/perfume-packaging.html",
+     "anchor": "perfume packaging"
+    },
+    {
+     "href": "/inserts.html",
+     "anchor": "inserts"
+    },
+    {
+     "href": "/quote.html",
+     "anchor": "Request a quote"
+    }
+   ],
+   "related": [
+    {
+     "href": "/perfume-packaging.html",
+     "title": "Perfume Packaging: Rigid Boxes for Fragrance Brands"
+    },
+    {
+     "href": "/inserts.html",
+     "title": "Inserts: EVA, Paperboard, XPE and Trays"
+    }
+   ],
+   "primary_link": "/perfume-packaging.html",
+   "volume": 390,
+   "kd": 5
+  },
+  "body": "<section class=\"section white\"><div class=\"wrap article-grid article-grid-single\"><div class=\"article-main article-column\"><p class=\"eyebrow\">Buyer guide</p><h2>Direct answer</h2><p class=\"direct-answer\">Perfume bottle capacity does not give you box dimensions. A 50 ml bottle and another 50 ml bottle can differ by 20 mm in height once the cap and shoulder are counted. Measure the bottle at the cap, the shoulder and the base, then add clearance for the insert.</p><h2>Why milliliters do not set box dimensions</h2>\n<p>A 50 ml perfume bottle can be tall and slim or short and wide depending on the shoulder shape, neck height and cap design. The box must fit the bottle, not the volume printed on the label. Start by measuring the actual bottle with the cap fitted, because the cap is usually the widest or tallest point.</p>\n<p>Record three measurements: base length and width, shoulder width, and total height from the table to the top of the cap. The insert is cut from the shoulder and body outline, with small finger cut-outs so the bottle lifts out without tilting.</p>\n<figure class=\"article-figure\"><img src=\"assets/images/auto/perfume-bottle-sizes-box-measure-hero.webp\" alt=\"Clear glass perfume bottle standing next to a fitted white rigid box with a die-cut insert.\" width=\"1200\" height=\"800\" loading=\"lazy\"><figcaption>AI-generated illustration of a perfume bottle and fitted box. Dimensions are confirmed with the actual bottle. <span class=\"ai-flag\">AI-generated illustration</span></figcaption></figure>\n<h2>Build inside and outside dimensions from the bottle</h2>\n<p>Add clearance between the bottle and the insert on every side. A typical EVA or flocked insert holds the bottle with 1.5 to 2.0 mm of compression, so the insert cavity is slightly smaller than the bottle. The inside box size is the insert outline plus a small air gap. The outside size adds board and wrap thickness to every side.</p>\n<p>For example, a bottle measures 60 mm × 35 mm at the base, 40 mm at the shoulder, and 120 mm tall including a 25 mm cap. Adding 3 mm finger access to the height and 2 mm insert wall around the base gives an inside box size of roughly 64 mm × 39 mm × 123 mm. With 2.3 mm wall build per side, the outside becomes about 68.6 mm × 43.6 mm × 127.6 mm.</p>\n<div class=\"table-scroll\"><table class=\"article-table\"><thead><tr><th>Dimension</th><th>Bottle measure</th><th>Insert / clearance</th><th>Inside box</th><th>Outside box (2.3 mm wall)</th></tr></thead><tbody><tr><td>Length</td><td>60 mm</td><td>+ 2 mm insert wall</td><td>62 mm</td><td>≈ 66.6 mm</td></tr><tr><td>Width</td><td>35 mm</td><td>+ 2 mm insert wall</td><td>37 mm</td><td>≈ 41.6 mm</td></tr><tr><td>Height</td><td>120 mm</td><td>+ 3 mm finger access</td><td>123 mm</td><td>≈ 127.6 mm</td></tr></tbody></table></div><p class=\"table-note\">Example perfume box size build-up for one 50 ml style. All dimensions in millimeters; divide by 25.4 for inches.</p>\n<p class=\"article-inline-cta\"><a class=\"btn\" href=\"/quote.html#rfq-form\" data-cta-event=\"article_inline_quote\">Send your bottle dimensions for a fitted box</a></p>\n<h2>Test-fit checklist before approving the insert</h2>\n<p>The insert sample should hold the bottle upright with no tilt when the box is closed. When you lift the bottle, it should release smoothly from the cavity. If you have to pull hard, the insert is too tight; if the bottle rocks, the cavity is too loose.</p>\n<p>Close the box and turn it slowly in each direction. The bottle should stay in place and the cap should not press against the inside of the lid. This test catches insert depth errors that a drawing cannot show.</p>\n<ul><li>Measure the bottle with the cap fitted.</li><li>Record base, shoulder and total height separately.</li><li>Add finger access and insert wall to get inside size.</li><li>Add wall and wrap thickness to get outside size.</li><li>Test the bottle in the sample insert under slow rotation.</li></ul></div><aside class=\"blog-sidebar\" aria-label=\"Author and contact\"><div class=\"sidebar-card blog-contact-card\"><span class=\"blog-side-label\">Talk to the factory</span><h3>Have a packaging question?</h3><p>Send your product size, box structure, quantity and destination. We reply with the next practical step.</p><a class=\"btn gold\" href=\"/quote.html\" data-cta-event=\"blog_sidebar_quote\">Request a Quote</a><div class=\"blog-side-block blog-side-related\"><h3>More articles</h3><ul class=\"blog-side-links\"><li><a href=\"/perfume-packaging.html\">Perfume Packaging: Rigid Boxes for Fragrance Brands</a></li><li><a href=\"/inserts.html\">Inserts: EVA, Paperboard, XPE and Trays</a></li></ul></div></div></aside></div></section><section class=\"article-column\"><h2>Frequently asked questions</h2><div class=\"faq-list\"><details class=\"faq-item\"><summary>Should the insert hold the bottle by the body or the cap?</summary><p>Usually the body. Holding by the cap can transfer impact to the neck during shipping.</p></details><details class=\"faq-item\"><summary>Can one box fit multiple perfume bottle sizes?</summary><p>Only if the bottles share the same base and shoulder outline. Different silhouettes need different inserts.</p></details><details class=\"faq-item\"><summary>Is the cap height included in the box height?</summary><p>Yes. The cap is usually the tallest point and must clear the inside of the lid.</p></details></div></section>",
+  "faqs": [
+   [
+    "Should the insert hold the bottle by the body or the cap?",
+    "Usually the body. Holding by the cap can transfer impact to the neck during shipping."
+   ],
+   [
+    "Can one box fit multiple perfume bottle sizes?",
+    "Only if the bottles share the same base and shoulder outline. Different silhouettes need different inserts."
+   ],
+   [
+    "Is the cap height included in the box height?",
+    "Yes. The cap is usually the tallest point and must clear the inside of the lid."
+   ]
+  ],
+  "cta_title": "Ready to specify perfume bottle sizes?",
+  "cta_copy": "Send your product size, quantity, finish and destination. We reply with the next practical step."
+ },
+ "rigid-box-manufacturers-compare-quotes.html": {
+  "meta": {
+   "id": "118",
+   "slug": "rigid-box-manufacturers-compare-quotes.html",
+   "cluster": "H",
+   "keyword": "rigid box manufacturers",
+   "title": "Rigid Box Manufacturers: How to Compare Three | RigidLuxe",
+   "h1": "Rigid Box Manufacturers: How to Compare Three Quotes",
+   "meta_desc": "Three rigid box quotes can hide different specs. Normalize board, wrap, insert, tooling and freight terms before comparing totals.",
+   "summary": "A line-item method for comparing rigid box manufacturer quotes on the same quantity, materials, insert and Incoterm.",
+   "read_time": "7 min read",
+   "hero_image": "assets/images/auto/rigid-box-manufacturers-compare-quotes-hero.webp",
+   "hero_alt": "Rigid Box Manufacturers: How to Compare Three Quotes — custom rigid box reference",
+   "hero_caption": "AI-generated illustration of the box structure discussed in this guide.",
+   "links": [
+    {
+     "href": "/rigid-boxes.html",
+     "anchor": "rigid boxes"
+    },
+    {
+     "href": "/custom-box-samples.html",
+     "anchor": "custom box samples"
+    },
+    {
+     "href": "/quote.html",
+     "anchor": "Request a quote"
+    }
+   ],
+   "related": [
+    {
+     "href": "/rigid-boxes.html",
+     "title": "Rigid Boxes: Structures and Specifications"
+    },
+    {
+     "href": "/custom-box-samples.html",
+     "title": "Custom Box Samples: Structure, Finish, Insert, Approval"
+    }
+   ],
+   "primary_link": "/rigid-boxes.html",
+   "volume": 170,
+   "kd": 18
+  },
+  "body": "<section class=\"section white\"><div class=\"wrap article-grid article-grid-single\"><div class=\"article-main article-column\"><p class=\"eyebrow\">Buyer guide</p><h2>Direct answer</h2><p class=\"direct-answer\">Compare three rigid box quotes only after you normalize them. The same box quoted by three factories can hide differences in board grammage, wrap paper, insert type, magnetic strength, tooling cost and freight terms. Put all three on one line-item sheet before you compare the totals.</p><h2>Put every quote on the same specification</h2>\n<p>The fastest way to waste time with three rigid box manufacturers is to ask for a price without a shared specification. One quote may use 1,200 gsm greyboard, another 1,500 gsm, and a third a lower grade with a heavier wrap. The totals will look different, but they will not describe the same box.</p>\n<p>Send one brief to all three suppliers. Include inside and outside dimensions, board grade or caliper, wrap paper name or gsm, insert material and thickness, closure type, finish list and the exact quantity you want to compare. Ask each supplier to respond to every line.</p>\n<figure class=\"article-figure\"><img src=\"assets/images/auto/rigid-box-manufacturers-compare-quotes-hero.webp\" alt=\"Three rigid box samples in different colors lined up next to a blank quotation comparison sheet.\" width=\"1200\" height=\"800\" loading=\"lazy\"><figcaption>AI-generated illustration of quote samples. A fair comparison starts with the same specification sent to every supplier. <span class=\"ai-flag\">AI-generated illustration</span></figcaption></figure>\n<h2>Line items to normalize before comparing</h2>\n<p>Tooling covers embossing dies, foil stamps, cutting dies and printing plates. Some factories amortize tooling into the unit price; others list it separately. Sampling can be a flat fee or a per-unit price. Freight terms change the landed cost unless you normalize to the same Incoterm, such as FOB or DDP.</p>\n<p>Payment terms and lead time also belong on the comparison sheet. A lower unit price with 50% deposit and 90-day lead time may cost more than a slightly higher price with shorter terms. Record all of them in one place before making a decision.</p>\n<div class=\"table-scroll\"><table class=\"article-table\"><thead><tr><th>Line item</th><th>Supplier A</th><th>Supplier B</th><th>Supplier C</th></tr></thead><tbody><tr><td>Unit price at target quantity</td><td></td><td></td><td></td></tr><tr><td>Board grade / caliper</td><td></td><td></td><td></td></tr><tr><td>Wrap paper gsm / finish</td><td></td><td></td><td></td></tr><tr><td>Insert material / thickness</td><td></td><td></td><td></td></tr><tr><td>Tooling (die, plate, stamp)</td><td></td><td></td><td></td></tr><tr><td>Sampling cost</td><td></td><td></td><td></td></tr><tr><td>Incoterm / freight basis</td><td></td><td></td><td></td></tr><tr><td>Payment terms</td><td></td><td></td><td></td></tr><tr><td>Lead time</td><td></td><td></td><td></td></tr></tbody></table></div><p class=\"table-note\">Quote comparison template for three rigid box manufacturers. Fill one row per supplier.</p>\n<p class=\"article-inline-cta\"><a class=\"btn\" href=\"/quote.html#rfq-form\" data-cta-event=\"article_inline_quote\">Request a specification-based quote</a></p>\n<h2>A worked example: why totals alone mislead</h2>\n<p>Imagine three quotes for 5,000 <a href=\"/rigid-boxes.html\">rigid boxes</a>. Supplier A quotes $2.10 FOB with tooling included. Supplier B quotes $1.95 FOB plus $1,200 for dies. Supplier C quotes $1.85 DDP but uses a 1.5 mm board instead of the requested 2.0 mm.</p>\n<p>At first, Supplier C looks cheapest. After you add Supplier A's included tooling, Supplier B's tooling, and normalize Supplier C to the requested 2.0 mm board and FOB terms, the ranking can reverse. The only way to see this is to keep every assumption on the same sheet.</p>\n<ul><li>Send the same brief and dieline to every supplier.</li><li>Separate unit price, tooling, sampling and freight.</li><li>Normalize to the same Incoterm and quantity.</li><li>Confirm board, wrap and insert match the brief.</li><li>Compare the adjusted total, not the headline price.</li></ul></div><aside class=\"blog-sidebar\" aria-label=\"Author and contact\"><div class=\"sidebar-card blog-contact-card\"><span class=\"blog-side-label\">Talk to the factory</span><h3>Have a packaging question?</h3><p>Send your product size, box structure, quantity and destination. We reply with the next practical step.</p><a class=\"btn gold\" href=\"/quote.html\" data-cta-event=\"blog_sidebar_quote\">Request a Quote</a><div class=\"blog-side-block blog-side-related\"><h3>More articles</h3><ul class=\"blog-side-links\"><li><a href=\"/rigid-boxes.html\">Rigid Boxes: Structures and Specifications</a></li><li><a href=\"/custom-box-samples.html\">Custom Box Samples: Structure, Finish, Insert, Approval</a></li></ul></div></div></aside></div></section><section class=\"article-column\"><h2>Frequently asked questions</h2><div class=\"faq-list\"><details class=\"faq-item\"><summary>Should I compare quotes at the same quantity?</summary><p>Yes. Unit price falls as quantity rises, so compare at your actual planned order size.</p></details><details class=\"faq-item\"><summary>Is tooling usually included in the unit price?</summary><p>Sometimes. Ask each supplier to break it out so you can compare the real recurring cost.</p></details><details class=\"faq-item\"><summary>What if one quote is missing an insert?</summary><p>Add the missing item or exclude it from all quotes. Never compare a complete quote to an incomplete one.</p></details></div></section>",
+  "faqs": [
+   [
+    "Should I compare quotes at the same quantity?",
+    "Yes. Unit price falls as quantity rises, so compare at your actual planned order size."
+   ],
+   [
+    "Is tooling usually included in the unit price?",
+    "Sometimes. Ask each supplier to break it out so you can compare the real recurring cost."
+   ],
+   [
+    "What if one quote is missing an insert?",
+    "Add the missing item or exclude it from all quotes. Never compare a complete quote to an incomplete one."
+   ]
+  ],
+  "cta_title": "Ready to specify rigid box manufacturers?",
+  "cta_copy": "Send your product size, quantity, finish and destination. We reply with the next practical step."
  }
 }
