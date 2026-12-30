@@ -1,6 +1,6 @@
 # 现有 URL 基线（升级前快照，2026-12-24）
 
-- 页面总数：106 个 HTML（含 404.html）
+- 页面总数：109 个 HTML（含 404.html）
 - 数据来源：对 `site/*.html` 静态产物做正则解析（标题/描述/H1/canonical/robots/图片/内链/外链/CTA/词数）
 - 状态码：本地 `python -m http.server` 全部返回 200；线上 `https://rigidluxe.com/` 首页 200
 - 用途：作为升级前后对照基线；升级只新增页面与内部改造，**不删除任何有效 URL**
@@ -10,7 +10,8 @@
 | `404.html` | Page Not Found | RigidLuxe Packaging Co., Ltd. (46) | Page Not Found | 1 | 0 | 5 | 1 | 3 | 70 | 保留 |
 | `about.html` | About Us | RigidLuxe Packaging Co., Ltd. (40) | About Us | 23 | 0 | 116 | 8 | 11 | 1067 | 保留 |
 | `artwork-and-preflight.html` | Artwork &amp; Preflight Checklist | RigidLuxe (45) | Artwork &amp; Preflight Checklist | 4 | 0 | 29 | 7 | 12 | 283 | 保留 |
-| `blog.html` | Packaging Blog | RigidLuxe Packaging Co., Ltd. (46) | Packaging Notes for Global Buyers | 19 | 0 | 164 | 8 | 11 | 1141 | 保留 |
+| `blind-embossing-proof-raised-logo.html` | Blind Embossing: How to Proof a Raised Logo | RigidLuxe (55) | Blind Embossing: How to Proof a Raised Logo | 6 | 0 | 114 | 6 | 11 | 1827 | 保留 |
+| `blog.html` | Packaging Blog | RigidLuxe Packaging Co., Ltd. (46) | Packaging Notes for Global Buyers | 22 | 0 | 173 | 8 | 11 | 1237 | 保留 |
 | `board-paper-thickness.html` | Board &amp; Paper Thickness | RigidLuxe Packaging Co., Ltd. (59) | Board &amp; Paper Thickness | 4 | 0 | 29 | 7 | 12 | 290 | 保留 |
 | `book-style-rigid-boxes.html` | Book-Style Rigid Boxes | Hinged Cover Presentation Boxes ... (60) | Book-Style Rigid Boxes | 17 | 0 | 122 | 8 | 12 | 2172 | 保留 |
 | `bulk-orders.html` | Bulk Orders | RigidLuxe Packaging Co., Ltd. (43) | Bulk Orders | 4 | 0 | 118 | 8 | 12 | 852 | 保留 |
@@ -70,6 +71,7 @@
 | `materials-and-finishes.html` | Rigid Box Materials &amp; Finishes | RigidLuxe (46) | Materials &amp; Finishes | 25 | 0 | 122 | 7 | 9 | 910 | 保留 |
 | `materials-library.html` | Materials &amp; Finishes Library: Board, Foil, Inserts | Rig (64) | Materials &amp; Finishes Library | 28 | 0 | 134 | 7 | 30 | 2402 | 保留 |
 | `matte-gloss-lamination.html` | Matte, Gloss &amp; Soft-Touch Lamination | RigidLuxe (52) | Matte, Gloss &amp; Soft-Touch Lamination | 7 | 0 | 116 | 7 | 9 | 941 | 保留 |
+| `minimalist-packaging-simple-box.html` | Minimalist Packaging: Where to Spend on a | RigidLuxe (53) | Minimalist Packaging: Where to Spend on a Simple | 6 | 0 | 114 | 6 | 11 | 1640 | 保留 |
 | `oem-odm-manufacturing.html` | OEM / ODM Manufacturing | RigidLuxe Packaging Co., Ltd. (55) | OEM / ODM Manufacturing | 14 | 0 | 116 | 8 | 11 | 1041 | 保留 |
 | `packaging-case-studies.html` | Packaging Case Studies &amp; Design Concepts | RigidLuxe (56) | Packaging Case Studies | 4 | 0 | 113 | 7 | 9 | 741 | 保留 |
 | `packaging-knowledge.html` | Packaging Knowledge Base: Rigid Box Terms | RigidLuxe (53) | Packaging Knowledge Base | 4 | 0 | 113 | 7 | 9 | 867 | 保留 |
@@ -107,6 +109,7 @@
 | `top-10-shoe-box-manufacturers.html` | Top 10 Shoe Box Manufacturers | RigidLuxe Packaging (51) | Top 10 Shoe Box Manufacturers: A Buyer&#x27;s Sh | 7 | 0 | 127 | 19 | 13 | 3355 | 保留 |
 | `top-10-wine-box-manufacturers.html` | Top 10 Wine Box Manufacturers | RigidLuxe Packaging (51) | Top 10 Wine Box Manufacturers: A Buyer&#x27;s Sh | 7 | 0 | 127 | 19 | 13 | 3509 | 保留 |
 | `two-piece-rigid-boxes.html` | Two-Piece Rigid Boxes | Separate Lid &amp; Base Gift Boxes | (64) | Two-Piece Rigid Boxes | 17 | 0 | 122 | 8 | 12 | 2230 | 保留 |
+| `types-of-packaging-foam-gift-sets.html` | Types of Packaging Foam for Luxury Gift Sets | RigidLuxe (56) | Types of Packaging Foam for Luxury Gift Sets | 6 | 0 | 114 | 6 | 11 | 1810 | 保留 |
 | `warehouse-shipping.html` | Warehouse, Packing &amp; Export Shipping | RigidLuxe Packagi (62) | Warehouse &amp; Shipping | 4 | 0 | 114 | 7 | 9 | 706 | 保留 |
 | `watches-packaging.html` | Watch Packaging | Custom Rigid Box Packaging Solutions | ... (60) | Watch Packaging | 7 | 0 | 117 | 7 | 9 | 1046 | 保留 |
 | `what-are-rigid-boxes.html` | What Is a Rigid Box? | RigidLuxe Packaging Co., Ltd. (52) | What Is a Rigid Box? | 4 | 0 | 117 | 9 | 14 | 800 | 保留 |

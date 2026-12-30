@@ -2677,6 +2677,63 @@
    }
   ]
  },
+ "assets/images/auto/blind-embossing-proof-raised-logo-hero.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/auto/blind-embossing-proof-raised-logo-hero.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/blind-embossing-proof-raised-logo-hero-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/blind-embossing-proof-raised-logo-hero-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/auto/types-of-packaging-foam-gift-sets-hero.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/auto/types-of-packaging-foam-gift-sets-hero.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/types-of-packaging-foam-gift-sets-hero-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/types-of-packaging-foam-gift-sets-hero-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/auto/minimalist-packaging-simple-box-hero.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/auto/minimalist-packaging-simple-box-hero.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/minimalist-packaging-simple-box-hero-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/minimalist-packaging-simple-box-hero-480w.webp",
+    "avif": null
+   }
+  ]
+ },
  "assets/images/auto/collapsible-rigid-boxes-flat-packing-hero.webp": {
   "w": 1200,
   "h": 800,

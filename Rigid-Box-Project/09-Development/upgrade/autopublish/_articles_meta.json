@@ -388,5 +388,131 @@
     "anchor": "Request a quote"
    }
   ]
+ },
+ "blind-embossing-proof-raised-logo.html": {
+  "id": "066",
+  "slug": "blind-embossing-proof-raised-logo.html",
+  "cluster": "A",
+  "keyword": "blind embossing",
+  "title": "Blind Embossing: How to Proof a Raised Logo | RigidLuxe",
+  "h1": "Blind Embossing: How to Proof a Raised Logo",
+  "meta_desc": "Blind embossing depends on die depth and paper texture. Proof the raised logo on your production wrap and check fibre cracking on the back.",
+  "summary": "How to proof a blind embossed logo on real wrap paper, judge relief height, and catch fibre cracking before the run.",
+  "read_time": "7 min read",
+  "hero_image": "assets/images/auto/blind-embossing-proof-raised-logo-hero.webp",
+  "hero_alt": "Blind Embossing: How to Proof a Raised Logo — custom rigid box reference",
+  "hero_caption": "AI-generated illustration of the box structure discussed in this guide.",
+  "date": "2026-12-30",
+  "related": [
+   {
+    "href": "/embossing-debossing.html",
+    "title": "Embossing & Debossing for Rigid Boxes"
+   },
+   {
+    "href": "/materials-and-finishes.html",
+    "title": "Materials and Finishes for Rigid Box Wrapping"
+   }
+  ],
+  "primary_link": "/embossing-debossing.html",
+  "volume": 720,
+  "kd": 15,
+  "links": [
+   {
+    "href": "/embossing-debossing.html",
+    "anchor": "embossing and debossing"
+   },
+   {
+    "href": "/materials-and-finishes.html",
+    "anchor": "materials and finishes"
+   },
+   {
+    "href": "/quote.html",
+    "anchor": "Request a quote"
+   }
+  ]
+ },
+ "types-of-packaging-foam-gift-sets.html": {
+  "id": "186",
+  "slug": "types-of-packaging-foam-gift-sets.html",
+  "cluster": "B",
+  "keyword": "types of packaging foam",
+  "title": "Types of Packaging Foam for Luxury Gift Sets | RigidLuxe",
+  "h1": "Types of Packaging Foam for Luxury Gift Sets",
+  "meta_desc": "EVA, PE and PU foam differ in density, hardness and cut accuracy. Compare them by weight, contact area and lift-out, then approve a cut sample.",
+  "summary": "A selection table for packaging foam types, plus the cut-sample checks that decide which insert suits a gift set.",
+  "read_time": "7 min read",
+  "hero_image": "assets/images/auto/types-of-packaging-foam-gift-sets-hero.webp",
+  "hero_alt": "Types of Packaging Foam for Luxury Gift Sets — custom rigid box reference",
+  "hero_caption": "AI-generated illustration of the box structure discussed in this guide.",
+  "date": "2026-12-30",
+  "related": [
+   {
+    "href": "/inserts.html",
+    "title": "Inserts: EVA, Paperboard, XPE and Trays"
+   },
+   {
+    "href": "/foam-versus-paper-inserts.html",
+    "title": "Foam vs Paper Inserts: Which to Choose"
+   }
+  ],
+  "primary_link": "/inserts.html",
+  "volume": 170,
+  "kd": 0,
+  "links": [
+   {
+    "href": "/inserts.html",
+    "anchor": "inserts"
+   },
+   {
+    "href": "/foam-versus-paper-inserts.html",
+    "anchor": "foam and paper inserts"
+   },
+   {
+    "href": "/quote.html",
+    "anchor": "Request a quote"
+   }
+  ]
+ },
+ "minimalist-packaging-simple-box.html": {
+  "id": "151",
+  "slug": "minimalist-packaging-simple-box.html",
+  "cluster": "D",
+  "keyword": "minimalist packaging",
+  "title": "Minimalist Packaging: Where to Spend on a | RigidLuxe",
+  "h1": "Minimalist Packaging: Where to Spend on a Simple Box",
+  "meta_desc": "Minimalist packaging costs more in paper than in finishes. Spend on the wrap texture and one finishing step, and remove the rest.",
+  "summary": "Where a minimalist rigid box earns its money, how to set proofing priorities, and which finishes to cut.",
+  "read_time": "7 min read",
+  "hero_image": "assets/images/auto/minimalist-packaging-simple-box-hero.webp",
+  "hero_alt": "Minimalist Packaging: Where to Spend on a Simple Box — custom rigid box reference",
+  "hero_caption": "AI-generated illustration of the box structure discussed in this guide.",
+  "date": "2026-12-30",
+  "related": [
+   {
+    "href": "/materials-and-finishes.html",
+    "title": "Materials and Finishes for Rigid Box Wrapping"
+   },
+   {
+    "href": "/luxury-gift-packaging.html",
+    "title": "Luxury Gift Packaging for Premium Brands"
+   }
+  ],
+  "primary_link": "/materials-and-finishes.html",
+  "volume": 110,
+  "kd": 0,
+  "links": [
+   {
+    "href": "/materials-and-finishes.html",
+    "anchor": "materials and finishes"
+   },
+   {
+    "href": "/luxury-gift-packaging.html",
+    "anchor": "luxury gift packaging"
+   },
+   {
+    "href": "/quote.html",
+    "anchor": "Request a quote"
+   }
+  ]
  }
 }
