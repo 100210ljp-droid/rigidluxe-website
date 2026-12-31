@@ -67,12 +67,12 @@
   "h1": "Packaging Notes for Global Buyers",
   "canonical": "https://rigidluxe.com/blog.html",
   "robots": "index,follow",
-  "images": 22,
+  "images": 25,
   "missing_alt": 0,
-  "internal_links": 173,
+  "internal_links": 182,
   "external_links": 8,
   "cta": 11,
-  "words": 1237
+  "words": 1334
  },
  {
   "url": "board-paper-thickness.html",
@@ -600,6 +600,21 @@
   "words": 284
  },
  {
+  "url": "foil-stamping-textured-paper-coverage.html",
+  "title": "Foil Stamping: How to Check Coverage on | RigidLuxe",
+  "desc_len": 139,
+  "h1_count": 1,
+  "h1": "Foil Stamping: How to Check Coverage on Textured Paper",
+  "canonical": "https://rigidluxe.com/foil-stamping-textured-paper-coverage.html",
+  "robots": "index,follow",
+  "images": 6,
+  "missing_alt": 0,
+  "internal_links": 114,
+  "external_links": 6,
+  "cta": 11,
+  "words": 1468
+ },
+ {
   "url": "gallery.html",
   "title": "Product &amp; Factory Gallery | RigidLuxe Packaging Co., Ltd.",
   "desc_len": 147,
@@ -673,6 +688,21 @@
   "external_links": 7,
   "cta": 9,
   "words": 1022
+ },
+ {
+  "url": "hat-boxes-crown-brim-fit.html",
+  "title": "Hat Boxes: How to Fit the Crown and Protect the | RigidLuxe",
+  "desc_len": 154,
+  "h1_count": 1,
+  "h1": "Hat Boxes: How to Fit the Crown and Protect the Brim",
+  "canonical": "https://rigidluxe.com/hat-boxes-crown-brim-fit.html",
+  "robots": "index,follow",
+  "images": 5,
+  "missing_alt": 0,
+  "internal_links": 114,
+  "external_links": 6,
+  "cta": 11,
+  "words": 1447
  },
  {
   "url": "hats-packaging.html",
@@ -1048,6 +1078,21 @@
   "external_links": 7,
   "cta": 9,
   "words": 953
+ },
+ {
+  "url": "paper-thickness-chart-gsm-caliper.html",
+  "title": "Paper Thickness Chart: Reading GSM, Caliper and | RigidLuxe",
+  "desc_len": 148,
+  "h1_count": 1,
+  "h1": "Paper Thickness Chart: Reading GSM, Caliper and Points",
+  "canonical": "https://rigidluxe.com/paper-thickness-chart-gsm-caliper.html",
+  "robots": "index,follow",
+  "images": 6,
+  "missing_alt": 0,
+  "internal_links": 114,
+  "external_links": 6,
+  "cta": 11,
+  "words": 1364
  },
  {
   "url": "perfume-bottle-sizes-box-measure.html",

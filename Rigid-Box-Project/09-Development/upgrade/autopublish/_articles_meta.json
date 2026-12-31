@@ -514,5 +514,131 @@
     "anchor": "Request a quote"
    }
   ]
+ },
+ "foil-stamping-textured-paper-coverage.html": {
+  "id": "164",
+  "slug": "foil-stamping-textured-paper-coverage.html",
+  "cluster": "I",
+  "keyword": "foil stamping",
+  "title": "Foil Stamping: How to Check Coverage on | RigidLuxe",
+  "h1": "Foil Stamping: How to Check Coverage on Textured Paper",
+  "meta_desc": "Foil stamping on textured paper needs coverage proofing. Test the same paper texture, check edge pinholes and run a tape/rub adhesion test.",
+  "summary": "How to proof foil stamping coverage on textured wrap paper, avoid pinholes and check adhesion before approving the production run.",
+  "read_time": "7 min read",
+  "hero_image": "assets/images/auto/foil-stamping-textured-paper-coverage-hero.webp",
+  "hero_alt": "Foil Stamping: How to Check Coverage on Textured Paper — custom rigid box reference",
+  "hero_caption": "AI-generated illustration of the packaging discussed in this guide.",
+  "date": "2026-12-31",
+  "related": [
+   {
+    "href": "/hot-foil-stamping.html",
+    "title": "Hot Foil Stamping for Rigid Boxes"
+   },
+   {
+    "href": "/custom-printing.html",
+    "title": "Custom Printing Options"
+   }
+  ],
+  "primary_link": "/hot-foil-stamping.html",
+  "volume": 1600,
+  "kd": 9,
+  "links": [
+   {
+    "href": "/hot-foil-stamping.html",
+    "anchor": "hot foil stamping guide"
+   },
+   {
+    "href": "/custom-printing.html",
+    "anchor": "custom printing"
+   },
+   {
+    "href": "/quote.html",
+    "anchor": "Request a quote"
+   }
+  ]
+ },
+ "hat-boxes-crown-brim-fit.html": {
+  "id": "196",
+  "slug": "hat-boxes-crown-brim-fit.html",
+  "cluster": "J",
+  "keyword": "hat boxes",
+  "title": "Hat Boxes: How to Fit the Crown and Protect the | RigidLuxe",
+  "h1": "Hat Boxes: How to Fit the Crown and Protect the Brim",
+  "meta_desc": "Hat boxes must protect crown height and brim width. Measure crown, brim and band, add support blocks, and fit the actual hat before approving the dieline.",
+  "summary": "A measurement guide for round hat boxes: crown clearance, brim channel, support blocks and the pre-approval fit check.",
+  "read_time": "7 min read",
+  "hero_image": "assets/images/auto/hat-boxes-crown-brim-fit-hero.webp",
+  "hero_alt": "Hat Boxes: How to Fit the Crown and Protect the Brim — custom rigid box reference",
+  "hero_caption": "AI-generated illustration of the packaging discussed in this guide.",
+  "date": "2026-12-31",
+  "related": [
+   {
+    "href": "/hats-packaging.html",
+    "title": "Hat and Cap Packaging"
+   },
+   {
+    "href": "/round-rigid-boxes.html",
+    "title": "Round Rigid Boxes"
+   }
+  ],
+  "primary_link": "/hats-packaging.html",
+  "volume": 2900,
+  "kd": 14,
+  "links": [
+   {
+    "href": "/hats-packaging.html",
+    "anchor": "hats packaging"
+   },
+   {
+    "href": "/round-rigid-boxes.html",
+    "anchor": "round rigid boxes guide"
+   },
+   {
+    "href": "/quote.html",
+    "anchor": "Request a quote"
+   }
+  ]
+ },
+ "paper-thickness-chart-gsm-caliper.html": {
+  "id": "159",
+  "slug": "paper-thickness-chart-gsm-caliper.html",
+  "cluster": "D",
+  "keyword": "paper thickness chart",
+  "title": "Paper Thickness Chart: Reading GSM, Caliper and | RigidLuxe",
+  "h1": "Paper Thickness Chart: Reading GSM, Caliper and Points",
+  "meta_desc": "GSM, caliper and points measure different things. Use a paper thickness chart by bulk ratio; do not convert grammage to thickness with a fixed rule.",
+  "summary": "How to read GSM, caliper and points for rigid box wrap paper, with conversion examples and a printable thickness chart.",
+  "read_time": "7 min read",
+  "hero_image": "assets/images/auto/paper-thickness-chart-gsm-caliper-hero.webp",
+  "hero_alt": "Paper Thickness Chart: Reading GSM, Caliper and Points — custom rigid box reference",
+  "hero_caption": "AI-generated illustration of the packaging discussed in this guide.",
+  "date": "2026-12-31",
+  "related": [
+   {
+    "href": "/materials-and-finishes.html",
+    "title": "Materials and Finishes"
+   },
+   {
+    "href": "/materials-library.html",
+    "title": "Materials Library"
+   }
+  ],
+  "primary_link": "/materials-and-finishes.html",
+  "volume": 480,
+  "kd": 19,
+  "links": [
+   {
+    "href": "/materials-and-finishes.html",
+    "anchor": "materials and finishes guide"
+   },
+   {
+    "href": "/materials-library.html",
+    "anchor": "materials library"
+   },
+   {
+    "href": "/quote.html",
+    "anchor": "Request a quote"
+   }
+  ]
  }
 }

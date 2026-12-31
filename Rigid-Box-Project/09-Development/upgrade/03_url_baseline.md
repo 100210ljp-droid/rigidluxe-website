@@ -1,6 +1,6 @@
 # 现有 URL 基线（升级前快照，2026-12-24）
 
-- 页面总数：109 个 HTML（含 404.html）
+- 页面总数：112 个 HTML（含 404.html）
 - 数据来源：对 `site/*.html` 静态产物做正则解析（标题/描述/H1/canonical/robots/图片/内链/外链/CTA/词数）
 - 状态码：本地 `python -m http.server` 全部返回 200；线上 `https://rigidluxe.com/` 首页 200
 - 用途：作为升级前后对照基线；升级只新增页面与内部改造，**不删除任何有效 URL**
@@ -11,7 +11,7 @@
 | `about.html` | About Us | RigidLuxe Packaging Co., Ltd. (40) | About Us | 23 | 0 | 116 | 8 | 11 | 1067 | 保留 |
 | `artwork-and-preflight.html` | Artwork &amp; Preflight Checklist | RigidLuxe (45) | Artwork &amp; Preflight Checklist | 4 | 0 | 29 | 7 | 12 | 283 | 保留 |
 | `blind-embossing-proof-raised-logo.html` | Blind Embossing: How to Proof a Raised Logo | RigidLuxe (55) | Blind Embossing: How to Proof a Raised Logo | 6 | 0 | 114 | 6 | 11 | 1827 | 保留 |
-| `blog.html` | Packaging Blog | RigidLuxe Packaging Co., Ltd. (46) | Packaging Notes for Global Buyers | 22 | 0 | 173 | 8 | 11 | 1237 | 保留 |
+| `blog.html` | Packaging Blog | RigidLuxe Packaging Co., Ltd. (46) | Packaging Notes for Global Buyers | 25 | 0 | 182 | 8 | 11 | 1334 | 保留 |
 | `board-paper-thickness.html` | Board &amp; Paper Thickness | RigidLuxe Packaging Co., Ltd. (59) | Board &amp; Paper Thickness | 4 | 0 | 29 | 7 | 12 | 290 | 保留 |
 | `book-style-rigid-boxes.html` | Book-Style Rigid Boxes | Hinged Cover Presentation Boxes ... (60) | Book-Style Rigid Boxes | 17 | 0 | 122 | 8 | 12 | 2172 | 保留 |
 | `bulk-orders.html` | Bulk Orders | RigidLuxe Packaging Co., Ltd. (43) | Bulk Orders | 4 | 0 | 118 | 8 | 12 | 852 | 保留 |
@@ -47,11 +47,13 @@
 | `faqs.html` | Rigid Box FAQs: MOQ, Cost, Samples &amp; Lead Time | RigidLu (62) | Frequently Asked Questions | 10 | 0 | 113 | 7 | 9 | 1109 | 保留 |
 | `fashion-apparel-packaging.html` | Fashion &amp; Apparel Packaging | RigidLuxe Packaging Co., L (63) | Fashion &amp; Apparel Packaging | 9 | 0 | 116 | 7 | 9 | 968 | 保留 |
 | `foam-versus-paper-inserts.html` | Paper vs Foam Inserts | RigidLuxe Packaging Co., Ltd. (53) | Paper vs Foam Inserts | 4 | 0 | 29 | 7 | 12 | 284 | 保留 |
+| `foil-stamping-textured-paper-coverage.html` | Foil Stamping: How to Check Coverage on | RigidLuxe (51) | Foil Stamping: How to Check Coverage on Textured | 6 | 0 | 114 | 6 | 11 | 1468 | 保留 |
 | `gallery.html` | Product &amp; Factory Gallery | RigidLuxe Packaging Co., Ltd (61) | Product &amp; Factory Gallery | 49 | 0 | 113 | 7 | 9 | 873 | 保留 |
 | `global-packaging-solutions.html` | Global Packaging Solutions | RigidLuxe Packaging Co., Ltd. (58) | Global Packaging Solutions | 14 | 0 | 117 | 8 | 11 | 1027 | 保留 |
 | `greyboard-for-rigid-boxes-specify.html` | Greyboard for Rigid Boxes: How to Specify It | RigidLuxe (56) | Greyboard for Rigid Boxes: How to Specify It | 6 | 0 | 114 | 6 | 11 | 1270 | 保留 |
 | `guides.html` | Rigid Box Buying Guides | RigidLuxe Packaging Co., Ltd. (55) | Rigid Box Buying Guides | 4 | 0 | 123 | 7 | 9 | 753 | 保留 |
 | `hair-extensions-packaging.html` | Hair Extensions Packaging | Custom Rigid Box Packaging So... (60) | Hair Extensions Packaging | 8 | 0 | 117 | 7 | 9 | 1022 | 保留 |
+| `hat-boxes-crown-brim-fit.html` | Hat Boxes: How to Fit the Crown and Protect the | RigidLuxe (59) | Hat Boxes: How to Fit the Crown and Protect the  | 5 | 0 | 114 | 6 | 11 | 1447 | 保留 |
 | `hats-packaging.html` | Hat Packaging | Custom Rigid Box Packaging Solutions | Ri... (60) | Hat Packaging | 7 | 0 | 117 | 7 | 9 | 1052 | 保留 |
 | `hinged-lid-rigid-boxes.html` | Hinged-Lid Rigid Boxes | Attached Cover Presentation Boxe... (60) | Hinged-Lid Rigid Boxes | 16 | 0 | 122 | 8 | 12 | 2085 | 保留 |
 | `hot-foil-stamping.html` | Hot Foil Stamping | RigidLuxe Packaging Co., Ltd. (49) | Hot Foil Stamping | 5 | 0 | 115 | 7 | 9 | 889 | 保留 |
@@ -77,6 +79,7 @@
 | `packaging-knowledge.html` | Packaging Knowledge Base: Rigid Box Terms | RigidLuxe (53) | Packaging Knowledge Base | 4 | 0 | 113 | 7 | 9 | 867 | 保留 |
 | `packaging-shipping-tools.html` | Shipping Tools &amp; CBM Calculator | RigidLuxe (47) | Shipping Tools &amp; CBM Calculator | 4 | 0 | 115 | 7 | 9 | 824 | 保留 |
 | `paper-and-board.html` | Paperboard &amp; Board | RigidLuxe Packaging Co., Ltd. (54) | Paperboard &amp; Board | 7 | 0 | 116 | 7 | 9 | 953 | 保留 |
+| `paper-thickness-chart-gsm-caliper.html` | Paper Thickness Chart: Reading GSM, Caliper and | RigidLuxe (59) | Paper Thickness Chart: Reading GSM, Caliper and  | 6 | 0 | 114 | 6 | 11 | 1364 | 保留 |
 | `perfume-bottle-sizes-box-measure.html` | Perfume Bottle Sizes: How to Measure for a | RigidLuxe (54) | Perfume Bottle Sizes: How to Measure for a Fitte | 6 | 0 | 114 | 6 | 11 | 1290 | 保留 |
 | `perfume-packaging.html` | Perfume Packaging | RigidLuxe Packaging Co., Ltd. (49) | Perfume Packaging | 9 | 0 | 115 | 7 | 9 | 952 | 保留 |
 | `premium-retail-packaging.html` | Premium Retail Packaging | RigidLuxe Packaging Co., Ltd. (56) | Premium Retail Packaging | 5 | 0 | 115 | 7 | 9 | 915 | 保留 |

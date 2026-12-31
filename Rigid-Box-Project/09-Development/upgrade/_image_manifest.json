@@ -2847,5 +2847,62 @@
     "avif": null
    }
   ]
+ },
+ "assets/images/auto/foil-stamping-textured-paper-coverage-hero.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/auto/foil-stamping-textured-paper-coverage-hero.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/foil-stamping-textured-paper-coverage-hero-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/foil-stamping-textured-paper-coverage-hero-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/auto/hat-boxes-crown-brim-fit-hero.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/auto/hat-boxes-crown-brim-fit-hero.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/hat-boxes-crown-brim-fit-hero-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/hat-boxes-crown-brim-fit-hero-480w.webp",
+    "avif": null
+   }
+  ]
+ },
+ "assets/images/auto/paper-thickness-chart-gsm-caliper-hero.webp": {
+  "w": 1200,
+  "h": 800,
+  "src": "assets/images/auto/paper-thickness-chart-gsm-caliper-hero.webp",
+  "variants": [
+   {
+    "w": 800,
+    "h": 533,
+    "webp": "assets/images/resp/paper-thickness-chart-gsm-caliper-hero-800w.webp",
+    "avif": null
+   },
+   {
+    "w": 480,
+    "h": 320,
+    "webp": "assets/images/resp/paper-thickness-chart-gsm-caliper-hero-480w.webp",
+    "avif": null
+   }
+  ]
  }
 }
